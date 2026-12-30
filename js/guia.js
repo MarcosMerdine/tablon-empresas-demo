@@ -2,7 +2,7 @@
 const nomPd=l=>l.map(o=>o.c),deR=l=>l.map(c=>rutOf(c)?salF(c):`Reparto ${c.id}`);
 // qué hacer, cómo se hace, cuáles son, qué botón se toca y, si hace falta, cómo se abre
 const GT={
-trans:{t:n=>`Validar ${u1(n,'transferencia','transferencias')}`,c:'Tocá "Buscar en Mercado Pago" o subí el extracto. Las que coinciden se validan solas.',l:()=>tfP().map(x=>`${x.c}, ${$$(x.a)}`),b:'Buscar en Mercado Pago'},
+trans:{t:n=>`Validar ${u1(n,'transferencia','transferencias')}`,c:'Tocá "Buscar en tu banco" o subí el extracto. Las que coinciden se validan solas.',l:()=>tfP().map(x=>`${x.c}, ${$$(x.a)}`),b:'Buscar en tu banco'},
 activ:{t:n=>`Hacer ${u1(n,'actividad','actividades')}`,c:'Leé cada una y hacela. Después tocá "Listo, la hice".',l:()=>atP().map(a=>a.t),b:'Listo, la hice'},
 hoja:{t:n=>mineC(['reparto']).length?'Seguir con las entregas':mineC(['rendir']).length?'Rendir el reparto':'Salir a repartir',c:'Tocá con qué te pagó y pasa sola a la que sigue.',l:()=>mineC(['reparto','listo','rendir']).flatMap(c=>c.st==='reparto'?nomPd(pendR(c)):[ST[c.st]]),b:'Ir con el GPS',o:()=>ir(mineC(['reparto']).length?'hoja':mineC(['rendir']).length?'rend':'cargac')},
 cargac:{t:()=>'Controlar la carga y salir',c:'Compará con lo que subiste al vehículo y tocá "Carga completa, salgo a repartir".',l:()=>mineC(['listo']).map(c=>`Reparto ${c.id}, ${c.v.toLowerCase()}`),b:'Carga completa'},

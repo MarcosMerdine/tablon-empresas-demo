@@ -136,3 +136,4 @@ summary{min-height:44px;display:flex;gap:8px;align-items:center;font-weight:600;
 @keyframes mira{0%,100%{box-shadow:0 0 0 0 transparent}50%{box-shadow:0 0 0 5px var(--y)}}.mira{animation:mira .8s 4;border-radius:12px}@media(prefers-reduced-motion:reduce){.mira{animation:none;box-shadow:0 0 0 4px var(--y)}}
 #side .ini b{margin-left:auto}@media(min-width:960px){#gui.ok{bottom:20px;left:282px}}
 [data-h="cnuevo"]{display:flex!important;gap:8px;align-items:center;justify-content:center}
+.tipf{margin-top:12px}.tipf>p{margin:0 0 6px}.tipf>div:not(.cc){display:grid;grid-template-columns:1fr 1fr;gap:8px}.tipf .cc{margin-top:10px}.tipf .no{color:var(--mut);border-style:dashed}

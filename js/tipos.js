@@ -1,0 +1,18 @@
+// Cambiar el tipo de una factura ya hecha: sale la nota de crédito de la anterior y la factura nueva
+const LTF=['A','B','C'],tipQ=k=>k.includes('>')?`De factura ${k[0]} a factura ${k[2]}`:'';
+const puT=f=>{const o=f?.o&&ped(f.o);return!!f&&arca()&&f.k[0]==='F'&&!f.fce&&qued(f)>0&&(o?o.fa===f.id&&o.dl?.m!=='rechazo'&&(enCalle(o)?can('crem')||can('refa')||can('fact'):can('fact')):can('fact'))};
+// por qué no se puede usar una letra; vacío si se puede
+const tipNo=k=>{const s=sinIva();return s&&k!=='C'?`Tu empresa figura como ${CI[S.emp.iv]?.toLowerCase()||'no inscripta en IVA'}: sólo puede hacer factura C. La ${k} la hace un responsable inscripto.`:!s&&k==='C'?'Tu empresa es responsable inscripta: puede hacer A o B. La C la hace un monotributista o un exento.':''};
+const tipDa=f=>{const c=cli(f.c);return!!c&&['RI','MO'].includes(c.iv)&&esCuit(c.doc)};
+function cambiaT(f,k){const o=f.o&&ped(f.o),c=cli(f.c),q=qued(f),l=nc(f).length?[{x:'Saldo de la factura',q:0,iv:f.l[0].iv,t:q}]:f.l.map(y=>({...y})),pq=(f.pt||0)-sum1(nc(f).map(n=>n.pt||0));
+ emit('N'+f.k[1],f.c,l,{ref:f.id,x:`Se cambia por factura ${k}`,rs:f.rs,civ:f.civ,cu:f.cu,...(f.man?{man:1}:{})});
+ const L=o?lin(o,o.dl||null):l.map(y=>({...y})),t=sum1(L.map(y=>y.t)),n=emit('F'+k,f.c,L,{...(o?{o:o.id}:{}),...(f.man?{man:1,x:f.x}:{}),...(k==='B'?{civ:c?.iv==='EX'&&esCuit(c.doc)?'EX':'CF',cu:c?.iv==='EX'||t>=CFT?docE(c):''}:{})});
+ if(o){o.fa=n.id;solO(o,'nc').forEach(s=>{if(s.st==='pide')s.st='ok'});if(enCalle(o)){const z=f.k[1]+'>'+k;difR(o,z,(n.pt||0)-pq);avisar(o,z,nomF(n))}S.cla=o.id}
+ const v=S.vm.find(v=>v.fa===f.id);if(v)v.fa=n.id;S.tpf=0;return[n,(n.pt||0)-pq]}
+const tipT=([n,d])=>`Cambió la factura de ${n.c}: ahora es ${nomF(n)}${d>.5?`. Suma ${$$(d)} de percepción`:d<-.5?`. Se sacan ${$$(-d)} de percepción`:''}`;
+const tipB=f=>{if(!puT(f))return'';const a=f.k[1],c=cli(f.c);return`<div class="tipf"><p><b>Factura ${a}.</b> Cambiar por:</p><div>${LTF.filter(k=>k!==a).map(k=>`<button data-h="tipo:${f.id}.${k}" class="${tipNo(k)?'no':''}">Factura ${k}</button>`).join('')}</div>${S.tpf===f.id?`<div class="cc"><h4 style="margin-top:0">Para la factura A</h4><p class="mut">Tiene que ser responsable inscripto o monotributista, con CUIT.</p>${campo('tpr','Factura a nombre de',`maxlength="60" value="${esc(c?.rs||(c?f.c:''))}"`)}${elegir('tpi','Condición frente al IVA',[['RI',CI.RI],['MO',CI.MO]],c?.iv==='MO'?'MO':'RI')}${campo('tpc','CUIT',`inputmode="numeric" maxlength="13" value="${c?.doc&&dig(c.doc).length===11?fdoc(c.doc):''}"`)}<div class="row"><button class="go" data-h="tipa:${f.id}">Hacer la factura A</button><button data-h="tipx">Volver</button></div></div>`:''}</div>`};
+masA(ACT,{tipo:x=>{const[i,k]=x.split('.'),f=S.fac.find(f=>f.id===+i);if(!puT(f)||!LTF.includes(k)||f.k[1]===k)return mal('Esa factura ya no se puede cambiar.');const w=tipNo(k);if(w)return mal(w);if(k==='A'&&!tipDa(f)){if(!cli(f.c))return mal('Fue una venta sin cliente. Cargalo en Clientes para hacerle factura A.');S.tpf=f.id;return}const n=S.scr==='fact';const r=cambiaT(f,k);if(n)S.fv2=r[0].id;return tipT(r)},
+tipa:x=>{const f=S.fac.find(f=>f.id===+x),c=cli(f?.c),rs=V('tpr'),iv=V('tpi'),d=dig(V('tpc'));if(!puT(f)||!c||tipNo('A'))return false;if(!rs)return mal('Falta a nombre de quién va la factura.');if(!['RI','MO'].includes(iv)||!esCuit(d))return mal('Ese CUIT no es válido. Revisá los números.');Object.assign(c,{rs,iv,doc:d,tp:/^3/.test(d)?'j':'f'});const n=S.scr==='fact',r=cambiaT(f,'A');if(n)S.fv2=r[0].id;return tipT(r)},
+tipx:()=>{S.tpf=0}});
+// plata cobrada de más cuando el cambio saca la percepción
+const sobP=o=>{const m=o.cmp?.at(-1);return o.dl&&m?.pt<0&&m.t>o.dl.t&&enCalle(o)?Math.max(0,paid(o.dl)+cred(o.dl)-totE(o,o.dl)):0};

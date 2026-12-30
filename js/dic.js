@@ -1134,12 +1134,12 @@ Exigir vencimiento al recibir|Exigir vencimento ao receber|Require expiry date o
 Extracto de|Extrato de|Statement for
 Extras o premios|Extras ou prêmios|Extras or bonuses
 Factura|Fatura|Invoice
-Factura A|Fatura A|Invoice A
+Factura A|Nota A|Invoice A
 Factura a nombre de|Fatura em nome de|Invoice in the name of
 Factura A-#, sin orden de compra|Nota A-#, sem pedido de compra|Invoice A-#, no purchase order
-Factura B|Fatura B|Invoice B
+Factura B|Nota B|Invoice B
 Factura B-#, sin orden de compra|Nota B-#, sem pedido de compra|Invoice B-#, no purchase order
-Factura C|Fatura C|Invoice C
+Factura C|Nota C|Invoice C
 Factura electrónica ARCA|Fatura eletrônica ARCA|ARCA electronic invoicing
 Factura sin número|Nota sem número|Invoice without number
 Factura, cobra y paga|Fatura, recebe e paga|Invoices, collects and pays
@@ -3829,7 +3829,7 @@ Cobré la percepción en efectivo, @|Cobrei a percepção em dinheiro, @|Withhol
 Cobró @ de percepción a @|Cobrou @ de percepção de @|Collected @ withholding from @
 Conviene avisarles antes de salir.|Convém avisar antes de sair.|Best to let them know before leaving.
 Llevan percepción: @. Conviene avisarles antes de salir.|Levam percepção: @. Convém avisar antes de sair.|With withholding: @. Best to let them know before leaving.
-Se sacan @ de percepción|São retirados @ de percepção|@ withholding removed
+Se sacan @ de percepción|Tiram-se @ de percepção|Removes @ in withholding
 Suma @ de percepción|Soma @ de percepção|Adds @ in withholding
 Costo logístico|Custo logístico|Logistics cost
 Costo logístico por vehículo|Custo logístico por veículo|Logistics cost by vehicle
@@ -4746,7 +4746,55 @@ Falta el DNI o CUIT para facturarle a: @|Falta o DNI ou CUIT para faturar para: 
 Entró # pago nuevo.|Entrou # pagamento novo.|# new payment came in.
 Entraron # pagos nuevos|Entraram # pagamentos novos|# new payments came in
 Ninguno coincidió solo,|Nenhum bateu sozinho,|None matched automatically,
-revisalos|confira|check them`);
+revisalos|confira|check them
+Buscar en tu banco|Buscar no seu banco|Search your bank
+En la demostración los pagos son simulados.|Na demonstração os pagamentos são simulados.|In the demo the payments are simulated.
+Busca en las cuentas conectadas,|Busca nas contas conectadas,|Searches your connected accounts,
+hoy Mercado Pago.|hoje Mercado Pago.|today Mercado Pago.
+Si tu banco no está conectado,|Se o seu banco não está conectado,|If your bank is not connected,
+subí el extracto.|envie o extrato.|upload the statement.
+Todavía no conectaste una cuenta.|Você ainda não conectou uma conta.|You have not connected an account yet.
+Subí el extracto de tu banco,|Envie o extrato do seu banco,|Upload your bank statement,
+o conectá Mercado Pago en Conexiones.|ou conecte o Mercado Pago em Conexões.|or connect Mercado Pago in Connections.
+Tocá "Buscar en tu banco" o subí el extracto.|Toque em "Buscar no seu banco" ou envie o extrato.|Tap "Search your bank" or upload the statement.
+Factura A.|Nota A.|Invoice A.
+Factura B.|Nota B.|Invoice B.
+Factura C.|Nota C.|Invoice C.
+Cambiar por:|Trocar por:|Change to:
+Cambiar el tipo|Trocar o tipo|Change the type
+Para la factura A|Para a nota A|For invoice A
+Tiene que ser responsable inscripto o monotributista,|Precisa ser responsável inscrito ou monotributista,|Must be VAT registered or monotributista,
+con CUIT.|com CUIT.|with a tax ID.
+Hacer la factura A|Fazer a nota A|Issue invoice A
+Corregir nombre, CUIT o condición|Corrigir nome, CUIT ou condição|Correct name, tax ID or status
+Cambió la factura de @|Trocou a nota de @|Changed the invoice of @
+ahora es @|agora é @|now it is @
+De factura A a factura B|De nota A para nota B|From invoice A to B
+De factura B a factura A|De nota B para nota A|From invoice B to A
+De factura A a factura C|De nota A para nota C|From invoice A to C
+De factura B a factura C|De nota B para nota C|From invoice B to C
+De factura C a factura A|De nota C para nota A|From invoice C to A
+De factura C a factura B|De nota C para nota B|From invoice C to B
+Cambio de factura A a factura B|Troca de nota A para nota B|Invoice changed from A to B
+Cambio de factura B a factura A|Troca de nota B para nota A|Invoice changed from B to A
+Cambio de factura A a factura C|Troca de nota A para nota C|Invoice changed from A to C
+Cambio de factura B a factura C|Troca de nota B para nota C|Invoice changed from B to C
+Se hizo una factura en la calle|Foi feita uma nota na rua|An invoice was issued on the road
+Percepción que no se cobra|Percepção que não se cobra|Withholding not charged
+Ya cobraste @ de percepción que ahora no corresponde.|Você já cobrou @ de percepção que agora não corresponde.|You already charged @ in withholding that no longer applies.
+Devolvelo,|Devolva,|Return it,
+o queda a favor del cliente.|ou fica a favor do cliente.|or it stays in the customer's favor.
+Tu empresa es responsable inscripta:|Sua empresa é responsável inscrita:|Your company is VAT registered:
+puede hacer A o B.|pode fazer A ou B.|it can issue A or B.
+La C la hace un monotributista o un exento.|A C é feita por monotributista ou isento.|Type C is issued by a monotributista or exempt company.
+Tu empresa figura como @|Sua empresa consta como @|Your company is listed as @
+sólo puede hacer factura C.|só pode fazer nota C.|it can only issue type C.
+La A la hace un responsable inscripto.|A A é feita por um responsável inscrito.|Type A is issued by a VAT registered company.
+La B la hace un responsable inscripto.|A B é feita por um responsável inscrito.|Type B is issued by a VAT registered company.
+Esa factura ya no se puede cambiar.|Essa nota já não pode ser trocada.|That invoice can no longer be changed.
+Fue una venta sin cliente.|Foi uma venda sem cliente.|It was a sale without a customer.
+Cargalo en Clientes para hacerle factura A.|Cadastre em Clientes para fazer nota A.|Add them under Customers to issue type A.
+Ese CUIT no es válido.|Esse CUIT não é válido.|That tax ID is not valid.`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -4923,4 +4971,6 @@ hacela|hazla
 Corregilo|Corrígelo
 Cargale|Cárgale
 pasala|pásala
-revisalos|revísalos`);
+Devolvelo|Devuélvelo
+Cargalo|Cárgalo
+conectá|conecta`);
