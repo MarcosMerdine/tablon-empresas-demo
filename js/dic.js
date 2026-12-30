@@ -3782,7 +3782,7 @@ Cambió la factura de @ por remito @. Se emitió la @|Trocou a nota de @ por rem
 Cargar CUIT|Cadastrar CUIT|Add tax ID
 Esa factura ya no se puede cambiar desde acá.|Essa nota já não pode ser trocada por aqui.|That invoice can no longer be changed here.
 Podés guardarlo sin CUIT: se le vende con remito y la factura queda pendiente.|Você pode salvar sem CUIT: a venda sai com remessa e a nota fica pendente.|You can save without a tax ID: sales go out with a delivery note and the invoice stays pending.
-Podés guardarlo sin CUIT:|Você pode salvar sem CUIT:|You can save without a tax ID:
+Podés guardarlo sin CUIT:|Você pode salvar sem CUIT:|You can save it without a tax ID:
 se le vende con remito y la factura queda pendiente.|a venda sai com remessa e a nota fica pendente.|sales go out with a delivery note and the invoice stays pending.
 Sin CUIT cargado, va con remito.|Sem CUIT cadastrado, vai com remessa.|No tax ID on file, goes with a delivery note.
 Sin CUIT cargado,|Sem CUIT cadastrado,|No tax ID on file,
@@ -4640,7 +4640,113 @@ Mi día|Meu dia|My day
 Hizo la actividad: @|Fez a atividade: @|Did the activity: @
 Volvió a dejar pendiente: @|Deixou pendente outra vez: @|Set back to pending: @
 Quitó la actividad: @|Removeu a atividade: @|Removed the activity: @
-Le dio una actividad a @: @|Deu uma atividade a @: @|Gave an activity to @: @`);
+Le dio una actividad a @: @|Deu uma atividade a @: @|Gave an activity to @: @
+Confirmá que la plata llegó de verdad.|Confirme que o dinheiro chegou de verdade.|Confirm the money really arrived.
+Traer los pagos que entraron|Trazer os pagamentos que entraram|Bring in the payments received
+La app los cruza por importe,|O app cruza por valor,|The app matches them by amount,
+nombre y número de operación,|nome e número da operação,|name and operation number,
+y valida sola los que coinciden.|e valida sozinho os que batem.|and validates the matches by itself.
+Buscar en Mercado Pago|Buscar no Mercado Pago|Search Mercado Pago
+Subir extracto del banco|Enviar extrato do banco|Upload bank statement
+Anotar uno a mano|Anotar um à mão|Add one by hand
+Quién lo mandó|Quem enviou|Who sent it
+En la demostración los pagos de Mercado Pago son simulados.|Na demonstração os pagamentos do Mercado Pago são simulados.|In the demo, Mercado Pago payments are simulated.
+Sin validar|Sem validar|Not validated
+Sin validar: #|Sem validar: #|Not validated: #
+Plata sin dueño|Dinheiro sem dono|Unidentified money
+Sin dueño: #|Sem dono: #|Unidentified: #
+Validadas: #|Validadas: #|Validated: #
+Acreditada|Creditada|Credited
+No llegó|Não chegou|Not received
+Número repetido|Número repetido|Repeated number
+Sin número de operación|Sem número de operação|No operation number
+Operación #|Operação #|Operation #
+operación #|operação #|operation #
+Se validó sola|Validada sozinha|Validated automatically
+La validó @|Validada por @|Validated by @
+Ese número ya se usó en el pago de @|Esse número já foi usado no pagamento de @|That number was already used in the payment from @
+Pedí el comprobante de nuevo.|Peça o comprovante outra vez.|Ask for the receipt again.
+Está en el comprobante|Está no comprovante|It is on the receipt
+Entraron varios pagos por ese importe.|Entraram vários pagamentos com esse valor.|Several payments of that amount came in.
+¿Cuál es?|Qual é?|Which one?
+Entró un pago por ese importe.|Entrou um pagamento com esse valor.|A payment of that amount came in.
+¿Es éste?|É este?|Is this it?
+Es éste|É este|This one
+Sin nombre|Sem nome|No name
+Todavía no entró un pago por ese importe.|Ainda não entrou um pagamento com esse valor.|No payment of that amount yet.
+La vi en el banco|Vi no banco|I saw it in the bank
+Pedir el comprobante|Pedir o comprovante|Ask for the receipt
+Si no la va a mandar,|Se não vai enviar,|If they will not send it,
+pasala a su deuda.|passe para a dívida.|move it to their debt.
+Pasar @ a la deuda de @|Passar @ para a dívida de @|Move @ to the debt of @
+Fue una venta a consumidor final:|Foi uma venda a consumidor final:|It was a sale to a final consumer:
+no hay una cuenta donde cargarla.|não há uma conta onde lançar.|there is no account to charge.
+Un comprobante no asegura que la plata haya llegado.|Um comprovante não garante que o dinheiro chegou.|A receipt does not guarantee the money arrived.
+Acá ves cuándo la oficina la confirma.|Aqui você vê quando o escritório confirma.|Here you see when the office confirms it.
+Todavía no cobraste con transferencia o QR.|Você ainda não recebeu por transferência ou QR.|You have no transfer or QR payments yet.
+Sólo las del reparto #.|Só as da entrega #.|Only those of route #.
+Ver todas|Ver todas|See all
+Cliente, importe u operación|Cliente, valor ou operação|Customer, amount or operation
+De qué cliente es|De qual cliente é|Which customer is it from
+Cobrarle y hacer recibo|Receber e fazer recibo|Record payment and issue receipt
+No es de un cliente|Não é de um cliente|Not from a customer
+No hay plata sin identificar.|Não há dinheiro sem identificar.|No unidentified money.
+Todavía no hay transferencias validadas.|Ainda não há transferências validadas.|No validated transfers yet.
+No queda ninguna transferencia por validar.|Não resta nenhuma transferência para validar.|No transfers left to validate.
+Validó la transferencia de @ por @|Validou a transferência de @ por @|Validated the transfer from @ for @
+Marcó que no llegó la transferencia de @ por @|Marcou que não chegou a transferência de @ por @|Marked the transfer from @ for @ as not received
+Pasó @ a la deuda de @|Passou @ para a dívida de @|Moved @ to the debt of @
+porque la transferencia no llegó|porque a transferência não chegou|because the transfer did not arrive
+Ese número de operación ya se usó en otro pago.|Esse número de operação já foi usado em outro pagamento.|That operation number was already used in another payment.
+Corregilo primero.|Corrija primeiro.|Fix it first.
+Escribí el número de operación que figura en el banco.|Escreva o número da operação que aparece no banco.|Type the operation number shown by the bank.
+Ese reparto ya está liquidado.|Essa entrega já está liquidada.|That route is already settled.
+Ese pago figura conciliado en el banco.|Esse pagamento aparece conciliado no banco.|That payment is reconciled in the bank.
+Esa venta fue en el mostrador.|Essa venda foi no balcão.|That was a counter sale.
+Cargale la deuda desde Cuentas corrientes.|Lance a dívida em Contas correntes.|Charge the debt from Customer accounts.
+Elegí de qué cliente es.|Escolha de qual cliente é.|Choose which customer it is from.
+Cobró @ de @ y le hizo el recibo #|Recebeu @ de @ e fez o recibo #|Received @ from @ and issued receipt #
+Apartó un pago de @ que no es de un cliente|Separou um pagamento de @ que não é de um cliente|Set aside a payment of @ that is not from a customer
+Poné quién lo mandó o el número de operación.|Coloque quem enviou ou o número da operação.|Enter who sent it or the operation number.
+Ese pago ya estaba cargado.|Esse pagamento já estava lançado.|That payment was already entered.
+Anotó un pago de @|Anotou um pagamento de @|Added a payment of @
+Coincidió y quedó validado|Bateu e ficou validado|It matched and is validated
+No entró ningún pago nuevo.|Não entrou nenhum pagamento novo.|No new payments came in.
+Entraron # pagos nuevos.|Entraram # pagamentos novos.|# new payments came in.
+Entraron # pago nuevo.|Entrou # pagamento novo.|# new payment came in.
+Se validaron solas # transferencias|Foram validadas sozinhas # transferências|# transfers were validated automatically
+Se validó sola # transferencia|Foi validada sozinha # transferência|# transfer was validated automatically
+No encontré la columna Fecha en ese archivo.|Não encontrei a coluna Data nesse arquivo.|I could not find the Date column in that file.
+En ese archivo no hay plata que haya entrado.|Nesse arquivo não há dinheiro que tenha entrado.|That file has no incoming money.
+Transferencias y QR|Transferências e QR|Transfers and QR
+Origen|Origem|Source
+Validar # transferencia|Validar # transferência|Validate # transfer
+Validar # transferencias|Validar # transferências|Validate # transfers
+Falta validar # transferencia|Falta validar # transferência|# transfer still to validate
+Falta validar # transferencias|Falta validar # transferências|# transfers still to validate
+Falta validar # transferencia de este reparto.|Falta validar # transferência desta entrega.|# transfer of this route still to validate.
+Falta validar # transferencias de este reparto.|Falta validar # transferências desta entrega.|# transfers of this route still to validate.
+Validar ahora|Validar agora|Validate now
+Tocá "Buscar en Mercado Pago" o subí el extracto.|Toque em "Buscar no Mercado Pago" ou envie o extrato.|Tap "Search Mercado Pago" or upload the statement.
+Las que coinciden se validan solas.|As que batem são validadas sozinhas.|Matches are validated automatically.
+Transferencia que llegó|Transferência que chegou|Transfer received
+Todavía no tiene factura.|Ainda não tem nota.|It has no invoice yet.
+Hacer la factura|Fazer a nota|Issue the invoice
+La factura suma @ de percepción.|A nota soma @ de percepção.|The invoice adds @ in withholding.
+Avisale al cliente.|Avise o cliente.|Let the customer know.
+Hizo la @ a @|Fez a @ para @|Issued @ to @
+Ese pedido ya no se puede facturar desde acá.|Esse pedido já não pode ser faturado daqui.|That order can no longer be invoiced from here.
+se le hace factura B como consumidor final.|faz-se nota B como consumidor final.|it gets a type B invoice as a final consumer.
+hace falta el DNI o CUIT de @.|é preciso o DNI ou CUIT de @.|the ID or tax ID of @ is required.
+Desde @ hace falta el DNI o CUIT de @.|A partir de @ é preciso o DNI ou CUIT de @.|From @ the ID or tax ID of @ is required.
+Desde @ hay que identificar al comprador.|A partir de @ é preciso identificar o comprador.|From @ the buyer must be identified.
+Elegí o cargá el cliente.|Escolha ou cadastre o cliente.|Choose or add the customer.
+Falta el DNI o CUIT de: @|Falta o DNI ou CUIT de: @|ID or tax ID missing for: @
+Falta el DNI o CUIT para facturarle a: @|Falta o DNI ou CUIT para faturar para: @|ID or tax ID missing to invoice: @
+Entró # pago nuevo.|Entrou # pagamento novo.|# new payment came in.
+Entraron # pagos nuevos|Entraram # pagamentos novos|# new payments came in
+Ninguno coincidió solo,|Nenhum bateu sozinho,|None matched automatically,
+revisalos|confira|check them`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -4813,4 +4919,8 @@ Empezá|Empieza
 hablá|habla
 escaneá|escanea
 Proponé|Propón
-hacela|hazla`);
+hacela|hazla
+Corregilo|Corrígelo
+Cargale|Cárgale
+pasala|pásala
+revisalos|revísalos`);
