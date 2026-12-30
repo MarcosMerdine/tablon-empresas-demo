@@ -4795,7 +4795,124 @@ Esa factura ya no se puede cambiar.|Essa nota já não pode ser trocada.|That in
 Fue una venta sin cliente.|Foi uma venda sem cliente.|It was a sale without a customer.
 Cargalo en Clientes para hacerle factura A.|Cadastre em Clientes para fazer nota A.|Add them under Customers to issue type A.
 Ese CUIT no es válido.|Esse CUIT não é válido.|That tax ID is not valid.
-Cambiar el tipo de factura durante el reparto|Trocar o tipo de nota durante a entrega|Change the invoice type during the route`);
+Cambiar el tipo de factura durante el reparto|Trocar o tipo de nota durante a entrega|Change the invoice type during the route
+Conectar con ARCA|Conectar com a ARCA|Connect to ARCA
+Datos fiscales, certificado y punto de venta.|Dados fiscais, certificado e ponto de venda.|Tax details, certificate and point of sale.
+En esta demostración se imita la respuesta de ARCA.|Nesta demonstração a resposta da ARCA é imitada.|This demo imitates ARCA's response.
+En la versión instalada se conecta de verdad.|Na versão instalada a conexão é real.|The installed version really connects.
+Son cuatro pasos y se hacen una sola vez.|São quatro passos e se fazem uma única vez.|There are four steps and you do them only once.
+Necesitás la clave fiscal de la empresa, con nivel #.|Você precisa da chave fiscal da empresa, com nível #.|You need the company's tax key, level #.
+Copiar los pasos para mi contador|Copiar os passos para meu contador|Copy the steps for my accountant
+Datos fiscales de la empresa|Dados fiscais da empresa|Company tax details
+Salen impresos en cada factura.|Saem impressos em cada nota.|They are printed on every invoice.
+Copialos de la constancia de inscripción.|Copie do comprovante de inscrição.|Copy them from the registration certificate.
+Podés inventar los datos.|Você pode inventar os dados.|You can make up the details.
+Un CUIT de prueba:|Um CUIT de teste:|A test tax ID:
+Domicilio fiscal|Endereço fiscal|Tax address
+Número de Ingresos Brutos, o “Exento”|Número de Ingresos Brutos, ou “Exento”|Gross income tax number, or “Exento”
+Sacar el certificado|Tirar o certificado|Get the certificate
+Dar permiso para facturar|Dar permissão para faturar|Allow invoicing
+Elegir el punto de venta|Escolher o ponto de venda|Choose the point of sale
+El certificado es la llave con la que ARCA reconoce a tu empresa.|O certificado é a chave com que a ARCA reconhece sua empresa.|The certificate is the key ARCA uses to recognize your company.
+Lo sacás una vez.|Você tira uma vez.|You get it once.
+Descargar el archivo para ARCA|Baixar o arquivo para a ARCA|Download the file for ARCA
+Probar antes, sin validez fiscal|Testar antes, sem validade fiscal|Try it first, with no tax validity
+Usa el entorno de prueba de ARCA.|Usa o ambiente de teste da ARCA.|It uses ARCA's test environment.
+El certificado se saca en el servicio “WSASS”, y las facturas que salgan no valen.|O certificado é tirado no serviço “WSASS”, e as notas emitidas não valem.|You get the certificate in the “WSASS” service, and those invoices are not valid.
+Es para quien quiera ensayar.|É para quem quer ensaiar.|It is for anyone who wants to practice.
+Descargar el archivo otra vez|Baixar o arquivo outra vez|Download the file again
+Entrá a ARCA con la clave fiscal de quien administra la empresa.|Entre na ARCA com a chave fiscal de quem administra a empresa.|Sign in to ARCA with the tax key of whoever manages the company.
+Abrí “Administración de Certificados Digitales”.|Abra “Administración de Certificados Digitales”.|Open “Administración de Certificados Digitales”.
+Si no aparece, sumalo desde “Administrador de Relaciones”, con “Adherir servicio”.|Se não aparecer, adicione em “Administrador de Relaciones”, com “Adherir servicio”.|If it isn't listed, add it from “Administrador de Relaciones” with “Adherir servicio”.
+Elegí la empresa que va a facturar.|Escolha a empresa que vai faturar.|Choose the company that will invoice.
+Tocá “Agregar alias”.|Toque em “Agregar alias”.|Tap “Agregar alias”.
+En alias escribí|Em alias escreva|As the alias type
+y elegí el archivo que descargaste.|e escolha o arquivo que baixou.|and choose the file you downloaded.
+En alias escribí tablonempresas y elegí el archivo que descargaste.|Em alias escreva tablonempresas e escolha o arquivo que baixou.|As the alias type tablonempresas and choose the file you downloaded.
+Entrá a “Ver”, y descargá el certificado.|Entre em “Ver” e baixe o certificado.|Go to “Ver” and download the certificate.
+Es un archivo que termina en .crt.|É um arquivo que termina em .crt.|It is a file ending in .crt.
+Abrir ARCA|Abrir a ARCA|Open ARCA
+Cargar el certificado que te dio ARCA|Enviar o certificado que a ARCA deu|Upload the certificate ARCA gave you
+Si cambiás el entorno, hay que empezar de nuevo.|Se mudar o ambiente, é preciso começar de novo.|If you change the environment, you have to start over.
+Le decís a ARCA que ese certificado puede hacer facturas de tu empresa.|Você diz à ARCA que esse certificado pode emitir notas da sua empresa.|You tell ARCA that this certificate may issue your company's invoices.
+En ARCA, abrí “Administrador de Relaciones de Clave Fiscal” y elegí la empresa.|Na ARCA, abra “Administrador de Relaciones de Clave Fiscal” e escolha a empresa.|In ARCA, open “Administrador de Relaciones de Clave Fiscal” and choose the company.
+Tocá “Nueva Relación” y después “Buscar”.|Toque em “Nueva Relación” e depois em “Buscar”.|Tap “Nueva Relación” and then “Buscar”.
+Elegí ARCA, “WebServices” y “Facturación Electrónica”.|Escolha ARCA, “WebServices” e “Facturación Electrónica”.|Choose ARCA, “WebServices” and “Facturación Electrónica”.
+En representante tocá “Buscar” y, en computador fiscal, elegí|Em representante toque em “Buscar” e, em computador fiscal, escolha|Under representante tap “Buscar” and, under computador fiscal, choose
+En representante tocá “Buscar” y, en computador fiscal, elegí tablonempresas.|Em representante toque em “Buscar” e, em computador fiscal, escolha tablonempresas.|Under representante tap “Buscar” and, under computador fiscal, choose tablonempresas.
+Tocá “Confirmar” las dos veces.|Toque em “Confirmar” nas duas vezes.|Tap “Confirmar” both times.
+Es el número con el que empiezan tus facturas.|É o número com que começam suas notas.|It is the number your invoices start with.
+Tiene que ser uno nuevo, sólo para esta app.|Tem que ser um novo, só para este app.|It has to be a new one, only for this app.
+En ARCA, abrí “Administración de puntos de venta y domicilios” y elegí la empresa.|Na ARCA, abra “Administración de puntos de venta y domicilios” e escolha a empresa.|In ARCA, open “Administración de puntos de venta y domicilios” and choose the company.
+Entrá a “A/B/M de puntos de venta” y tocá “Agregar”.|Entre em “A/B/M de puntos de venta” e toque em “Agregar”.|Go to “A/B/M de puntos de venta” and tap “Agregar”.
+Poné un número que no uses en otro sistema.|Coloque um número que não use em outro sistema.|Enter a number you don't use in another system.
+En sistema elegí “RECE para aplicativo y web services”.|Em sistema escolha “RECE para aplicativo y web services”.|Under sistema choose “RECE para aplicativo y web services”.
+En sistema elegí la opción de Factura Electrónica que dice “Web Services”.|Em sistema escolha a opção de Factura Electrónica que diz “Web Services”.|Under sistema choose the Factura Electrónica option that says “Web Services”.
+Buscar mis puntos de venta|Buscar meus pontos de venda|Find my points of sale
+ARCA tiene habilitados estos:|A ARCA tem habilitados estes:|ARCA has these enabled:
+¿Ya hiciste los pasos # y #?|Já fez os passos # e #?|Have you done steps # and #?
+Se comprueba con ARCA, sin hacer ninguna factura.|Verifica com a ARCA, sem emitir nenhuma nota.|This checks with ARCA without issuing any invoice.
+Si falta algo, te dice qué paso.|Se faltar algo, diz qual passo.|If something is missing, it tells you which step.
+ARCA todavía no muestra ningún punto de venta para esta app.|A ARCA ainda não mostra nenhum ponto de venda para este app.|ARCA does not show any point of sale for this app yet.
+Si lo acabás de crear, esperá unos minutos.|Se acabou de criar, espere alguns minutos.|If you just created it, wait a few minutes.
+ARCA está conectada|A ARCA está conectada|ARCA is connected
+Las facturas salen autorizadas, con CAE y código QR.|As notas saem autorizadas, com CAE e código QR.|Invoices go out authorized, with CAE and QR code.
+Comprobar que funciona|Verificar que funciona|Check that it works
+Datos fiscales|Dados fiscais|Tax details
+El CUIT no se cambia con ARCA conectada.|O CUIT não muda com a ARCA conectada.|The tax ID can't be changed while ARCA is connected.
+Renovar el certificado|Renovar o certificado|Renew the certificate
+Hacelo antes de que venza.|Faça antes que vença.|Do it before it expires.
+Mientras tanto seguís facturando.|Enquanto isso continua faturando.|You keep invoicing in the meantime.
+Desconectar ARCA|Desconectar a ARCA|Disconnect ARCA
+Las facturas que hagas desconectada quedan sin CAE y no tienen validez fiscal.|As notas feitas sem conexão ficam sem CAE e não têm validade fiscal.|Invoices made while disconnected have no CAE and no tax validity.
+Es el entorno de prueba: las facturas no tienen validez fiscal.|É o ambiente de teste: as notas não têm validade fiscal.|This is the test environment: invoices have no tax validity.
+Para renovar, en vez de “Agregar alias” entrá al alias|Para renovar, em vez de “Agregar alias” entre no alias|To renew, instead of “Agregar alias” open the alias
+y tocá “Agregar certificado”.|e toque em “Agregar certificado”.|and tap “Agregar certificado”.
+Así no hay que repetir el permiso.|Assim não é preciso repetir a permissão.|That way you don't have to repeat the permission.
+Conectar la facturación con ARCA|Conectar o faturamento com a ARCA|Connect invoicing to ARCA
+Mandame el certificado (.crt) y el número de punto de venta.|Me envie o certificado (.crt) e o número do ponto de venda.|Send me the certificate (.crt) and the point of sale number.
+Guardó los datos fiscales de la empresa|Salvou os dados fiscais da empresa|Saved the company tax details
+Falta el domicilio fiscal.|Falta o endereço fiscal.|The tax address is missing.
+Falta el número de Ingresos Brutos.|Falta o número de Ingresos Brutos.|The gross income tax number is missing.
+Falta el inicio de actividades.|Falta o início de atividades.|The start date of activities is missing.
+Archivo descargado.|Arquivo baixado.|File downloaded.
+Subilo en ARCA.|Envie na ARCA.|Upload it in ARCA.
+En la versión instalada se descarga el archivo para subir en ARCA.|Na versão instalada baixa o arquivo para enviar na ARCA.|The installed version downloads the file to upload in ARCA.
+ARCA responde bien.|A ARCA responde bem.|ARCA is responding.
+Está todo en orden.|Está tudo em ordem.|Everything is in order.
+Tu empresa ya factura con ARCA.|Sua empresa já fatura com a ARCA.|Your company now invoices with ARCA.
+Pegalo en un mensaje para tu contador.|Cole em uma mensagem para seu contador.|Paste it in a message to your accountant.
+Para cambiar el CUIT, primero desconectá ARCA.|Para mudar o CUIT, primeiro desconecte a ARCA.|To change the tax ID, disconnect ARCA first.
+Renovar el certificado de ARCA|Renovar o certificado da ARCA|Renew the ARCA certificate
+Descargá el archivo, renovalo en ARCA y cargá el nuevo.|Baixe o arquivo, renove na ARCA e envie o novo.|Download the file, renew it in ARCA and upload the new one.
+Si vence, no salen facturas.|Se vencer, não saem notas.|If it expires, no invoices go out.
+Para que las facturas salgan autorizadas|Para que as notas saiam autorizadas|So invoices go out authorized
+Falta el punto de venta.|Falta o ponto de venda.|The point of sale is missing.
+ARCA dice que el punto de venta # no está habilitado para sistemas como este.|A ARCA diz que o ponto de venda # não está habilitado para sistemas como este.|ARCA says point of sale # is not enabled for systems like this one.
+Los habilitados son:|Os habilitados são:|The enabled ones are:
+Los habilitados son: @|Os habilitados são: @|The enabled ones are: @
+Fijate que sea del tipo “Web Services”.|Confira que seja do tipo “Web Services”.|Make sure it is of the “Web Services” type.
+ARCA ya dio un permiso hace un rato y todavía está vigente.|A ARCA já deu uma permissão há pouco e ela ainda vale.|ARCA granted a permit a while ago and it is still valid.
+Volvé a probar en unos minutos.|Tente de novo em alguns minutos.|Try again in a few minutes.
+El certificado está vencido.|O certificado está vencido.|The certificate has expired.
+Sacá uno nuevo en ARCA.|Tire um novo na ARCA.|Get a new one in ARCA.
+ARCA no reconoce ese certificado.|A ARCA não reconhece esse certificado.|ARCA does not recognize that certificate.
+Revisá que lo hayas sacado para esta empresa y en el entorno correcto.|Confira se foi tirado para esta empresa e no ambiente certo.|Check that you got it for this company and in the right environment.
+Falta el permiso para facturar, o ARCA todavía no lo tomó.|Falta a permissão para faturar, ou a ARCA ainda não a registrou.|The invoicing permission is missing, or ARCA has not picked it up yet.
+Revisá el paso #.|Confira o passo #.|Check step #.
+Si lo acabás de hacer, esperá unos minutos y probá otra vez.|Se acabou de fazer, espere alguns minutos e tente de novo.|If you just did it, wait a few minutes and try again.
+ARCA no está respondiendo.|A ARCA não está respondendo.|ARCA is not responding.
+No es un problema de tus datos.|Não é um problema dos seus dados.|It is not a problem with your details.
+Probá en un rato.|Tente daqui a pouco.|Try again later.
+Ese certificado no corresponde a este pedido.|Esse certificado não corresponde a este pedido.|That certificate does not match this request.
+Ese certificado está vencido.|Esse certificado está vencido.|That certificate has expired.
+Ese archivo no es el certificado.|Esse arquivo não é o certificado.|That file is not the certificate.
+Tiene que ser el .crt que descargaste de ARCA.|Tem que ser o .crt que você baixou da ARCA.|It has to be the .crt you downloaded from ARCA.
+El certificado es de otro CUIT.|O certificado é de outro CUIT.|The certificate belongs to another tax ID.
+Hay que empezar de nuevo con el paso #.|É preciso recomeçar pelo passo #.|You have to start again from step #.
+Ver la conexión|Ver a conexão|View the connection
+Primero descargá el archivo para ARCA.|Primeiro baixe o arquivo para a ARCA.|First download the file for ARCA.
+Falta el certificado.|Falta o certificado.|The certificate is missing.`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -4974,4 +5091,15 @@ Cargale|Cárgale
 pasala|pásala
 Devolvelo|Devuélvelo
 Cargalo|Cárgalo
-conectá|conecta`);
+conectá|conecta
+Copialos|Cópialos
+sacás|sacas
+sumalo|súmalo
+Entrá|Entra
+decís|dices
+acabás|acabas
+seguís|sigues
+desconectá|desconecta
+renovalo|renuévalo
+Sacá|Saca
+cambiás|cambias`);
