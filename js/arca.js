@@ -10,7 +10,7 @@ const arS=async(m,b)=>{if(window.SRV)return api('arca/'+m,b);await new Promise(r
  else if(m==='puntos')return{l:[4]};
  else if(b.no){a.activa=0}else{if(!(+b.pv>0))return{paso:4,error:'Falta el punto de venta.'};if(+b.pv!==4)return{paso:4,error:`ARCA dice que el punto de venta ${+b.pv} no está habilitado para sistemas como este. Los habilitados son: 4.`};a.pv=+b.pv;a.activa=1;return{ultimo:0}}
  return{ok:1}};
-const arH=(f,k)=>{if(AX.q)return false;AX.q=k||1;AX.er=null;users();(async()=>{try{const r=await f();if(r?.error)AX.er=r}catch(e){AX.er={paso:0,error:e.message}}AX.q=0;AX.k=0;users();save();if(AX.er)setTimeout(()=>document.querySelector('.aer')?.scrollIntoView({block:'center'}),60)})();return false};
+const arH=(f,k)=>{if(AX.q)return false;AX.q=k||1;AX.er=null;users();(async()=>{try{const r=await f();if(r?.error)AX.er=r}catch(e){AX.er={paso:0,error:e.message}}AX.q=0;AX.k=0;users();save();if(AX.er)setTimeout(()=>{const a=document.querySelector('.aer'),d=a?.closest('details');if(d)d.open=true;a?.scrollIntoView({block:'center'})},60)})();return false};
 const arB=(a,t,k,c='go wide')=>`<button data-h="${a}" class="${c}" style="margin-top:12px" ${AX.q?'disabled':''}>${AX.q===k?'Un momento…':t}</button>`;
 const arX=n=>AX.er&&(AX.er.paso||0)===n?`<p class="nota aer" role="alert">${ico('circle-alert',18)}<span><b>${esc(AX.er.error)}</b></span></p>`:'';
 const arO=(l)=>`<ol class="apa">${l.map(x=>`<li>${x}</li>`).join('')}</ol>`,arU=`<a class="bt" href="https://auth.afip.gob.ar/contribuyente_/login.xhtml" target="_blank" rel="noopener">Abrir ARCA</a>`;
