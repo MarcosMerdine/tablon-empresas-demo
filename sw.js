@@ -1,5 +1,5 @@
 // Guarda la demo en el dispositivo: abre aunque no haya señal y siempre busca primero lo más nuevo
-const V='demo-8cecee2125';
+const V='demo-a5aff884ec';
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(async c=>{const h=await(await fetch('./',{cache:'reload'})).text(),l=[...h.matchAll(/(?:src|href)="((?:js\/|app\.|logo|icono|manifest)[^"]*)"/g)].map(m=>m[1]);await c.addAll(['./',...new Set(l)].map(u=>new Request(u,{cache:'reload'})))}).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k.startsWith('demo-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;

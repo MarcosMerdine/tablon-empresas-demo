@@ -4794,7 +4794,8 @@ La B la hace un responsable inscripto.|A B é feita por um responsável inscrito
 Esa factura ya no se puede cambiar.|Essa nota já não pode ser trocada.|That invoice can no longer be changed.
 Fue una venta sin cliente.|Foi uma venda sem cliente.|It was a sale without a customer.
 Cargalo en Clientes para hacerle factura A.|Cadastre em Clientes para fazer nota A.|Add them under Customers to issue type A.
-Ese CUIT no es válido.|Esse CUIT não é válido.|That tax ID is not valid.`);
+Ese CUIT no es válido.|Esse CUIT não é válido.|That tax ID is not valid.
+Cambiar el tipo de factura durante el reparto|Trocar o tipo de nota durante a entrega|Change the invoice type during the route`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
