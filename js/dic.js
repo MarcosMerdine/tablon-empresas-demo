@@ -4912,7 +4912,35 @@ El certificado es de otro CUIT.|O certificado é de outro CUIT.|The certificate 
 Hay que empezar de nuevo con el paso #.|É preciso recomeçar pelo passo #.|You have to start again from step #.
 Ver la conexión|Ver a conexão|View the connection
 Primero descargá el archivo para ARCA.|Primeiro baixe o arquivo para a ARCA.|First download the file for ARCA.
-Falta el certificado.|Falta o certificado.|The certificate is missing.`);
+Falta el certificado.|Falta o certificado.|The certificate is missing.
+Se va a refacturar con precio viejo|Vai ser refaturado com o preço antigo|It will be re-invoiced at the old price
+El precio cambió después de esta factura.|O preço mudou depois desta nota.|The price changed after this invoice.
+Se mantiene el que figura en ella.|Mantém-se o que consta nela.|The price shown on it is kept.
+Precios por unidad, con IVA.|Preços por unidade, com IVA.|Unit prices, VAT included.
+En la factura @. Hoy @|Na nota @. Hoje @|On the invoice @. Today @
+En la factura @.|Na nota @.|On the invoice @.
+Hoy @|Hoje @|Today @
+Y # productos más.|E mais # produtos.|And # more products.
+Con los precios de hoy serían @ más.|Com os preços de hoje seriam @ a mais.|At today's prices it would be @ more.
+Con los precios de hoy serían @ menos.|Com os preços de hoje seriam @ a menos.|At today's prices it would be @ less.
+Se refactura con los mismos precios de la factura.|Refatura-se com os mesmos preços da nota.|It is re-invoiced at the same prices as the invoice.
+Se refactura con los mismos precios|Refatura-se com os mesmos preços|Re-invoiced at the same prices
+Refacturar con precio viejo|Refaturar com o preço antigo|Re-invoice at the old price
+Sale la nota de crédito de esta factura y una nueva igual.|Sai a nota de crédito desta nota e uma nova igual.|A credit note for this invoice and an identical new one are issued.
+Esta factura está anulada.|Esta nota está anulada.|This invoice is cancelled.
+Sale una nueva igual.|Sai uma nova igual.|An identical new one is issued.
+Se mantuvo el precio viejo|Manteve-se o preço antigo|The old price was kept
+Se mantuvo el precio viejo.|Manteve-se o preço antigo.|The old price was kept.
+Reemplaza a @ y mantiene sus precios|Substitui @ e mantém seus preços|Replaces @ and keeps its prices
+Refacturó a @: @|Refaturou para @: @|Re-invoiced @: @
+Esa factura ya no se puede refacturar.|Essa nota já não pode ser refaturada.|That invoice can no longer be re-invoiced.
+Para factura A, el cliente tiene que tener CUIT y ser responsable inscripto o monotributista.|Para nota A, o cliente precisa ter CUIT e ser responsable inscripto ou monotributista.|For invoice A, the customer needs a tax ID and must be responsable inscripto or monotributista.
+Con los precios de hoy serían $ # más.|Com os preços de hoje seriam $ # a mais.|At today's prices it would be $ # more.
+Con los precios de hoy serían $ # menos.|Com os preços de hoje seriam $ # a menos.|At today's prices it would be $ # less.
+Refacturó a @:|Refaturou para @:|Re-invoiced @:
+Reemplaza a Factura A # y mantiene sus precios|Substitui a Nota A # e mantém seus preços|Replaces Invoice A # and keeps its prices
+Reemplaza a Factura B # y mantiene sus precios|Substitui a Nota B # e mantém seus preços|Replaces Invoice B # and keeps its prices
+Reemplaza a Factura C # y mantiene sus precios|Substitui a Nota C # e mantém seus preços|Replaces Invoice C # and keeps its prices`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
