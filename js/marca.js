@@ -1,6 +1,6 @@
 // Logo de cada empresa: en el encabezado, el menú, los papeles y las imágenes
 let LJ={k:0};
-const inicE=()=>(S.emp.n||'').split(/\s+/).filter(w=>w.length>2||/^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0,2).map(w=>w[0]).join('').toUpperCase()||'E';
+const inicE=()=>(S.emp.n||'').split(/\s+/).filter(w=>w.length>2&&w!=='del'||/^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0,2).map(w=>w[0]).join('').toUpperCase()||'E';
 const marE=(c='')=>S.emp.logo?`<img class="lge ${c}" src="${esc(S.emp.logo)}" alt="Logo de ${esc(S.emp.n)}">`:`<span class="lge lgi ${c}" aria-hidden="true">${esc(inicE())}</span>`;
 // copia en JPEG para los PDF, que no aceptan otros formatos
 function prepL(){const k=S.emp.logo||'';if(LJ.k===k)return;const y=LJ={k};window.recL?.();if(!k)return;const i=new Image;i.onload=()=>{if(LJ!==y)return;const w=i.naturalWidth||300,h=i.naturalHeight||300,z=Math.min(2,480/w,240/h),c=document.createElement('canvas');c.width=Math.max(1,Math.round(w*z));c.height=Math.max(1,Math.round(h*z));const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);y.j=c.toDataURL('image/jpeg',.9);y.r=c.width/c.height};i.src=k}

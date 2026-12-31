@@ -3533,7 +3533,7 @@ Crear acceso|Criar acesso|Create access
 Generar otra contraseña|Gerar outra senha|Generate another password
 Usuario|Usuário|User
 Contraseña temporal|Senha temporária|Temporary password
-Pasale estos datos|Passe estes dados|Give them these details
+Pasale estos datos|Passe estes dados|Share these details
 Se muestra una sola vez|Aparece uma única vez|Shown only once
 Al entrar va a elegir la suya|Ao entrar, a pessoa escolhe a dela|They will choose their own when signing in
 Copiar para enviar|Copiar para enviar|Copy to send
@@ -5213,7 +5213,137 @@ Evaluación del equipo|Avaliação da equipe|Team review
 Sin rubro|Sem categoria|No category
 Se guardan los últimos #.|São guardados os últimos #.|The last # are kept.
 El cumplimiento es el promedio entre objetivos y actividades hechas.|O cumprimento é a média entre metas e atividades feitas.|Achievement is the average of goals and activities done.
-Cada objetivo suma hasta # % y no cuentan las actividades que están en fecha.|Cada meta soma até # % e não contam as atividades que estão no prazo.|Each goal counts up to # %, and activities still on time are not counted.`);
+Cada objetivo suma hasta # % y no cuentan las actividades que están en fecha.|Cada meta soma até # % e não contam as atividades que estão no prazo.|Each goal counts up to # %, and activities still on time are not counted.
+Salir|Sair|Log out
+Empresas activas|Empresas ativas|Active companies
+Personas que la usan|Pessoas que usam|People using it
+Empresa nueva|Nova empresa|New company
+Nombre de quien la va a administrar|Nome de quem vai administrá-la|Name of the person who will manage it
+Usuario de quien la va a administrar|Usuário de quem vai administrá-la|Username of the person who will manage it
+Empresas|Empresas|Companies
+Nombre o CUIT|Nome ou CUIT|Name or CUIT
+Necesitan atención (#)|Precisam de atenção (#)|Need attention (#)
+En puesta en marcha|Em implantação|Being set up
+Suspendidas|Suspensas|Suspended
+Suspendida|Suspensa|Suspended
+Último uso|Último uso|Last used
+Más nuevas|Mais novas|Newest
+Se usó hoy|Usada hoje|Used today
+Se usó ayer|Usada ontem|Used yesterday
+Último uso hace # días|Último uso há # dias|Last used # days ago
+Nunca entró nadie|Ninguém entrou ainda|Nobody has logged in yet
+Nadie la usa hace # días|Ninguém usa há # dias|Nobody has used it for # days
+# de # módulos.|# de # módulos.|# of # modules.
+Administrar|Administrar|Manage
+Todavía no conectó ARCA|Ainda não conectou a ARCA|ARCA not connected yet
+Tiene un problema con ARCA|Tem um problema com a ARCA|Has a problem with ARCA
+Vende # % menos que los # días anteriores|Vende # % menos que nos # dias anteriores|Selling # % less than in the previous # days
+El certificado de ARCA vence en # días|O certificado da ARCA vence em # dias|The ARCA certificate expires in # days
+# de # pasos|# de # passos|# of # steps
+Las empresas son de ejemplo.|As empresas são de exemplo.|These are sample companies.
+Podés entrar, cambiarlas y crear otras: queda todo en este navegador.|Você pode entrar, alterá-las e criar outras: tudo fica neste navegador.|You can enter them, change them and create others: everything stays in this browser.
+Podés entrar,|Você pode entrar,|You can enter them,
+cambiarlas y crear otras:|alterá-las e criar outras:|change them and create others:
+queda todo en este navegador.|tudo fica neste navegador.|everything stays in this browser.
+Volver todas a los datos de ejemplo|Voltar todas aos dados de exemplo|Reset all to sample data
+Panel del creador|Painel do criador|Creator panel
+Abrir el panel|Abrir o painel|Open the panel
+Para el dueño de Tablón Empresas:|Para o dono do Tablón Empresas:|For the owner of Tablón Empresas:
+todas las empresas en un lugar.|todas as empresas em um só lugar.|all companies in one place.
+Mirá cómo va cada una,|Veja como vai cada uma,|See how each one is doing,
+entrá a la que quieras,|entre na que quiser,|enter any of them,
+elegí sus módulos y creá otras.|escolha seus módulos e crie outras.|choose its modules and create others.
+Empresa de ejemplo:|Empresa de exemplo:|Sample company:
+Volver a todas las empresas|Voltar a todas as empresas|Back to all companies
+Entrar a esta empresa|Entrar nesta empresa|Enter this company
+Los # días anteriores|Os # dias anteriores|The previous # days
+# días anteriores|# dias anteriores|Previous # days
+Contra los # anteriores|Contra os # anteriores|Versus the previous #
+Le deben sus clientes|Os clientes devem|Owed by its customers
+Le deben|Devem a ela|Owed to it
+Pedidos sin entregar|Pedidos sem entregar|Undelivered orders
+Módulos activos|Módulos ativos|Active modules
+ARCA|ARCA|ARCA
+CUIT|CUIT|CUIT
+Creada|Criada|Created
+Uso|Uso|Usage
+Código para entrar|Código para entrar|Login code
+Lo que apagues deja de verse para toda la empresa.|O que você desligar deixa de aparecer para toda a empresa.|Whatever you turn off disappears for the whole company.
+Los datos no se borran.|Os dados não são apagados.|No data is deleted.
+Guardar el nombre|Salvar o nome|Save name
+Suspender la empresa|Suspender a empresa|Suspend the company
+La empresa está suspendida|A empresa está suspensa|The company is suspended
+Nadie de esa empresa va a poder entrar.|Ninguém dessa empresa vai poder entrar.|Nobody from that company will be able to log in.
+Los datos quedan guardados y la podés activar cuando quieras.|Os dados ficam salvos e você pode ativá-la quando quiser.|Its data is kept and you can reactivate it at any time.
+Al activarla, todos vuelven a entrar con sus usuarios.|Ao ativá-la, todos voltam a entrar com seus usuários.|Once active, everyone can log in again with their usernames.
+Copiar|Copiar|Copy
+Copias|Cópias|Backups
+Usuario:|Usuário:|Username:
+Descargar|Baixar|Download
+Nueva contraseña|Nova senha|New password
+Sin usuario para entrar|Sem usuário para entrar|No username yet
+Se guarda una por día, sola.|Uma é salva por dia, automaticamente.|One is saved automatically every day.
+Se guarda una por día,|Uma é salva por dia,|One is saved every day,
+sola.|automaticamente.|automatically.
+Quedan las últimas #.|Ficam as últimas #.|The last # are kept.
+Como estaba antes de volver atrás|Como estava antes de voltar atrás|As it was before going back
+Volver a esta|Voltar a esta|Restore this one
+Hacer una copia ahora|Fazer uma cópia agora|Back up now
+Contraseña del panel|Senha do painel|Panel password
+La contraseña no coincide.|A senha não confere.|Wrong password.
+No hay conexión con el servidor.|Não há conexão com o servidor.|Can't reach the server.
+Algo falló.|Algo falhou.|Something went wrong.
+Todavía no empezó.|Ainda não começou.|It hasn't started yet.
+Vas a poder entrar cuando su gerente haga la puesta en marcha.|Você vai poder entrar quando o gerente fizer a implantação.|You'll be able to enter once its manager completes the setup.
+Los módulos se eligen cuando la empresa empieza.|Os módulos são escolhidos quando a empresa começa.|Modules are chosen when the company starts.
+Todavía no hay copias.|Ainda não há cópias.|No backups yet.
+Todavía no hay cambios registrados.|Ainda não há mudanças registradas.|No changes recorded yet.
+Todavía no hay personas.|Ainda não há pessoas.|No people yet.
+No hay empresas con esos filtros.|Não há empresas com esses filtros.|No companies match those filters.
+@ quedó con los módulos de comercio.|@ ficou com os módulos de comércio.|@ now has the store modules.
+@ quedó con los módulos de distribuidora.|@ ficou com os módulos de distribuidora.|@ now has the distributor modules.
+@ quedó con los módulos de mayorista grande.|@ ficou com os módulos de atacadista grande.|@ now has the large wholesaler modules.
+Ya puede entrar.|Já pode entrar.|They can log in now.
+Ya no puede entrar.|Já não pode entrar.|They can no longer log in.
+¿Generar otra contraseña?|Gerar outra senha?|Generate another password?
+La anterior deja de servir.|A anterior deixa de funcionar.|The previous one stops working.
+Contraseña nueva lista.|Nova senha pronta.|New password ready.
+@ está activa.|@ está ativa.|@ is active.
+@ quedó suspendida.|@ ficou suspensa.|@ is now suspended.
+Copia guardada.|Cópia salva.|Backup saved.
+¿Volver a esa copia?|Voltar a essa cópia?|Restore that backup?
+Lo que cargaron después se saca, y queda guardado en otra copia.|O que foi carregado depois é retirado, e fica salvo em outra cópia.|Anything entered later is removed, and kept in another backup.
+Lo que cargaron después se saca,|O que foi carregado depois é retirado,|Anything entered later is removed,
+y queda guardado en otra copia.|e fica salvo em outra cópia.|and kept in another backup.
+¿Volver igual?|Voltar mesmo assim?|Restore anyway?
+volvió a esa copia.|voltou a essa cópia.|that backup was restored.
+Ya hay una empresa con ese nombre.|Já existe uma empresa com esse nome.|There is already a company with that name.
+@ ya está creada.|@ já está criada.|@ has been created.
+Nombre cambiado.|Nome alterado.|Name changed.
+Módulo activado:|Módulo ativado:|Module turned on:
+Módulo apagado:|Módulo desligado:|Module turned off:
+También:|Também:|Also:
+Facturado sin IVA|Faturado sem IVA|Invoiced before VAT
+Todas las empresas|Todas as empresas|All companies
+Pasar a otra empresa|Passar para outra empresa|Switch company
+Creador|Criador|Creator
+Entró el creador de la app|O criador do app entrou|The app creator entered
+Activó a @|Ativou @|Reactivated @
+Suspendió a @|Suspendeu @|Suspended @
+Cambió los módulos de la empresa|Mudou os módulos da empresa|Changed the company's modules
+Activó un módulo:|Ativou um módulo:|Turned on a module:
+Apagó un módulo:|Desligou um módulo:|Turned off a module:
+Dejó los módulos de comercio|Deixou os módulos de comércio|Set the store modules
+Dejó los módulos de distribuidora|Deixou os módulos de distribuidora|Set the distributor modules
+Dejó los módulos de mayorista grande|Deixou os módulos de atacadista grande|Set the large wholesaler modules
+Cambió el nombre de la empresa a @|Mudou o nome da empresa para @|Changed the company name to @
+La empresa todavía no empezó.|A empresa ainda não começou.|The company hasn't started yet.
+No encontré a esa persona.|Não encontrei essa pessoa.|Couldn't find that person.
+Esa persona no tiene usuario para entrar.|Essa pessoa não tem usuário para entrar.|That person has no username.
+Falta el nombre de la empresa.|Falta o nome da empresa.|The company name is missing.
+Esta empresa está suspendida.|Esta empresa está suspensa.|This company is suspended.
+Nadie puede entrar hasta que el creador la active.|Ninguém pode entrar até que o criador a ative.|Nobody can log in until the creator reactivates it.
+Se muestra una sola vez.|É mostrado uma única vez.|Shown only once.`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -5407,4 +5537,8 @@ cambiás|cambias
 tildás|tildas
 agregás|agregas
 actualizá|actualiza
-sabés|sabes`);
+sabés|sabes
+
+mirá|mira
+entrá|entra
+pasale|pásale`);
