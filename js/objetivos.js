@@ -4,7 +4,7 @@ const OT={ventas:['Ventas en pesos','$','zp','Entregado, sin IVA.'],alta:['Clien
 const PE={mes:'Este mes',sem:'Esta semana'};
 const rango=p=>{const t=new Date;t.setHours(12);let a,b;if(p==='sem'){a=new Date(t);a.setDate(t.getDate()-(t.getDay()+6)%7);b=new Date(a);b.setDate(a.getDate()+6)}else{a=new Date(t.getFullYear(),t.getMonth(),1,12);b=new Date(t.getFullYear(),t.getMonth()+1,0,12)}const n=(x,y)=>{let k=0;for(const d=new Date(x);d<=y;d.setDate(d.getDate()+1))if(d.getDay())k++;return k};return{a:iso(a),b:iso(b),av:n(a,t)/n(a,b),q:n(t,b)-1}};
 const gente=()=>S.users.filter(u=>u.on&&u.r.some(r=>['ven1','ven2','pop'].includes(r)));
-function valO(o){const{a,b}=rango(o.per),eq=!o.u,z=i=>!o.z||cid(i)?.z===o.z,mia=i=>eq||cid(i)?.vd===o.u,d=x=>x>=a&&x<=b;
+function valO(o,R){const{a,b}=R||rango(o.per),eq=!o.u,z=i=>!o.z||cid(i)?.z===o.z,mia=i=>eq||cid(i)?.vd===o.u,d=x=>x>=a&&x<=b;
  const fs=()=>filas(a,b).filter(r=>(eq||r.vd===o.u)&&(!o.z||z(r.c))),vs=()=>[...(S.hx?S.hvr:[]),...S.vr].filter(v=>d(v.d)&&(eq||v.u===o.u)&&z(v.c)),pa=l=>o.p?l[0]===o.p:true;
  switch(o.t){case'ventas':return sum1(fs().flatMap(r=>r.l.filter(pa).map(l=>l[2])));case'prod':return sum1(fs().flatMap(r=>r.l.filter(pa).map(l=>l[1])));
  case'alta':return S.clis.filter(c=>c.ok&&d(c.al)&&(eq||(c.por||c.vd)===o.u)&&(!o.z||c.z===o.z)).length;case'visit':return vs().filter(v=>v.t!=='pop').length;case'exhi':return vs().filter(v=>v.t==='pop').length;

@@ -71,6 +71,7 @@ perc:['Administración','Percepciones','percent','Ingresos Brutos por padrón, y
 expo:['Administración','Para el contador','file-spreadsheet','IVA de ventas y compras, retenciones y percepciones.',['expo']],
 recl:['Atención','Reclamos','message-circle','Respondé, devolvé o pedí un crédito.',['recl','devo']],
 tabl:['Dirección general','Tablero','chart-column','Ventas, ganancia, equipo y plata.',['tabl']],
+infor:['Dirección general','Informes','file-spreadsheet','Ventas, notas de crédito, balances y desempeño, en Excel y PDF.',['info']],
 marg:['Dirección general','Márgenes','trending-up','Qué producto y qué cliente dejan más.',['marg']],
 equipo:['Dirección general','Usuarios','users','Quién trabaja y qué puesto tiene.',['usua']],
 puestos:['Dirección general','Puestos y permisos','user-cog','Qué puede hacer cada puesto.',['perm']],

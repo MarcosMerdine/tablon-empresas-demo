@@ -3735,7 +3735,7 @@ Repartos del|Entregas de|Deliveries for
 Revisar|Revisar|Review
 Ruta|Rota|Route
 Rutas y salidas|Rotas e saídas|Routes and departures
-Salidas|Saídas|Departures
+Salidas|Saídas|Out
 Sin dirección|Sem endereço|No address
 Sin factura por falta de CUIT:|Sem nota por falta de CUIT:|No invoice, tax ID missing:
 Sin fecha|Sem data|No date
@@ -5025,7 +5025,195 @@ No ingresaron # de la factura.|Não chegaram # da nota.|# on the invoice did not
 Coincide con la factura.|Coincide com a nota.|It matches the invoice.
 No ingresó|Não chegou|Did not arrive
 poné cuánto ingresó.|informe quanto chegou.|enter how much arrived.
-Orden #, del @|Ordem #, de @|Order #, of @`);
+Orden #, del @|Ordem #, de @|Order #, of @
+Informes|Relatórios|Reports
+Ventas, notas de crédito, balances y desempeño, en Excel y PDF.|Vendas, notas de crédito, balanços e desempenho, em Excel e PDF.|Sales, credit notes, balances and performance, in Excel and PDF.
+Descargar los informes de toda la empresa|Baixar os relatórios de toda a empresa|Download reports for the whole company
+Mes pasado|Mês passado|Last month
+Últimos # días|Últimos # dias|Last # days
+Este año|Este ano|This year
+Elegir fechas|Escolher datas|Choose dates
+Ventas sin IVA|Vendas sem IVA|Sales before VAT
+Todos los informes juntos|Todos os relatórios juntos|All reports together
+# informes del período, en un solo archivo.|# relatórios do período, em um só arquivo.|# reports for the period, in a single file.
+Todo en Excel|Tudo em Excel|All in Excel
+Todo en PDF|Tudo em PDF|All in PDF
+Excel de la sección|Excel da seção|Section Excel
+PDF de la sección|PDF da seção|Section PDF
+Rendimiento general|Desempenho geral|Overall performance
+Ventas, ganancia, gastos, entregas y clientes, contra el período anterior.|Vendas, lucro, gastos, entregas e clientes, contra o período anterior.|Sales, profit, expenses, deliveries and customers, against the previous period.
+Ventas, costos, gastos por rubro y resultado.|Vendas, custos, gastos por categoria e resultado.|Sales, costs, expenses by category and result.
+Ventas con detalle|Vendas com detalhe|Detailed sales
+Cada producto vendido: cliente, comprobante, vendedor, costo y ganancia.|Cada produto vendido: cliente, comprovante, vendedor, custo e lucro.|Each product sold: customer, document, salesperson, cost and profit.
+Ventas agrupadas|Vendas agrupadas|Grouped sales
+Por cliente, vendedor, producto, rubro, zona y mes.|Por cliente, vendedor, produto, categoria, zona e mês.|By customer, salesperson, product, category, area and month.
+Comprobantes emitidos|Comprovantes emitidos|Documents issued
+Todas las facturas y notas, con neto, IVA y CAE.|Todas as notas, com líquido, IVA e CAE.|All invoices and notes, with net, VAT and CAE.
+Notas de crédito con detalle|Notas de crédito com detalhe|Detailed credit notes
+Cada producto, el motivo, la factura que corrige y quién la hizo.|Cada produto, o motivo, a nota que corrige e quem a fez.|Each product, the reason, the invoice it corrects and who issued it.
+Todos los pedidos tomados, con su estado.|Todos os pedidos feitos, com seu estado.|All orders taken, with their status.
+Rechazos y entregas parciales|Rejeições e entregas parciais|Rejected and partial deliveries
+Qué no se entregó completo y por qué.|O que não foi entregue completo e por quê.|What was not fully delivered and why.
+Motivo, responsable y cómo terminó cada uno.|Motivo, responsável e como terminou cada um.|Reason, person in charge and how each one ended.
+Balances de movimientos|Balanços de movimentos|Movement balances
+Saldo inicial, entradas, salidas y saldo final de cada cuenta.|Saldo inicial, entradas, saídas e saldo final de cada conta.|Opening balance, money in, money out and closing balance of each account.
+Cuentas de clientes|Contas de clientes|Customer accounts
+Saldo inicial, ventas, cobros y saldo final de cada cliente.|Saldo inicial, vendas, recebimentos e saldo final de cada cliente.|Opening balance, sales, payments and closing balance of each customer.
+Saldo inicial, facturas, pagos y saldo final de cada proveedor.|Saldo inicial, faturas, pagamentos e saldo final de cada fornecedor.|Opening balance, invoices, payments and closing balance of each supplier.
+Movimientos de stock|Movimentos de estoque|Stock movements
+Unidades al inicio, entradas, salidas y final de cada producto.|Unidades no início, entradas, saídas e final de cada produto.|Opening units, in, out and closing units of each product.
+Todas las cuentas contables, con saldo inicial y final.|Todas as contas contábeis, com saldo inicial e final.|All ledger accounts, with opening and closing balance.
+Cada asiento del período.|Cada lançamento do período.|Each entry of the period.
+Plata y compras|Dinheiro e compras|Money and purchases
+Lo que pagó cada cliente, cómo y dónde.|O que cada cliente pagou, como e onde.|What each customer paid, how and where.
+Cada gasto y el total por rubro.|Cada gasto e o total por categoria.|Each expense and the total by category.
+Compras a proveedores|Compras a fornecedores|Purchases from suppliers
+Órdenes, lo recibido y las facturas.|Ordens, o recebido e as faturas.|Orders, goods received and invoices.
+Repartos y liquidaciones|Entregas e liquidações|Delivery runs and settlements
+Lo entregado, cobrado, gastado y las diferencias de cada reparto.|O entregue, recebido, gasto e as diferenças de cada rota.|Delivered, collected, spent and differences for each run.
+Lo pagado a cada persona.|O que foi pago a cada pessoa.|What each person was paid.
+Evaluación de desempeño|Avaliação de desempenho|Performance review
+Resultados de cada persona según su puesto, objetivos y actividades.|Resultados de cada pessoa conforme cargo, metas e atividades.|Each person's results by role, goals and activities.
+Entrada, salida y horas de cada día.|Entrada, saída e horas de cada dia.|Clock-in, clock-out and hours for each day.
+Qué se le pidió a cada uno y si lo hizo.|O que foi pedido a cada um e se fez.|What each person was asked to do and whether they did it.
+Stock, al día de hoy|Estoque, hoje|Stock, as of today
+Inventario valorizado|Inventário valorizado|Valued inventory
+Unidades, costo y valor de cada producto.|Unidades, custo e valor de cada produto.|Units, cost and value of each product.
+Qué vence y cuándo.|O que vence e quando.|What expires and when.
+Ajustes y conteos|Ajustes e contagens|Adjustments and counts
+Diferencias de stock y sus motivos, en el período.|Diferenças de estoque e seus motivos, no período.|Stock differences and their reasons, in the period.
+Volver a informes|Voltar aos relatórios|Back to reports
+Cumplimiento|Cumprimento|Achievement
+Es una ayuda para conversar, no reemplaza el criterio de quien evalúa.|É uma ajuda para conversar, não substitui o critério de quem avalia.|It is a conversation aid; it does not replace the reviewer's judgment.
+Evaluación de una persona|Avaliação de uma pessoa|One person's review
+Una hoja con sus resultados, lugar para anotar y firmas.|Uma folha com seus resultados, lugar para anotar e assinaturas.|One page with their results, room for notes and signatures.
+PDF de esta persona|PDF desta pessoa|This person's PDF
+PDF de todos|PDF de todos|Everyone's PDF
+Días trabajados|Dias trabalhados|Days worked
+Horas trabajadas|Horas trabalhadas|Hours worked
+Actividades hechas (%)|Atividades feitas (%)|Activities done (%)
+Actividades hechas|Atividades feitas|Activities done
+Actividades que ya vencían|Atividades já vencidas|Activities due
+Cumplimiento (%)|Cumprimento (%)|Achievement (%)
+Indicadores por persona|Indicadores por pessoa|Indicators by person
+Objetivos por persona|Metas por pessoa|Goals by person
+Indicador|Indicador|Indicator
+Se mide en|Medido em|Measured in
+locales|locais|stores
+renglones|linhas|lines
+Meta del período|Meta do período|Period target
+Ganancia que dejaron|Lucro que deixaram|Profit generated
+Visitas que terminaron en pedido|Visitas que terminaram em pedido|Visits that ended in an order
+Deuda vencida de su cartera, hoy|Dívida vencida da sua carteira, hoje|Overdue debt of their customers, today
+Se ven los primeros # de #.|São mostrados os primeiros # de #.|Showing the first # of #.
+En el archivo están todos.|No arquivo estão todos.|The file has them all.
+Período anterior|Período anterior|Previous period
+Variación (%)|Variação (%)|Change (%)
+Situación al día de hoy|Situação hoje|Position as of today
+Ventas por mes|Vendas por mês|Sales by month
+Ventas por cliente|Vendas por cliente|Sales by customer
+Ventas por vendedor|Vendas por vendedor|Sales by salesperson
+Ventas por producto|Vendas por produto|Sales by product
+Ventas por rubro|Vendas por categoria|Sales by category
+Ventas por zona|Vendas por zona|Sales by area
+Parte del total (%)|Parte do total (%)|Share of total (%)
+Total de ventas|Total de vendas|Total sales
+Comparado con # a #.|Comparado com # a #.|Compared with # to #.
+Sobre ventas (%)|Sobre vendas (%)|Of sales (%)
+Pedido o venta|Pedido ou venda|Order or sale
+Importes sin IVA.|Valores sem IVA.|Amounts before VAT.
+Factura que corrige|Nota que corrige|Invoice corrected
+Producto o concepto|Produto ou conceito|Product or item
+Percepciones devueltas|Percepções devolvidas|Perceptions refunded
+Total de notas de crédito|Total de notas de crédito|Total credit notes
+Notas de crédito por motivo|Notas de crédito por motivo|Credit notes by reason
+Notas de crédito por cliente|Notas de crédito por cliente|Credit notes by customer
+Notas de crédito por persona|Notas de crédito por pessoa|Credit notes by person
+Lo tomó|Feito por|Taken by
+Entregado sin IVA|Entregue sem IVA|Delivered before VAT
+Motivos de rechazo|Motivos de rejeição|Rejection reasons
+Entradas|Entradas|In
+Saldo final|Saldo final|Closing balance
+Saldo final de todas las cuentas|Saldo final de todas as contas|Closing balance of all accounts
+Movimientos de Tesorería|Movimentos da Tesouraria|Treasury movements
+Movimientos de @|Movimentos de @|Movements of @
+Cajas de cada persona|Caixas de cada pessoa|Each person's cash register
+Compró|Comprou|Bought
+Pagó o se acreditó|Pagou ou foi creditado|Paid or credited
+Vencido hoy|Vencido hoje|Overdue today
+Movimientos de clientes|Movimentos de clientes|Customer movements
+Movimientos de proveedores|Movimentos de fornecedores|Supplier movements
+Facturado|Faturado|Invoiced
+Al inicio|No início|Opening
+Al final|No final|Closing
+Valor final al costo|Valor final ao custo|Closing value at cost
+Detalle de movimientos de stock|Detalhe de movimentos de estoque|Stock movement detail
+Quedó|Ficou|Balance
+Stock sin reservar.|Estoque sem reservar.|Unreserved stock.
+Un pedido lo baja cuando se toma.|Um pedido o reduz quando é feito.|An order lowers it when it is taken.
+La app guarda los últimos # movimientos: el detalle empieza el #.|O app guarda os últimos # movimentos: o detalhe começa em #.|The app keeps the last # movements: the detail starts on #.
+Total del debe|Total do débito|Total debits
+Total del haber|Total do crédito|Total credits
+De dónde|De onde|Source
+Total cobrado|Total recebido|Total collected
+Cobranzas por forma de pago|Recebimentos por forma de pagamento|Collections by payment method
+Total de gastos|Total de gastos|Total expenses
+Gastos por rubro|Gastos por categoria|Expenses by category
+Total facturado|Total faturado|Total invoiced
+Pedido (u.)|Pedido (u.)|Ordered (units)
+Recibido (u.)|Recebido (u.)|Received (units)
+Costo pedido|Custo pedido|Ordered cost
+Remito o factura|Remessa ou nota|Delivery note or invoice
+La hizo el|Feita em|Done on
+Valor del stock|Valor do estoque|Stock value
+Al día de hoy, #|Hoje, #|As of today, #
+Margen bruto|Margem bruta|Gross margin
+Resultado sobre ventas|Resultado sobre vendas|Result over sales
+Ventas y entregas|Vendas e entregas|Sales and deliveries
+Venta promedio|Venda média|Average sale
+Visitas a clientes|Visitas a clientes|Customer visits
+Entregas rechazadas|Entregas rejeitadas|Rejected deliveries
+Importe de notas de crédito|Valor de notas de crédito|Credit note amount
+De eso, vencido|Disso, vencido|Of that, overdue
+Le debemos a proveedores|Devemos a fornecedores|We owe suppliers
+Tesorería y cajas abiertas|Tesouraria e caixas abertos|Treasury and open registers
+Mercadería en stock, al costo|Mercadoria em estoque, ao custo|Stock on hand, at cost
+Mercadería entregada, sin IVA|Mercadoria entregue, sem IVA|Goods delivered, before VAT
+Rechazos|Rejeições|Rejections
+Repartos rendidos|Entregas prestadas|Runs settled
+Faltantes al rendir|Faltas ao prestar contas|Shortages at settlement
+Productos juntados|Produtos separados|Lines picked
+Juntados sin diferencia|Separados sem diferença|Picked without difference
+Conteos que coincidieron|Contagens que coincidiram|Counts that matched
+Tareas de depósito terminadas|Tarefas do depósito terminadas|Warehouse tasks finished
+Recepciones de mercadería|Recebimentos de mercadoria|Goods receipts
+Facturas emitidas|Notas emitidas|Invoices issued
+Notas de crédito emitidas|Notas de crédito emitidas|Credit notes issued
+Reclamos atendidos|Reclamações atendidas|Complaints handled
+Reclamos resueltos|Reclamações resolvidas|Complaints resolved
+Importe de mostrador|Valor de balcão|Counter sales amount
+Diferencias de caja|Diferenças de caixa|Register differences
+Lo que hizo bien|O que fez bem|What went well
+Lo que tiene que mejorar|O que tem que melhorar|What needs to improve
+Compromiso para el próximo período|Compromisso para o próximo período|Commitment for the next period
+Quien evalúa|Quem avalia|Reviewer
+Empleado|Empregado|Employee
+Sin objetivos ni actividades cargadas|Sem metas nem atividades cadastradas|No goals or activities recorded
+No hay datos en ese período.|Não há dados nesse período.|No data in that period.
+Preparando el archivo…|Preparando o arquivo…|Preparing the file…
+No se pudo armar el archivo.|Não foi possível montar o arquivo.|The file could not be created.
+Descargó @, del # al #|Baixou @, de # a #|Downloaded @, from # to #
+Descargó la evaluación de @|Baixou a avaliação de @|Downloaded the review of @
+Índice|Índice|Index
+Informe|Relatório|Report
+Sección|Seção|Section
+Renglones|Linhas|Rows
+Informe de gerencia|Relatório de gerência|Management report
+Evaluación del equipo|Avaliação da equipe|Team review
+Sin rubro|Sem categoria|No category
+Se guardan los últimos #.|São guardados os últimos #.|The last # are kept.
+El cumplimiento es el promedio entre objetivos y actividades hechas.|O cumprimento é a média entre metas e atividades feitas.|Achievement is the average of goals and activities done.
+Cada objetivo suma hasta # % y no cuentan las actividades que están en fecha.|Cada meta soma até # % e não contam as atividades que estão no prazo.|Each goal counts up to # %, and activities still on time are not counted.`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega

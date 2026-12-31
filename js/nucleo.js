@@ -80,7 +80,7 @@ const FA=[['Reparto',[['cargac','Controlar la carga antes de salir','rep'],['hoj
 ['Compras',[['prove','Administrar proveedores','prov'],['cost','Cargar costos','prov'],['ordc','Hacer órdenes de compra','ord'],['suge','Ver reposición sugerida','repo'],['apoc','Aprobar compras por encima del tope','ord']]],
 ['Administración',[['fact','Emitir facturas y notas de crédito','arca'],['caja','Abrir, cerrar y arquear su caja','caja'],['ctac','Cuentas corrientes','cta'],['crep','Autorizar créditos y descuentos del reparto','rep'],['cheq','Cheques','cheq'],['pago','Facturas de proveedores y pedido de pago','ord'],['gast','Registrar gastos','gas'],['paga','Autorizar pagos','ord'],['liqa','Aprobar la liquidación de reparto','rep'],['conc','Conciliar banco y caja','caja'],['prec','Listas de precios'],['anul','Anular comprobantes, con motivo'],['cons2','Consultar comprobantes'],['expo','Descargar reportes contables'],['ctap','Cuentas de proveedores','ord'],['agen','Agenda de vencimientos e impuestos'],['suel','Sueldos y adelantos','suel'],['conta','Contabilidad, balance y cierre de mes','conta'],['perc','Percepciones y padrones','arca']]],
 ['Atención al cliente',[['recl','Gestionar reclamos','recl'],['devo','Autorizar devoluciones','dev'],['hist','Ver historial del cliente','hist']]],
-['Dirección general',[['tabl','Tablero de la empresa','tab'],['marg','Ver márgenes','mar'],['usua','Crear y suspender usuarios'],['perm','Cambiar las funciones de un puesto'],['audi','Ver el registro de cambios'],['modu','Activar módulos'],['empr','Datos y reglas de la empresa'],['acti','Ver y marcar sus actividades'],['acta','Dar actividades a otras personas']]],
+['Dirección general',[['tabl','Tablero de la empresa','tab'],['info','Descargar los informes de toda la empresa'],['marg','Ver márgenes','mar'],['usua','Crear y suspender usuarios'],['perm','Cambiar las funciones de un puesto'],['audi','Ver el registro de cambios'],['modu','Activar módulos'],['empr','Datos y reglas de la empresa'],['acti','Ver y marcar sus actividades'],['acta','Dar actividades a otras personas']]],
 ['Cliente',[['comp','Comprar online','online'],['segu','Seguir su pedido'],['crec','Cargar reclamos y devoluciones','recl'],['cctc','Ver su cuenta y sus facturas','cta']]]];
 const FN=Object.fromEntries(FA.flatMap(a=>a[1]).map(f=>[f[0],{n:f[1],m:f[2]}]));
 const w=s=>s.split(' '),D1=w('pick cont ubi repos'),D2=[...D1,...w('pickc ajus ingr depo')],D3=[...D2,...w('tare lote enva')],V1=w('miob visi pedi noco inte geo acli desc cobr'),V2=w('miob visi pedi noco inte geo acli desc pres mayo'),PO=w('miob visi exhi foto falt cons geo'),ALL=Object.keys(FN).filter(f=>!w('comp segu crec cctc').includes(f));
@@ -115,7 +115,7 @@ const top2=rs=>rs.some(r=>r==='ger'||r==='admin');
 const clash=rs=>{if(top2(rs))return[];const f=new Set(rs.flatMap(rfn));return BADP.filter(b=>f.has(b[0])&&f.has(b[1])).map(b=>b[2])};
 const names=rs=>rs.map(r=>R[r].n).join(' + ');
 const hm=t=>new Date(t).toLocaleString(LOC(),{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
-const note=x=>{S.log.unshift({t:Date.now(),w:me().n,x});S.log.length=Math.min(S.log.length,400)};
+const note=x=>{S.log.unshift({t:Date.now(),w:me().n,x});S.log.length=Math.min(S.log.length,2000)};
 const flist=(fs,cell)=>{const on=f=>!FN[f].m||S.mods.includes(FN[f].m);return FA.map(([a,l])=>[a,l.map(f=>f[0]).filter(f=>fs.includes(f)&&on(f))]).filter(x=>x[1].length).map(([a,l])=>`<div class="fg"><h4>${a}</h4>${l.map(cell).join('')}</div>`).join('')+(n=>n?`<p class="mut" style="margin-top:12px">${n===1?'1 función no aparece porque su módulo está apagado.':n+' funciones no aparecen porque su módulo está apagado.'}</p>`:'')(fs.filter(f=>!on(f)).length)};
 function form(){const d=S.dr,mk=makes();if(!mk.length)return'<p class="mut" style="margin-top:14px">Este puesto no crea usuarios.</p>';
  if(!d)return'<button class="go" data-a="new" style="margin-top:14px">Crear usuario</button>';const c=clash(d.r);
@@ -383,7 +383,7 @@ const pseed=s=>{if(s.lot)return s;Object.assign(s,{lot:[],nlo:1,prv:[],npv:1,ocs
 Object.assign(S,{k:'venta',vo:0});pseed(S);
 const orden=(a,b)=>(a.v||'9')<(b.v||'9')?-1:(a.v||'9')>(b.v||'9')?1:a.id-b.id,sirve=l=>!l.bl&&(!l.v||dd(l.v)>=0);
 const lots=p=>S.lot.filter(l=>l.p===p.id&&l.q>0).sort(orden),disp=p=>sum1(lots(p).filter(sirve).map(l=>l.q));
-const kx=(p,q,x)=>{if(!q)return;(S.kdx??=[]).push({t:Date.now(),p:p.id,q,x:x||'Movimiento',s:p.stock,w:S.act});if(S.kdx.length>500)S.kdx.shift()};
+const KMAX=5000,kx=(p,q,x)=>{if(!q)return;(S.kdx??=[]).push({t:Date.now(),p:p.id,q,x:x||'Movimiento',s:p.stock,w:S.act});if(S.kdx.length>KMAX)S.kdx.shift()};
 const take=(p,n,all,x)=>{const a=[],n0=p.stock;for(const l of lots(p).filter(l=>all||sirve(l))){const q=Math.min(n,l.q);if(!q)break;l.q-=q;p.stock-=q;n-=q;a.push([l.id,q])}kx(p,p.stock-n0,x);return a};
 const put=(p,n,v,c,x)=>{if(!n)return;let l=S.lot.find(l=>l.p===p.id&&l.v===v&&l.c===c&&!l.bl);if(!l)S.lot.push(l={id:S.nlo++,p:p.id,q:0,v,c,bl:0});l.q+=n;p.stock+=n;kx(p,n,x)};
 const lotN=l=>`${l.v?'Vence '+df(l.v):'Sin vencimiento'}${l.c?', lote '+esc(l.c):''}`;

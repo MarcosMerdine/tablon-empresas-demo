@@ -141,3 +141,5 @@ summary{min-height:44px;display:flex;gap:8px;align-items:center;font-weight:600;
 .arp.lk .num{background:var(--soft);color:var(--mut)}.p-fiscal .bar{margin:12px 0}
 .pvj{align-items:flex-start;border-left:5px solid var(--y)}.pvj>div{flex:1 1 200px}.pvj p{margin:6px 0 0}
 .inok{border-color:var(--ink)}.ink{align-items:flex-start;gap:12px;font-weight:400}.ink input{width:26px;height:26px;flex:none;margin-top:2px}.ink>span{flex:1;line-height:1.4}.lr>.dc{margin-top:8px}
+.ifi{padding:12px 0;border-top:1px solid var(--line)}.ifi p{margin:4px 0 10px}.ifi:last-child{padding-bottom:0}.inft td.name{white-space:normal;min-width:96px;max-width:220px}
+.mut+.dosb{margin-top:10px}
