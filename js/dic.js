@@ -2165,7 +2165,7 @@ Sin ruta|Sem rota|No route
 Sin sueldo|Sem salário|No wage
 Sin ubicación|Sem posição|No location
 Sin ubicación en el mapa|Sem localização no mapa|Not on the map
-Sin usar|Sem usar|Unused
+Sin usar|Sem uso|Not in use
 Sin vencimiento|Sem vencimento|No expiry date
 Sin vendedor|Sem vendedor|No rep
 Sin ventas recientes|Sem vendas recentes|No recent sales
@@ -4768,7 +4768,7 @@ con CUIT.|com CUIT.|with a tax ID.
 Hacer la factura A|Fazer a nota A|Issue invoice A
 Corregir nombre, CUIT o condición|Corrigir nome, CUIT ou condição|Correct name, tax ID or status
 Cambió la factura de @|Trocou a nota de @|Changed the invoice of @
-ahora es @|agora é @|now it is @
+ahora es @|agora é @|now @
 De factura A a factura B|De nota A para nota B|From invoice A to B
 De factura B a factura A|De nota B para nota A|From invoice B to A
 De factura A a factura C|De nota A para nota C|From invoice A to C
@@ -5343,7 +5343,80 @@ Esa persona no tiene usuario para entrar.|Essa pessoa não tem usuário para ent
 Falta el nombre de la empresa.|Falta o nome da empresa.|The company name is missing.
 Esta empresa está suspendida.|Esta empresa está suspensa.|This company is suspended.
 Nadie puede entrar hasta que el creador la active.|Ninguém pode entrar até que o criador a ative.|Nobody can log in until the creator reactivates it.
-Se muestra una sola vez.|É mostrado uma única vez.|Shown only once.`);
+Se muestra una sola vez.|É mostrado uma única vez.|Shown only once.
+Fletes genéricos|Fretes genéricos|Generic drivers
+Para cuando contratás un fletero de afuera.|Para quando você contrata um motorista de fora.|For when you hire an outside driver.
+Genéricos|Genéricos|Generic
+Cuando tus fleteros están todos ocupados y contratás uno de afuera,|Quando seus motoristas estão todos ocupados e você contrata um de fora,|When all your drivers are busy and you hire one from outside,
+elegís un flete genérico en Armar rutas.|escolha um frete genérico em Montar rotas.|pick a generic driver in Build routes.
+No hace falta darlo de alta.|Não é preciso cadastrá-lo.|There's no need to register them.
+Con seguro.|Com seguro.|Insured.
+Sin seguro: firma un pagaré antes de salir.|Sem seguro: assina uma promissória antes de sair.|Not insured: signs a promissory note before leaving.
+firma un pagaré antes de salir.|assina uma promissória antes de sair.|signs a promissory note before leaving.
+Cobra en la rendición.|Recebe na prestação de contas.|Paid at settlement.
+Cambiar nombre y vehículo|Mudar nome e veículo|Change name and vehicle
+Congelados|Congelados|Frozen
+Dejar de usar|Deixar de usar|Stop using
+Volver a usar|Voltar a usar|Use again
+Agregar más|Adicionar mais|Add more
+Crear fletes genéricos|Criar fretes genéricos|Create generic drivers
+Cuántos|Quantos|How many
+# flete|# frete|# driver
+# fletes|# fretes|# drivers
+Tamaño del vehículo|Tamanho do veículo|Vehicle size
+Después les cambiás el nombre y el vehículo.|Depois você muda o nome e o veículo.|You can change their name and vehicle later.
+Ocupado|Ocupado|Busy
+Anotar quién maneja|Anotar quem dirige|Note who is driving
+Maneja @|Dirige @|Driver: @
+Queda guardado en este viaje y sale en la planilla.|Fica salvo nesta viagem e sai na planilha.|It's saved with this trip and printed on the sheet.
+DNI|Documento|ID number
+Controlar la carga y darle salida|Conferir a carga e liberar a saída|Check the load and send it out
+Cargar sus entregas|Registrar suas entregas|Enter their deliveries
+Cargar su rendición|Registrar sua prestação de contas|Enter their settlement
+Fletes genéricos en la calle|Fretes genéricos na rua|Generic drivers on the road
+No usan la app:|Não usam o app:|They don't use the app:
+cargá vos lo que hicieron.|registre você o que fizeram.|enter what they did yourself.
+Contratado,|Contratado,|Hired,
+Flete genérico|Frete genérico|Generic driver
+Para uno contratado|Para um contratado|For a hired one
+Cargar lo que hizo # flete genérico|Registrar o que fez # frete genérico|Enter what # generic driver did
+Cargar lo que hicieron # fletes genéricos|Registrar o que fizeram # fretes genéricos|Enter what # generic drivers did
+Tocá "Cargar sus entregas" o "Cargar su rendición".|Toque em "Registrar suas entregas" ou "Registrar sua prestação de contas".|Tap "Enter their deliveries" or "Enter their settlement".
+Estás cargando por|Você está registrando por|You're entering data for
+Creó @|Criou @|Created @
+Ya están los # fletes genéricos en uso.|Os # fretes genéricos já estão em uso.|All # generic drivers are in use.
+Sumó @ a los fleteros|Adicionou @ aos motoristas|Added @ to the drivers
+Poné un nombre.|Coloque um nome.|Enter a name.
+Ya hay alguien con ese nombre.|Já existe alguém com esse nome.|That name is already taken.
+Poné los kilos y los metros cúbicos.|Coloque os quilos e os metros cúbicos.|Enter the kilos and cubic meters.
+El plazo va de # a # días.|O prazo vai de # a # dias.|The term goes from # to # days.
+Cambió el nombre de @:|Mudou o nome de @:|Renamed @:
+Tiene un reparto o una ruta sin terminar.|Tem uma entrega ou rota sem terminar.|They have an unfinished delivery run or route.
+Volvió a usar @|Voltou a usar @|Started using @ again
+Dejó de usar @|Deixou de usar @|Stopped using @
+El DNI tiene # u # números.|O documento tem # ou # números.|The ID has # or # digits.
+Anotó quién maneja el reparto #|Anotou quem dirige a entrega #|Noted who is driving run #
+Anotó quién maneja el reparto #:|Anotou quem dirige a entrega #:|Noted who is driving run #:
+Primero anotá quién maneja.|Primeiro anote quem dirige.|First note who is driving.
+Ya tenés los #.|Você já tem os #.|You already have all #.
+Podés cambiarles el nombre cuando quieras.|Você pode mudar o nome quando quiser.|You can rename them any time.
+Todavía no hay fletes genéricos.|Ainda não há fretes genéricos.|No generic drivers yet.
+Los crea Logística o Gerencia.|São criados por Logística ou Gerência.|Logistics or Management creates them.
+Quién manejó|Quem dirigiu|Who drove
+Manejó @|Dirigiu @|Driven by @
+manejó @|dirigiu @|driven by @
+Los de fletes genéricos los aprueba siempre otra persona.|Os de fretes genéricos são sempre aprovados por outra pessoa.|Runs by generic drivers are always approved by someone else.
+Por @|Por @|For @
+Creó Flete #|Criou Flete #|Created Flete #
+Llevan percepción:|Levam percepção:|Subject to withholding:
+A nombre de @|Em nome de @|In the name of @
+Renovar el seguro del @|Renovar o seguro do @|Renew insurance for @
+Cerrar la liquidación de @|Fechar a liquidação de @|Close the settlement for @
+Armar las rutas de mañana antes de las #|Montar as rotas de amanhã antes das #|Build tomorrow's routes before #
+# facturas por #|# notas por #|# invoices × #
+# remitos por #|# remitos por #|# delivery notes × #
+# transportes|# transportes|# vehicles
+# copia|# cópia|# copy`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -5541,4 +5614,6 @@ sabés|sabes
 
 mirá|mira
 entrá|entra
-pasale|pásale`);
+pasale|pásale
+contratás|contratas
+estás|estás`);
