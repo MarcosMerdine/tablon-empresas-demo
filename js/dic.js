@@ -146,7 +146,7 @@ producto se corta|produto vai faltar|product will run out
 productos se cortan|produtos vão faltar|products will run out
 producto para juntar|produto a separar|product to pick
 productos para juntar|produtos a separar|products to pick
-sin IVA|sem IVA|excl. VAT
+sin IVA|sem IVA|before VAT
 con IVA|com IVA|incl. VAT
 Proveedores|Fornecedores|Suppliers
 reclamo sin resolver|reclamação sem resolver|unresolved claim
@@ -485,7 +485,7 @@ Calculado a # km/h y # minutos por parada|Calculado a # km/h e # minutos por par
 Calcular desde la ganancia|Calcular a partir do lucro|Calculate from the margin
 Calcular los tres precios|Calcular os três preços|Calculate all three prices
 Calle y número|Rua e número|Street and number
-Cambiar|Trocar|Change
+Cambiar|Mudar|Change
 Cambiar a|Alterar|Change
 Cambiar de usuario|Trocar de usuário|Switch user
 Cambiar el precio|Alterar o preço|Change the price
@@ -2260,7 +2260,7 @@ Todavía no hay presupuestos|Ainda não há orçamentos|No quotes yet
 Todavía no hay productos|Ainda não há produtos|No products yet
 Todavía no hay proveedores|Ainda não há fornecedores|No suppliers yet
 Todavía no hay vehículos|Ainda não há veículos|No vehicles yet
-Todavía no llegó|Ainda não chegou|Not there yet
+Todavía no llegó|Ainda não chegou|Not here yet
 Todavía no se modificó nada|Ainda não se modificou nada|Nothing has been changed yet
 Todavía no sumaste productos|Você ainda não somou produtos|You have not added products yet
 Todavía no tenés rutas asignadas|Você ainda não tem rotas atribuídas|You have no routes assigned yet
@@ -2370,7 +2370,7 @@ Vencidas|Vencidas|Overdue
 vencido|vencido|overdue
 Vencimiento corto|Vencimento curto|Short expiry
 Vencimiento más próximo que viste|Vencimento mais próximo que você viu|Earliest expiry date you saw
-Vencimiento, obligatorio|Vencimento, obrigatório|Expiry date, required
+Vencimiento, obligatorio|Validade, obrigatória|Expiry date, required
 Vencimientos|Vencimentos|Due dates
 Vende a mayoristas|Vende a atacadistas|Sells to wholesalers
 Vende en el local|Vende na loja|Sells in store
@@ -4940,7 +4940,92 @@ Con los precios de hoy serían $ # menos.|Com os preços de hoje seriam $ # a me
 Refacturó a @:|Refaturou para @:|Re-invoiced @:
 Reemplaza a Factura A # y mantiene sus precios|Substitui a Nota A # e mantém seus preços|Replaces Invoice A # and keeps its prices
 Reemplaza a Factura B # y mantiene sus precios|Substitui a Nota B # e mantém seus preços|Replaces Invoice B # and keeps its prices
-Reemplaza a Factura C # y mantiene sus precios|Substitui a Nota C # e mantém seus preços|Replaces Invoice C # and keeps its prices`);
+Reemplaza a Factura C # y mantiene sus precios|Substitui a Nota C # e mantém seus preços|Replaces Invoice C # and keeps its prices
+Tildá lo que ingresó y actualizá costos y precios.|Marque o que chegou e atualize custos e preços.|Check what arrived and update costs and prices.
+También reconoce al proveedor.|Também reconhece o fornecedor.|It also recognizes the supplier.
+Después tildás lo que realmente ingresó.|Depois você marca o que realmente chegou.|Then you check what actually arrived.
+Eso se suma al stock, y los productos nuevos se crean.|Isso soma ao estoque, e os produtos novos são criados.|That is added to stock, and new products are created.
+Si llegó algo que no figura, lo agregás.|Se chegou algo que não consta, você adiciona.|If something arrived that isn't listed, you add it.
+Faltan # de lo que dice la factura|Faltam # do que diz a nota|# missing from what the invoice says
+Vinieron # de más|Vieram # a mais|# extra arrived
+Cuánto ingresó, en unidades|Quanto chegou, em unidades|How much arrived, in units
+Cuánto ingresó, en bultos|Quanto chegou, em volumes|How much arrived, in cases
+Cuánto ingresó, en bultos de # u.|Quanto chegou, em volumes de # u.|How much arrived, in cases of #
+Cuánto ingresó, en displays de # u.|Quanto chegou, em displays de # u.|How much arrived, in displays of #
+Vencimiento, si tiene|Validade, se tiver|Expiry date, if any
+Se carga como nuevo|É cadastrado como novo|Added as new
+Cantidad y precio son por|Quantidade e preço são por|Quantity and price are per
+Actualizar el costo|Atualizar o custo|Update the cost
+Actualizar costo y precio|Atualizar custo e preço|Update cost and price
+No es un producto: no suma stock.|Não é um produto: não soma estoque.|Not a product: it adds no stock.
+Producto y precio|Produto e preço|Product and price
+Qué producto es|Que produto é|Which product it is
+Nuevo, no está en la factura|Novo, não está na nota|New, not on the invoice
+No está en la factura|Não está na nota|Not on the invoice
+Costo por unidad sin IVA, si lo sabés|Custo por unidade sem IVA, se souber|Unit cost before VAT, if you know it
+Lo cuento por|Conto por|I count it by
+Diferencias con lo que recibió el depósito|Diferenças com o que o depósito recebeu|Differences from what the warehouse received
+La factura dice # u. e ingresaron #|A nota diz # u. e chegaram #|The invoice says # units and # arrived
+La factura dice # u. y no ingresó|A nota diz # u. e não chegou|The invoice says # units and none arrived
+Ingresaron # u. y no está en la factura|Chegaram # u. e não está na nota|# units arrived and are not on the invoice
+Coincide con lo que recibió el depósito.|Coincide com o que o depósito recebeu.|It matches what the warehouse received.
+El ingreso de esta factura ya se cargó.|A entrada desta nota já foi registrada.|The receipt for this invoice is already recorded.
+No se vuelve a sumar al stock.|Não se soma de novo ao estoque.|It is not added to stock again.
+No lo tenías cargado.|Não estava cadastrado.|It wasn't registered.
+Se crea al confirmar.|É criado ao confirmar.|It is created when you confirm.
+La mercadería|A mercadoria|The goods
+Ingresa ahora: tildo lo que llegó|Entra agora: marco o que chegou|Arriving now: I check what came
+Ya la recibió el depósito, orden #|O depósito já recebeu, ordem #|Already received by the warehouse, order #
+Ya ingresó|Já entrou|Already received
+Es de la orden de compra|É da ordem de compra|From purchase order
+De ninguna|De nenhuma|None
+Precios: @|Preços: @|Prices: @
+con IVA incluido|com IVA incluído|VAT included
+mantengo mi ganancia|mantenho meu lucro|keep my margin
+ganancia fija|lucro fixo|fixed margin
+sólo el costo|só o custo|cost only
+El stock ya está sumado.|O estoque já está somado.|The stock is already added.
+Acá se actualizan los precios.|Aqui se atualizam os preços.|Prices are updated here.
+No se suma stock.|Não se soma estoque.|No stock is added.
+Cuando llegue, se carga en Recibir mercadería.|Quando chegar, registre em Receber mercadoria.|When it arrives, record it in Receive goods.
+Tildá lo que ingresó|Marque o que chegou|Check what arrived
+Lo que quede sin tildar no suma stock ni cambia de precio.|O que ficar sem marcar não soma estoque nem muda de preço.|Anything left unchecked adds no stock and keeps its price.
+Los productos nuevos se crean sólo si ingresaron.|Os produtos novos só são criados se chegaram.|New products are created only if they arrived.
+Ingresó todo|Chegou tudo|Everything arrived
+Destildar todo|Desmarcar tudo|Uncheck all
+# renglón no se reconoció.|# linha não foi reconhecida.|# line was not recognized.
+# renglones no se reconocieron.|# linhas não foram reconhecidas.|# lines were not recognized.
+Al tildarlos se cargan como nuevos, o elegí qué producto es.|Ao marcar são cadastrados como novos, ou escolha que produto é.|Checking them adds them as new, or choose which product it is.
+Elegí qué producto es.|Escolha que produto é.|Choose which product it is.
+Productos de la factura|Produtos da nota|Invoice products
+Ingresó y no está en la factura|Chegou e não está na nota|Arrived and not on the invoice
+Agregar mercadería|Adicionar mercadoria|Add goods
+Es un producto nuevo|É um produto novo|It is a new product
+Ingresaron|Chegaram|Arrived
+No ingresaron|Não chegaram|Did not arrive
+No ingresaron: @|Não chegaram: @|Did not arrive: @
+Agregados que no figuran|Adicionados que não constam|Added, not listed
+Confirmar ingreso|Confirmar entrada|Confirm receipt
+@: poné cuánto ingresó.|@: informe quanto chegou.|@: enter how much arrived.
+@: falta el vencimiento.|@: falta a validade.|@: the expiry date is missing.
+Es obligatorio.|É obrigatório.|It is required.
+@: esa mercadería ya está vencida.|@: essa mercadoria já está vencida.|@: those goods have already expired.
+No la ingreses.|Não dê entrada.|Don't receive them.
+Tildá lo que ingresó, o elegí que todavía no llegó.|Marque o que chegou, ou escolha que ainda não chegou.|Check what arrived, or choose that it isn't here yet.
+Hay dos productos nuevos con el mismo nombre.|Há dois produtos novos com o mesmo nome.|Two new products have the same name.
+Un agregado ya está en la factura.|Um adicionado já está na nota.|One added item is already on the invoice.
+Cargá la cantidad en ese renglón.|Informe a quantidade nessa linha.|Enter the quantity on that line.
+Ingresó # producto de @|Entrou # produto de @|Received # product from @
+Ingresó # productos de @|Entraram # produtos de @|Received # products from @
+Ingresó # producto de @.|Entrou # produto de @.|Received # product from @.
+Ingresó # productos de @.|Entraram # produtos de @.|Received # products from @.
+No ingresó # de la factura|Não chegou # da nota|# on the invoice did not arrive
+No ingresaron # de la factura|Não chegaram # da nota|# on the invoice did not arrive
+No ingresaron # de la factura.|Não chegaram # da nota.|# on the invoice did not arrive.
+Coincide con la factura.|Coincide com a nota.|It matches the invoice.
+No ingresó|Não chegou|Did not arrive
+poné cuánto ingresó.|informe quanto chegou.|enter how much arrived.
+Orden #, del @|Ordem #, de @|Order #, of @`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -5130,4 +5215,8 @@ seguís|sigues
 desconectá|desconecta
 renovalo|renuévalo
 Sacá|Saca
-cambiás|cambias`);
+cambiás|cambias
+tildás|tildas
+agregás|agregas
+actualizá|actualiza
+sabés|sabes`);

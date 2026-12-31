@@ -38,6 +38,6 @@ arsi:()=>{const p=arOn()?arD().pv:+V('arpv');AX.pv=p;return arH(async()=>{const 
 arno:()=>arH(()=>arS('activar',{no:1}),'no'),
 arct:()=>copiar(arTx(),'Copiado. Pegalo en un mensaje para tu contador.')});
 const arPed=()=>{const m=$('armo')?V('armo'):arD().modo||'p';return arH(async()=>{const r=await arS('pedido',{modo:m});if(window.SRV&&!r.error){AX.d=await api('arca');arBaja()}return r},'pe')};
-INP.arpvj=v=>{AX.pv=v;return false};
+INP.arpvj=(x,v)=>{AX.pv=v;return false};
 addEventListener('change',e=>{const f=e.target.id==='arcf'&&e.target.files[0];if(f)arH(async()=>arS('certificado',{cert:await f.text()}),'ce')});
 GT.fiscal={r:1,t:()=>'Renovar el certificado de ARCA',c:'Descargá el archivo, renovalo en ARCA y cargá el nuevo. Si vence, no salen facturas.',v:1};

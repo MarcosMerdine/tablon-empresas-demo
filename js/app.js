@@ -45,7 +45,7 @@ ordc:['Compras','Órdenes de compra','clipboard-list','Pedidos a proveedores y s
 apoc:['Compras','Aprobar compras','badge-check','Órdenes, facturas y remitos, con verificación.',['apoc']],
 suge:['Compras','Qué conviene pedir','package-plus','Según lo que se vende y lo que tarda cada proveedor.',['suge']],
 prove:['Compras','Proveedores','building-2','Contacto, dirección, condiciones y deuda.',['prove']],
-lfac:['Compras','Leer factura','file-text','Actualiza costos y precios desde el PDF del proveedor.',['cost','prec']],
+lfac:['Compras','Leer factura','file-text','Tildá lo que ingresó y actualizá costos y precios.',['cost','prec']],
 cost:['Compras','Costos','trending-up','Último costo de cada producto.',['cost']],
 fact:['Administración','Facturación','receipt','Facturas, notas de crédito y de débito.',['fact']],
 cons2:['Administración','Comprobantes','receipt','Facturas y notas de crédito emitidas.',['cons2','anul']],
