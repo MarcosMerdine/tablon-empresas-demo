@@ -8,7 +8,7 @@ Todos los datos son inventados. Lo que cargues queda guardado sólo en tu dispos
 
 ## Cómo probarla
 
-1. Elegí con qué puesto entrar: gerencia, vendedor, fletero, depósito, administración, cliente.
+1. Tocá **Ingresar** y elegí con quién entrar: ADMIN ve todas las empresas; el resto son los puestos de una: gerencia, vendedor, fletero, depósito, administración, cliente.
 2. Mirá **Pendientes**: cada uno tiene trabajo distinto para hacer.
 3. Con **+ Nuevo** se carga un cliente, un pedido, un gasto y todo lo demás.
 

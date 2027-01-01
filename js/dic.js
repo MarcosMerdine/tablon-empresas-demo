@@ -5416,7 +5416,124 @@ Armar las rutas de mañana antes de las #|Montar as rotas de amanhã antes das #
 # facturas por #|# notas por #|# invoices × #
 # remitos por #|# remitos por #|# delivery notes × #
 # transportes|# transportes|# vehicles
-# copia|# cópia|# copy`);
+# copia|# cópia|# copy
+Hola! Quiero conocer Tablón Empresas para mi negocio.|Olá! Quero conhecer o Tablón Empresas para o meu negócio.|Hi! I'd like to learn about Tablón Empresas for my business.
+Quiero conocer Tablón Empresas para mi negocio.|Quero conhecer o Tablón Empresas para o meu negócio.|I'd like to learn about Tablón Empresas for my business.
+Secciones|Seções|Sections
+Por qué Tablón|Por que Tablón|Why Tablón
+Funciones|Funções|Features
+Ingresar|Entrar|Sign in
+Toda la empresa, en un solo tablón.|A empresa toda, em um só tablón.|Your whole company, on one board.
+Tablón Empresas es para quien compra y vende: desde un comercio de barrio hasta una distribuidora con reparto propio.|O Tablón Empresas é para quem compra e vende: de um comércio de bairro a uma distribuidora com entrega própria.|Tablón Empresas is for anyone who buys and sells: from a neighborhood store to a distributor with its own delivery fleet.
+Pedidos, depósito, rutas, cobranzas y facturas, en la web y en el celular.|Pedidos, depósito, rotas, cobranças e notas, na web e no celular.|Orders, warehouse, routes, collections and invoices, on the web and on your phone.
+Probá la demostración gratis|Teste a demonstração grátis|Try the free demo
+Tengo una empresa: escribinos|Tenho uma empresa: fale conosco|I have a company: contact us
+Ya tengo usuario|Já tenho usuário|I already have a user
+Conocé todas las funciones|Conheça todas as funções|See all features
+Áreas|Áreas|Areas
+Liquidación|Liquidação|Settlement
+En vivo|Ao vivo|Live
+Mapa con clientes y fleteros para armar las rutas del día|Mapa com clientes e motoristas para montar as rotas do dia|Map with customers and drivers to build the day's routes
+Por qué nació Tablón Empresas|Por que nasceu o Tablón Empresas|Why Tablón Empresas was born
+Todos los días, miles de distribuidoras y comercios trabajan con lo que hay a mano.|Todos os dias, milhares de distribuidoras e comércios trabalham com o que têm à mão.|Every day, thousands of distributors and stores work with whatever is at hand.
+Un pedido termina repartido en mil lugares, y el que más trabaja es siempre el mismo: el que pasa en limpio, persigue cobros y arregla lo que no coincide.|Um pedido acaba espalhado em mil lugares, e quem mais trabalha é sempre o mesmo: quem passa a limpo, corre atrás de cobranças e conserta o que não bate.|An order ends up scattered across a thousand places, and the hardest worker is always the same: the one who retypes things, chases payments and fixes what doesn't match.
+Tablón Empresas nació para juntar todo en un solo lugar, desde el pedido hasta la plata en el banco, para que cada uno haga su parte una sola vez.|O Tablón Empresas nasceu para reunir tudo em um só lugar, do pedido ao dinheiro no banco, para que cada um faça a sua parte uma única vez.|Tablón Empresas was born to bring everything together in one place, from the order to the money in the bank, so everyone does their part just once.
+Lo que se termina|O que acaba|What comes to an end
+Planillas de papel que nadie pasa en limpio|Planilhas de papel que ninguém passa a limpo|Paper sheets nobody types up
+Pedidos sueltos en mensajes y cuadernos|Pedidos soltos em mensagens e cadernos|Orders scattered in messages and notebooks
+Repartos que se liquidan a la noche, de memoria|Entregas fechadas à noite, de memória|Deliveries settled at night, from memory
+Mercadería que vence en el fondo del depósito|Mercadoria que vence no fundo do depósito|Goods expiring at the back of the warehouse
+Transferencias que nadie sabe si llegaron|Transferências que ninguém sabe se chegaram|Transfers nobody knows arrived
+Precios que se actualizaron en un lado y en otro no|Preços atualizados em um lugar e em outro não|Prices updated in one place but not another
+Lo que marca la diferencia|O que faz a diferença|What makes the difference
+Se adapta al tamaño de tu empresa|Adapta-se ao tamanho da sua empresa|Fits the size of your company
+Un comercio, una distribuidora o un mayorista: tildás los módulos que usás y el resto no molesta.|Um comércio, uma distribuidora ou um atacadista: você marca os módulos que usa e o resto não atrapalha.|A store, a distributor or a wholesaler: tick the modules you use and the rest stays out of the way.
+Un usuario para cada persona|Um usuário para cada pessoa|A user for each person
+Vendedor, depósito, fletero, administración, gerencia y cliente.|Vendedor, depósito, motorista, administração, gerência e cliente.|Sales rep, warehouse, driver, office, management and customer.
+Cada uno ve sólo lo suyo y todo queda registrado con nombre y fecha.|Cada um vê só o que é seu e tudo fica registrado com nome e data.|Everyone sees only their own work and everything is logged with name and date.
+Te dice qué hay que hacer|Diz o que precisa ser feito|It tells you what to do
+Cada uno arranca el día con su lista de pendientes.|Cada um começa o dia com sua lista de pendências.|Everyone starts the day with their to-do list.
+Un toque lo lleva al lugar donde se resuelve.|Um toque leva ao lugar onde se resolve.|One tap takes them to where it gets done.
+La plata no pasa por nosotros|O dinheiro não passa por nós|The money does not go through us
+Cada empresa cobra en su cuenta y Tablón no se queda con ningún porcentaje: junta los comprobantes y lleva la cuenta.|Cada empresa recebe na sua conta e o Tablón não fica com nenhuma porcentagem: reúne os comprovantes e faz as contas.|Each company is paid into its own account and Tablón takes no cut: it collects the receipts and keeps the books.
+Web y celular|Web e celular|Web and phone
+Funciona en la computadora, la tablet y el teléfono, con el mismo usuario.|Funciona no computador, no tablet e no celular, com o mesmo usuário.|Works on computer, tablet and phone, with the same user.
+Hecho en Argentina|Feito na Argentina|Made in Argentina
+En pesos, con CUIT, IVA, percepciones y facturas A, B y C.|Em pesos, com CUIT, IVA, percepções e notas A, B e C.|In pesos, with Argentine tax ID, VAT, withholdings and A, B and C invoices.
+Atención directa por WhatsApp.|Atendimento direto por WhatsApp.|Direct WhatsApp support.
+Pasa en el celular, en el momento|Acontece no celular, na hora|It happens on the phone, as it happens
+El vendedor, el fletero y la gerencia trabajan sobre lo mismo.|O vendedor, o motorista e a gerência trabalham sobre a mesma informação.|The sales rep, the driver and management all work on the same information.
+Mirá cómo es un día con Tablón.|Veja como é um dia com o Tablón.|See what a day with Tablón looks like.
+Pantallas del celular|Telas do celular|Phone screens
+Pedido de un cliente en el celular del vendedor|Pedido de um cliente no celular do vendedor|A customer's order on the sales rep's phone
+El vendedor toma el pedido|O vendedor tira o pedido|The sales rep takes the order
+Arma el pedido en el local del cliente, con precio final y promociones.|Monta o pedido na loja do cliente, com preço final e promoções.|They build the order at the customer's store, with final prices and promotions.
+El depósito lo ve en el momento.|O depósito vê na hora.|The warehouse sees it right away.
+Próxima entrega en el celular del fletero|Próxima entrega no celular do motorista|Next delivery on the driver's phone
+La app lo guía de una entrega a la otra.|O app o guia de uma entrega a outra.|The app guides them from one delivery to the next.
+Efectivo, transferencia, cheque o QR, y termina con la rendición hecha.|Dinheiro, transferência, cheque ou QR, e termina com a prestação de contas feita.|Cash, transfer, check or QR, and the settlement is done by the end.
+Autorizaciones pendientes en el celular de gerencia|Autorizações pendentes no celular da gerência|Pending approvals on management's phone
+Gerencia decide desde donde esté|A gerência decide de onde estiver|Management decides from anywhere
+Descuentos, clientes nuevos y créditos esperan en un solo lugar.|Descontos, clientes novos e créditos esperam em um só lugar.|Discounts, new customers and credits wait in one place.
+Se aprueban con un toque.|São aprovados com um toque.|Approved with one tap.
+Probala con datos de ejemplo|Teste com dados de exemplo|Try it with sample data
+Así se ve en el depósito y en la oficina|Assim é no depósito e no escritório|How it looks in the warehouse and the office
+Inicio de gerencia con sus pendientes y los números del mes|Início da gerência com suas pendências e os números do mês|Management's home with their to-dos and the month's numbers
+Cada uno sabe por dónde empezar|Cada um sabe por onde começar|Everyone knows where to start
+Al entrar, la app muestra lo que está pendiente para esa persona y la lleva derecho a hacerlo.|Ao entrar, o app mostra o que está pendente para essa pessoa e a leva direto para fazer.|On sign-in, the app shows what is pending for that person and takes them straight to it.
+No hay que aprenderse el sistema.|Não é preciso decorar o sistema.|There's no system to memorize.
+Pendientes distintos para cada puesto|Pendências diferentes para cada função|Different to-dos for each role
+Carga rápida de pedidos, clientes y gastos|Cadastro rápido de pedidos, clientes e gastos|Quick entry of orders, customers and expenses
+Buscador que encuentra cualquier cosa|Busca que encontra qualquer coisa|A search that finds anything
+Factura de un proveedor con sus productos para tildar|Nota de um fornecedor com seus produtos para marcar|A supplier invoice with its products to tick
+La factura del proveedor se carga sola|A nota do fornecedor se carrega sozinha|Supplier invoices enter themselves
+Subís el PDF y aparecen todos los productos, también los nuevos.|Você sobe o PDF e aparecem todos os produtos, também os novos.|Upload the PDF and every product appears, new ones too.
+Tildás lo que ingresó de verdad y se actualizan el stock, los costos y la deuda.|Você marca o que entrou de verdade e o estoque, os custos e a dívida são atualizados.|Tick what really arrived and stock, costs and debt are updated.
+Reconoce los productos por el nombre|Reconhece os produtos pelo nome|Recognizes products by name
+Agregás lo que llegó y no estaba en la factura|Você adiciona o que chegou e não estava na nota|Add what arrived but wasn't on the invoice
+Arma el reclamo por lo que falta|Monta a reclamação pelo que falta|Drafts the claim for what's missing
+Pedidos de nota de crédito y refacturación desde la calle|Pedidos de nota de crédito e refaturamento da rua|Credit note and re-invoicing requests from the road
+La oficina acompaña el reparto|O escritório acompanha a entrega|The office backs up the delivery
+Si el cliente rechaza algo o necesita otra factura, el fletero lo pide y la oficina lo resuelve con el reparto en la calle.|Se o cliente recusa algo ou precisa de outra nota, o motorista pede e o escritório resolve com a entrega na rua.|If the customer rejects something or needs another invoice, the driver asks and the office solves it while they're still on the road.
+Nota de crédito y refacturación en el momento|Nota de crédito e refaturamento na hora|Credit notes and re-invoicing on the spot
+Todos los papeles de la salida se imprimen juntos|Todos os papéis da saída são impressos juntos|All the run's papers print together
+Liquidación cliente por cliente|Liquidação cliente por cliente|Settlement customer by customer
+Tablero de gerencia con ventas y ganancia|Painel da gerência com vendas e lucro|Management dashboard with sales and profit
+Toda la empresa, en un solo lugar|A empresa toda, em um só lugar|The whole company, in one place
+Ventas, ganancia, deuda, gastos y desempeño de cada persona.|Vendas, lucro, dívida, gastos e desempenho de cada pessoa.|Sales, profit, debt, expenses and each person's performance.
+Los balances y los informes se bajan en Excel y PDF.|Os balanços e os relatórios são baixados em Excel e PDF.|Balances and reports download in Excel and PDF.
+# informes listos para descargar|# relatórios prontos para baixar|# reports ready to download
+Contabilidad que se arma sola|Contabilidade que se monta sozinha|Accounting that builds itself
+Cada empresa conecta su ARCA sin ayuda|Cada empresa conecta sua ARCA sem ajuda|Each company connects its own ARCA without help
+Todas las funciones|Todas as funções|All features
+Cada empresa elige las que usa y las cambia cuando quiere.|Cada empresa escolhe as que usa e muda quando quiser.|Each company picks the ones it uses and changes them any time.
+¿Tenés una empresa? Sumate a Tablón|Tem uma empresa? Junte-se ao Tablón|Have a company? Join Tablón
+¿Tenés una empresa?|Tem uma empresa?|Have a company?
+Sumate a Tablón|Junte-se ao Tablón|Join Tablón
+Comercio, distribuidora o mayorista: escribinos, te abrimos tu empresa y te mostramos cómo funciona con tus propios productos.|Comércio, distribuidora ou atacadista: fale conosco, abrimos a sua empresa e mostramos como funciona com os seus próprios produtos.|Store, distributor or wholesaler: contact us, we'll open your company and show you how it works with your own products.
+Ver la demostración|Ver a demonstração|See the demo
+Demostración|Demonstração|Demo
+Tablón Torneos|Tablón Torneos|Tablón Torneos
+Ver el recorrido guiado|Ver o tour guiado|Take the guided tour
+Del pedido a la plata en el banco|Do pedido ao dinheiro no banco|From the order to the money in the bank
+Ve todas las empresas, entra a cualquiera y maneja todo.|Vê todas as empresas, entra em qualquer uma e controla tudo.|Sees every company, enters any of them and controls everything.
+Hablar por WhatsApp|Falar por WhatsApp|Chat on WhatsApp
+Lo último|O mais recente|Latest activity
+Ver menos|Ver menos|See less
+Cargó el pedido # de @|Carregou o pedido # de @|Entered order # for @
+Entró @|Entrou @|@ entered
+Ingresá con tu usuario|Entre com seu usuário|Sign in with your user
+Quiero sumar mi empresa|Quero adicionar minha empresa|I want to add my company
+Nadie puede entrar hasta que @ la active.|Ninguém pode entrar até que @ a ative.|Nobody can log in until @ reactivates it.
+Entró ADMIN|Entrou ADMIN|ADMIN entered
+Nadie puede entrar hasta que ADMIN la active.|Ninguém pode entrar até que ADMIN a ative.|Nobody can log in until ADMIN reactivates it.
+Tablón Empresas es para quien compra y vende:|O Tablón Empresas é para quem compra e vende:|Tablón Empresas is for anyone who buys and sells:
+desde un comercio de barrio hasta una distribuidora con reparto propio.|de um comércio de bairro a uma distribuidora com entrega própria.|from a neighborhood store to a distributor with its own delivery fleet.
+Un pedido termina repartido en mil lugares,|Um pedido acaba espalhado em mil lugares,|An order ends up scattered across a thousand places,
+y el que más trabaja es siempre el mismo:|e quem mais trabalha é sempre o mesmo:|and the hardest worker is always the same:
+el que pasa en limpio,|quem passa a limpo,|the one who retypes things,
+persigue cobros y arregla lo que no coincide.|corre atrás de cobranças e conserta o que não bate.|chases payments and fixes what doesn't match.
+Cargó el pedido #|Carregou o pedido #|Entered order #`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -5616,4 +5733,9 @@ mirá|mira
 entrá|entra
 pasale|pásale
 contratás|contratas
-estás|estás`);
+estás|estás
+probala|pruébala
+conocé|conoce
+escribinos|escríbenos
+sumate|súmate
+ingresá|ingresa`);
