@@ -1526,7 +1526,7 @@ Mostrale el comprobante al cliente|Mostre o documento ao cliente|Show the docume
 Mostrar|Mostrar|Show
 Motivo|Motivo|Reason
 Motivo más repetido|Motivo mais repetido|Most common reason
-Motivo o detalle|Motivo ou detalhe|Reason or details
+Motivo o detalle|Motivo ou detalhe|Reason or detail
 Motivo, si no coincide|Motivo, se não conferir|Reason, if it does not match
 Motivo, sólo si lo rechazás|Motivo, só se recusar|Reason, only if you reject it
 Movimiento|Movimento|Movement
@@ -5052,7 +5052,7 @@ Todas las facturas y notas, con neto, IVA y CAE.|Todas as notas, com líquido, I
 Notas de crédito con detalle|Notas de crédito com detalhe|Detailed credit notes
 Cada producto, el motivo, la factura que corrige y quién la hizo.|Cada produto, o motivo, a nota que corrige e quem a fez.|Each product, the reason, the invoice it corrects and who issued it.
 Todos los pedidos tomados, con su estado.|Todos os pedidos feitos, com seu estado.|All orders taken, with their status.
-Rechazos y entregas parciales|Rejeições e entregas parciais|Rejected and partial deliveries
+Rechazos y entregas parciales|Recusas e entregas parciais|Rejections and partial deliveries
 Qué no se entregó completo y por qué.|O que não foi entregue completo e por quê.|What was not fully delivered and why.
 Motivo, responsable y cómo terminó cada uno.|Motivo, responsável e como terminou cada um.|Reason, person in charge and how each one ended.
 Balances de movimientos|Balanços de movimentos|Movement balances
@@ -5560,7 +5560,58 @@ Guardado. Todavía faltan datos.|Salvo. Ainda faltam dados.|Saved. Some details 
 La política de privacidad quedó completa.|A política de privacidade ficou completa.|The privacy policy is complete.
 Primero suspendé la empresa.|Primeiro suspenda a empresa.|Suspend the company first.
 Esa empresa ya no existe.|Essa empresa já não existe.|That company no longer exists.
-Distribuidora Central es la empresa principal de la demostración y no se borra.|Distribuidora Central é a empresa principal da demonstração e não pode ser apagada.|Distribuidora Central is the demo's main company and can't be deleted.`);
+Distribuidora Central es la empresa principal de la demostración y no se borra.|Distribuidora Central é a empresa principal da demonstração e não pode ser apagada.|Distribuidora Central is the demo's main company and can't be deleted.
+Motivos de notas de crédito|Motivos de notas de crédito|Credit note reasons
+La lista que eligen el fletero y la oficina.|A lista que o entregador e o escritório escolhem.|The list drivers and the office choose from.
+El fletero ve sólo los que corresponden a lo que marcó: entrega parcial o rechazo total.|O entregador vê só os que correspondem ao que marcou: entrega parcial ou recusa total.|Drivers only see the ones that match what they marked: partial delivery or fully rejected.
+Agregar un motivo|Adicionar um motivo|Add a reason
+Motivo nuevo|Motivo novo|New reason
+Cambiar el motivo|Mudar o motivo|Change the reason
+De quién depende|De quem depende|Who it depends on
+De quién dependen|De quem dependem|Who they depend on
+Depende de|Depende de|Depends on
+Elegí un sector|Escolha um setor|Choose an area
+Dónde aparece|Onde aparece|Where it appears
+Descuento a un cliente|Desconto a um cliente|Customer discount
+Anular o refacturar|Cancelar ou refaturar|Cancel or reissue
+La mercadería vuelve en mal estado|A mercadoria volta em mau estado|The goods come back damaged
+No se ofrece para vender en el camino.|Não é oferecida para venda no caminho.|It isn't offered for sale on the road.
+Subir en la lista|Subir na lista|Move up the list
+Quitar de la lista|Tirar da lista|Remove from the list
+En la lista: #|Na lista: #|On the list: #
+Quitados|Retirados|Removed
+El que más se repite|O que mais se repete|Most frequent
+$ # en notas de crédito|$ # em notas de crédito|$ # in credit notes
+Administrar los motivos|Administrar os motivos|Manage reasons
+Detalle, si hace falta|Detalhe, se necessário|Detail, if needed
+Elegí el motivo.|Escolha o motivo.|Choose the reason.
+Cargar los motivos de las notas de crédito|Cadastrar os motivos das notas de crédito|Set up credit note reasons
+Ej.: No había lugar en el depósito|Ex.: Não havia espaço no depósito|E.g. No room in the warehouse
+Elegí de quién depende.|Escolha de quem depende.|Choose who it depends on.
+Marcá dónde aparece.|Marque onde aparece.|Tick where it appears.
+Ese motivo ya está en la lista.|Esse motivo já está na lista.|That reason is already on the list.
+Ese motivo está en Quitados. Tocá "Volver a usar".|Esse motivo está em Retirados. Toque em "Voltar a usar".|That reason is under Removed. Tap "Use again".
+Ese nombre ya lo usa la app para la plata a favor del cliente.|Esse nome já é usado pelo app para o dinheiro a favor do cliente.|The app already uses that name for customer credit balances.
+Error de descarga del fletero|Erro de descarga do entregador|Driver unloading error
+Entrega fuera de horario|Entrega fora do horário|Delivered outside receiving hours
+Encargado no se encuentra|Responsável ausente|Person in charge not there
+Sin dinero parcial|Sem dinheiro, parcial|Not enough money, partial
+Sin dinero total|Sem dinheiro, total|No money
+Rechazo parcial, no lo pidió|Recusa parcial, não pediu|Partly rejected, not ordered
+Rechazo total, no lo pidió|Recusa total, não pediu|Fully rejected, not ordered
+Error de carga del vendedor|Erro de lançamento do vendedor|Salesperson entry error
+Datos del cliente equivocados|Dados do cliente errados|Wrong customer details
+Agregó el motivo @|Adicionou o motivo @|Added the reason @
+Cambió el motivo @|Mudou o motivo @|Changed the reason @
+Volvió a usar el motivo @|Voltou a usar o motivo @|Started using the reason @ again
+Quitó el motivo @. Lo ya cargado no cambia|Retirou o motivo @. O que já foi lançado não muda|Removed the reason @. Existing records don't change
+Es el único motivo para "@". Agregá otro antes de quitarlo.|É o único motivo para "@". Adicione outro antes de retirá-lo.|It's the only reason for "@". Add another before removing it.
+Es el único motivo para "@". Agregá otro antes de sacarlo de ahí.|É o único motivo para "@". Adicione outro antes de tirá-lo dali.|It's the only reason for "@". Add another before taking it out of there.
+Se usa en|Usa-se em|Used in
+En la lista|Na lista|On the list
+Veces en 30 días|Vezes em 30 dias|Times in 30 days
+Notas de crédito en 30 días|Notas de crédito em 30 dias|Credit notes in 30 days
+Notas de crédito por sector|Notas de crédito por setor|Credit notes by area`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega

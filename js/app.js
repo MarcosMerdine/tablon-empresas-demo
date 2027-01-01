@@ -50,6 +50,7 @@ lfac:['Compras','Leer factura','file-text','Tildá lo que ingresó y actualizá 
 cost:['Compras','Costos','trending-up','Último costo de cada producto.',['cost']],
 fact:['Administración','Facturación','receipt','Facturas, notas de crédito y de débito.',['fact']],
 cons2:['Administración','Comprobantes','receipt','Facturas y notas de crédito emitidas.',['cons2','anul']],
+monc:['Administración','Motivos de notas de crédito','list-checks','La lista que eligen el fletero y la oficina.',['motn']],
 ctac:['Administración','Cuentas corrientes','book','Quién debe, cobros con recibo y resumen de cuenta.',['ctac']],
 caja:['Administración','Caja','calculator','Apertura, movimientos y arqueo.',['caja']],
 liqa:['Administración','Aprobar repartos','badge-check','Liquidaciones que preparó Logística.',['liqa']],

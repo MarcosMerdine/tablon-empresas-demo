@@ -83,7 +83,7 @@ DOCS.enva=()=>fq('ev')==='c'?{t:'Equipos en comodato',c:['Cliente','Equipo','Mar
 
 // ---------- Venta desde el camión
 const lCar=c=>[...c.l,...Object.entries(c.ex||{}).filter(x=>x[1]).map(([p,q])=>({p:+p,q,got:q,ok:1,x:1}))],exO=c=>c.ex?[{it:Object.entries(c.ex).map(([p,q])=>[+p,q])}]:[];
-const avOn=()=>S.mods.includes('avta'),avtC=()=>mineC(['reparto','rendir']).find(c=>c.tv||Object.keys(avtD(c)).length||inC(c).some(o=>o.tv)),avtD=c=>{if(!c)return{};const m=Object.fromEntries(back2(c));inC(c).filter(o=>o.dl&&!o.tv&&[MOT[3],MOT[4]].includes(o.dl.why)).forEach(o=>units(o,o.dl).forEach(([p,n,,q])=>{if(q>n&&m[p])m[p]-=q-n}));for(const p in m)if(m[p]<=0)delete m[p];return m};
+const avOn=()=>S.mods.includes('avta'),avtC=()=>mineC(['reparto','rendir']).find(c=>c.tv||Object.keys(avtD(c)).length||inC(c).some(o=>o.tv)),avtD=c=>{if(!c)return{};const m=Object.fromEntries(back2(c));inC(c).filter(o=>o.dl&&!o.tv&&mnD(o.dl.why)?.da).forEach(o=>units(o,o.dl).forEach(([p,n,,q])=>{if(q>n&&m[p])m[p]-=q-n}));for(const p in m)if(m[p]<=0)delete m[p];return m};
 // lotes que se cargaron para vender, en orden de vencimiento
 const sacaX=(c,p,n)=>{const a=[];for(const l of c.exl?.[p]||[]){const q=Math.min(n,l[1]);if(!q)continue;l[1]-=q;n-=q;a.push([l[0],q])}if(c.exl?.[p])c.exl[p]=c.exl[p].filter(l=>l[1]>0);return a};
 const cfId=()=>{let c=S.clis.find(c=>c.cf);if(!c){c={...CV,id:S.ncl++,n:'Consumidor final',rs:'Consumidor final',iv:'CF',ok:1,lim:0,dias:0,ini:[],vd:0,cf:1,xy:null};S.clis.push(c)}return c};
