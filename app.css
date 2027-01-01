@@ -150,3 +150,4 @@ summary{min-height:44px;display:flex;gap:8px;align-items:center;font-weight:600;
 .xfb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#1b2a6b;color:#fff;padding:8px 16px}.xfb>span{flex:1 1 180px}.xfb button{min-height:40px;padding-block:6px;background:#fff;color:#16150f;border-color:#fff}.rfc.nvg{border-style:dashed}
 .rfl{grid-auto-rows:max-content}
 .ulc{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 0;font-weight:400}
+#side .pvl{display:block;padding:8px 12px 14px;font-size:14px;color:inherit;opacity:.85}

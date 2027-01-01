@@ -5533,7 +5533,34 @@ Un pedido termina repartido en mil lugares,|Um pedido acaba espalhado em mil lug
 y el que más trabaja es siempre el mismo:|e quem mais trabalha é sempre o mesmo:|and the hardest worker is always the same:
 el que pasa en limpio,|quem passa a limpo,|the one who retypes things,
 persigue cobros y arregla lo que no coincide.|corre atrás de cobranças e conserta o que não bate.|chases payments and fixes what doesn't match.
-Cargó el pedido #|Carregou o pedido #|Entered order #`);
+Cargó el pedido #|Carregou o pedido #|Entered order #
+Privacidad|Privacidade|Privacy
+Política de privacidad|Política de privacidade|Privacy policy
+Ver la página de privacidad|Ver a página de privacidade|See the privacy page
+Faltan # datos del titular|Faltam # dados do titular|# owner details missing
+Datos del titular completos|Dados do titular completos|Owner details complete
+Con estos datos la página de privacidad queda completa.|Com estes dados a página de privacidade fica completa.|These details complete the privacy page.
+Hasta entonces dice que es un borrador.|Até lá, diz que é um rascunho.|Until then it says it is a draft.
+Nombre o razón social del titular|Nome ou razão social do titular|Owner's name or company name
+Correo para pedidos de datos|E-mail para pedidos de dados|Email for data requests
+Proveedor de alojamiento|Provedor de hospedagem|Hosting provider
+País de los servidores|País dos servidores|Server country
+Borrar la empresa|Apagar a empresa|Delete the company
+Para borrarla, primero suspendela.|Para apagá-la, primeiro suspenda-a.|To delete it, suspend it first.
+Se borran sus datos, usuarios y copias de seguridad.|São apagados seus dados, usuários e cópias de segurança.|Its data, users and backups are deleted.
+No se puede deshacer.|Não dá para desfazer.|This can't be undone.
+Descargar todo antes de borrar|Baixar tudo antes de apagar|Download everything before deleting
+Escribí @ para confirmar|Escreva @ para confirmar|Type @ to confirm
+Borrar para siempre|Apagar para sempre|Delete forever
+El nombre no coincide.|O nome não confere.|The name doesn't match.
+@ se borró con todos sus datos.|@ foi apagada com todos os seus dados.|@ was deleted with all its data.
+El CUIT tiene # números.|O CUIT tem # números.|The CUIT has # digits.
+Ese correo no parece válido.|Esse e-mail não parece válido.|That email doesn't look valid.
+Guardado. Todavía faltan datos.|Salvo. Ainda faltam dados.|Saved. Some details are still missing.
+La política de privacidad quedó completa.|A política de privacidade ficou completa.|The privacy policy is complete.
+Primero suspendé la empresa.|Primeiro suspenda a empresa.|Suspend the company first.
+Esa empresa ya no existe.|Essa empresa já não existe.|That company no longer exists.
+Distribuidora Central es la empresa principal de la demostración y no se borra.|Distribuidora Central é a empresa principal da demonstração e não pode ser apagada.|Distribuidora Central is the demo's main company and can't be deleted.`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -5738,4 +5765,6 @@ probala|pruébala
 conocé|conoce
 escribinos|escríbenos
 sumate|súmate
-ingresá|ingresa`);
+ingresá|ingresa
+suspendela|suspéndela
+suspendé|suspende`);
