@@ -1961,7 +1961,7 @@ Rechazadas|Recusadas|Rejected
 Rechazadas por mal estado|Recusadas por avaria|Rejected as damaged
 Rechazado|Recusado|Rejected
 Rechazado el|Recusado em|Rejected on
-Rechazar|Recusar|Reject
+Rechazar|Recusar|Decline
 Rechazo total|Recusa total|Fully rejected
 Recibe|Recebe|Receives
 Recibe de # a|Recebe de # a|Receives from # to
@@ -3463,7 +3463,7 @@ Ingresos Brutos por padrón, y lo que hay que depositar|IIBB por cadastro oficia
 Percibido en el mes|Retido no mês|Collected this month
 Por depositar|A recolher|To deposit
 Percepciones a depositar|Percepções a recolher|Collected tax payable
-Padrón de|Cadastro de|Roll for
+Padrón de|Cadastro de|Tax roll for
 cliente tuyo con alícuota|cliente seu com alíquota|of your customers has a rate
 clientes tuyos con alícuota|clientes seus com alíquota|of your customers have a rate
 Falta el del mes en curso|Falta o do mês atual|This month's roll is missing
@@ -3795,7 +3795,7 @@ remito #|remessa #|delivery note #
 Con remito, falta la factura: #|Com remessa, falta a nota: #|Delivery note only, invoice pending: #
 Son ventas ya hechas. Siguen acá hasta que se facturen.|São vendas já feitas. Ficam aqui até serem faturadas.|These sales are done. They stay here until invoiced.
 Lo cambió @, @|Trocada por @, @|Changed by @, @
-Sin CUIT|Sem CUIT|No tax ID
+Sin CUIT|Sem CUIT|No CUIT
 # de #, # con remito|# de #, # com remessa|# of #, # with delivery note
 Va con remito @, falta el CUIT para la factura|Vai com remessa @, falta o CUIT para a nota|Goes with delivery note @, tax ID missing for the invoice
 Cambiar factura por remito, o remito por factura, durante el reparto|Trocar nota por remessa, ou remessa por nota, durante a entrega|Switch invoice to delivery note, or back, on the route
@@ -4510,7 +4510,7 @@ Puede esperar.|Pode esperar.|It can wait.
 Lo hace tu equipo|Sua equipe faz|Your team does it
 Lo hace depósito|O depósito faz|The warehouse does it
 Está para que lo sigas.|Está aqui para você acompanhar.|It is here for you to follow.
-Si querés,|Se quiser,|If you want,
+Si querés,|Se quiser,|If you like,
 también lo podés hacer vos.|você também pode fazer.|you can do it too.
 Estás al día.|Você está em dia.|You are up to date.
 Ver mis # pendientes|Ver minhas # pendências|See my # to-dos
@@ -5696,7 +5696,164 @@ Lo marcó|Marcado por|Ticked by
 No hizo falta|Não foi necessário|Not needed
 Días de pedido|Dias de pedido|Order days
 Web para pedir|Site para pedir|Ordering website
-Qué le compramos|O que compramos dele|What we buy from them`);
+Qué le compramos|O que compramos dele|What we buy from them
+Avisarme en el celular|Avisar no celular|Notify me on my phone
+Te llega una notificación aunque la app esté cerrada, con el botón para entrar a la web del proveedor.|Chega uma notificação mesmo com o app fechado, com o botão para entrar no site do fornecedor.|You get a notification even when the app is closed, with a button to open the supplier's website.
+En iPhone, primero agregá la app a la pantalla de inicio: tocá Compartir y después "Agregar a inicio". Abrila desde ahí y activá los avisos.|No iPhone, primeiro adicione o app à tela de início: toque em Compartilhar e depois em "Adicionar à Tela de Início". Abra por ali e ative os avisos.|On iPhone, first add the app to your Home Screen: tap Share, then "Add to Home Screen". Open it from there and turn on notifications.
+Este navegador no permite avisos. Probá con Chrome.|Este navegador não permite avisos. Tente com o Chrome.|This browser doesn't support notifications. Try Chrome.
+Este navegador no permite avisos.|Este navegador não permite avisos.|This browser doesn't support notifications.
+Este aparato tiene bloqueados los avisos de la app. Habilitalos en los ajustes del navegador.|Este aparelho está com os avisos do app bloqueados. Libere-os nas configurações do navegador.|This device is blocking the app's notifications. Allow them in the browser settings.
+Activado en este aparato, desde las #|Ativado neste aparelho, a partir das #|On for this device, from #
+A qué hora|A que horas|What time
+Guardar la hora|Salvar o horário|Save the time
+Probar ahora|Testar agora|Try it now
+Desactivar|Desativar|Turn off
+Activar en este aparato|Ativar neste aparelho|Turn on for this device
+Un momento…|Um momento…|One moment…
+En la demostración llega cuando el teléfono despierta a la app. Con el servidor, sale a la hora que elegís.|Na demonstração, chega quando o telefone desperta o app. Com o servidor, sai no horário que você escolher.|In the demo it arrives when the phone wakes the app. With the server, it's sent at the time you choose.
+Agregarlo al calendario del teléfono|Adicionar ao calendário do telefone|Add it to your phone's calendar
+Queda un recordatorio con alarma por cada proveedor, con su enlace. Si cambiás los días, volvé a agregarlo.|Fica um lembrete com alarme para cada fornecedor, com o link. Se mudar os dias, adicione de novo.|You get a reminder with an alarm for each supplier, with its link. If you change the days, add it again.
+Agregar al calendario|Adicionar ao calendário|Add to calendar
+Que me avise también con la app cerrada|Avisar também com o app fechado|Notify me when the app is closed too
+Los avisos están activados|Os avisos estão ativados|Notifications are on
+Así te va a llegar el recordatorio de pedidos.|Assim vai chegar o lembrete de pedidos.|This is how your order reminder will arrive.
+Listo: te avisa todos los días desde las #|Pronto: avisa todos os dias a partir das #|Done: it will notify you every day from #
+Avisos desactivados en este aparato|Avisos desativados neste aparelho|Notifications turned off for this device
+Enviado: en unos segundos llega el aviso|Enviado: o aviso chega em alguns segundos|Sent: it will arrive in a few seconds
+El teléfono no dio permiso para avisar.|O telefone não deu permissão para avisar.|The phone didn't allow notifications.
+No se pudo activar.|Não foi possível ativar.|Couldn't turn it on.
+Hace falta señal para activar los avisos.|É preciso sinal para ativar os avisos.|You need a connection to turn on notifications.
+Tu puesto no hace pedidos a proveedores.|Seu cargo não faz pedidos a fornecedores.|Your role doesn't order from suppliers.
+Ya tenés avisos en # aparatos.|Você já tem avisos em # aparelhos.|You already have notifications on # devices.
+Primero activá los avisos en este aparato.|Primeiro ative os avisos neste aparelho.|Turn on notifications for this device first.
+No se pudo enviar. Desactivá los avisos y volvé a activarlos.|Não foi possível enviar. Desative os avisos e ative de novo.|Couldn't send it. Turn notifications off and on again.
+Pedirle a @|Pedir a @|Order from @
+Pedidos a proveedores|Pedidos a fornecedores|Supplier orders
+Primero poné el día de pedido de algún proveedor.|Primeiro defina o dia de pedido de algum fornecedor.|First set an order day for a supplier.
+Poné la hora.|Informe a hora.|Set the time.
+Acompañar a @ en dos visitas|Acompanhar @ em duas visitas|Join @ on two visits
+Armar la punta de góndola en @|Montar a ponta de gôndola em @|Set up the end cap at @
+Avisarle a @ que su devolución está en curso|Avisar @ que a devolução está em andamento|Tell @ their return is in progress
+Avisarle a @ que tiene deuda vencida|Avisar @ que tem dívida vencida|Tell @ they have overdue debt
+Contar la gaseosa cola # litros|Contar o refrigerante de cola de # litros|Count the #-liter cola
+Llamar a @ por el presupuesto|Ligar para @ sobre o orçamento|Call @ about the quote
+Llamar a @ por el puré dañado|Ligar para @ sobre o purê danificado|Call @ about the damaged purée
+Mandarle el resumen de cuenta a @|Mandar o extrato de conta para @|Send @ their account statement
+Pedirle el horario de recepción a @|Pedir o horário de recebimento a @|Ask @ for their receiving hours
+Reunirse con @ por los objetivos|Reunir-se com @ sobre as metas|Meet with @ about the targets
+Revisar aceite y cubiertas del @|Verificar óleo e pneus de @|Check oil and tires on @
+Sumar un cliente nuevo en zona @|Conseguir um cliente novo na zona @|Add a new customer in the @ zone
+Tener el primer reparto controlado a las #|Ter a primeira entrega conferida às #|Have the first delivery checked by #
+Tomar el pedido semanal de @|Anotar o pedido semanal de @|Take @'s weekly order
+Volver con los cajones vacíos de @|Voltar com os engradados vazios de @|Bring back the empty crates from @
+tiene bloqueados los avisos de la app|está com os avisos do app bloqueados|is blocking the app's notifications
+Habilitalos en los ajustes del navegador|Libere-os nas configurações do navegador|Allow them in the browser settings
+A o B si es inscripta|A ou B se for inscrita|A or B if VAT-registered
+A o B si es inscripta, C si es monotributista, exenta o no alcanzada|A ou B se for inscrita, C se for monotributista, isenta ou não alcançada|A or B if VAT-registered, C if small taxpayer, exempt or not subject
+C si es monotributista|C se for monotributista|C if small taxpayer
+exenta o no alcanzada|isenta ou não alcançada|exempt or not subject
+# kg|# kg|# kg
+# km|# km|# km
+# novedad|# novidade|# update
+# sin hacer|# sem fazer|# not done
+# × Cajón de #|# × Engradado de #|# × Crate of #
+Cajón de #|Engradado de #|Crate of #
+Cobra a # días|Recebe em # dias|Paid in # days
+Compra a otro distribuidor|Compra de outro distribuidor|Buys from another distributor
+no le llega siempre|nem sempre chega|it doesn't always arrive
+hasta # kg|até # kg|up to # kg
+Mediano|Médio|Medium
+hechos|feitos|done
+Pedir|Pedir|Order
+Logo de @|Logo de @|@ logo
+Ya le pedí a @|Já pedi a @|I already ordered from @
+¿Con cuál querés entrar?|Com qual você quer entrar?|Which one do you want to use?
+← Volver a ingresar|← Voltar para entrar|← Back to log in
+Mail o usuario|E-mail ou usuário|Email or username
+Ingresá con tu mail o tu usuario|Entre com seu e-mail ou usuário|Log in with your email or username
+Mail o usuario del dueño|E-mail ou usuário do dono|Owner's email or username
+Su mail o usuario|Seu e-mail ou usuário|Their email or username
+¿Olvidaste tu contraseña?|Esqueceu sua senha?|Forgot your password?
+Continuar con Google|Continuar com o Google|Continue with Google
+Crear cuenta con mi mail|Criar conta com meu e-mail|Create an account with my email
+Para probar|Para testar|To try it out
+Creá tu cuenta|Crie sua conta|Create your account
+Tu mail va a ser tu usuario.|Seu e-mail vai ser seu usuário.|Your email will be your username.
+Si en una empresa ya te cargaron con ese mail, entrás directo.|Se uma empresa já te cadastrou com esse e-mail, você entra direto.|If a company already added you with that email, you go straight in.
+Si en una empresa ya te cargaron con ese mail,|Se uma empresa já te cadastrou com esse e-mail,|If a company already added you with that email,
+Si en un restaurante ya te cargaron con ese mail, entrás directo.|Se um restaurante já te cadastrou com esse e-mail, você entra direto.|If a restaurant already added you with that email, you go straight in.
+entrás directo.|você entra direto.|you go straight in.
+o con tu mail|ou com seu e-mail|or with your email
+Mail|E-mail|Email
+Mandame el código|Me mande o código|Send me the code
+Acá se abriría Google para elegir tu cuenta.|Aqui o Google abriria para você escolher sua conta.|Google would open here for you to choose your account.
+Elegí un mail para ver qué pasa:|Escolha um e-mail para ver o que acontece:|Choose an email to see what happens:
+Es gerente de una empresa|É gerente de uma empresa|Manages a company
+Trabaja en dos empresas|Trabalha em duas empresas|Works at two companies
+Todavía no está en ninguna|Ainda não está em nenhuma|Not in any yet
+Es el dueño de un restaurante|É o dono de um restaurante|Owns a restaurant
+Trabaja en dos restaurantes|Trabalha em dois restaurantes|Works at two restaurants
+Todavía no está en ninguno|Ainda não está em nenhum|Not in any yet
+Otro mail|Outro e-mail|Another email
+Continuar|Continuar|Continue
+Revisá tu mail|Veja seu e-mail|Check your email
+No se mandó ningún mail.|Nenhum e-mail foi enviado.|No email was sent.
+Código de # números|Código de # números|#-digit code
+Contraseña, # letras o números como mínimo|Senha, no mínimo # letras ou números|Password, at least # letters or numbers
+# letras o números como mínimo|no mínimo # letras ou números|at least # letters or numbers
+Crear mi cuenta|Criar minha conta|Create my account
+Tu cuenta está lista|Sua conta está pronta|Your account is ready
+Entrás con|Você entra com|You log in with
+Todavía no estás en ninguna empresa.|Você ainda não está em nenhuma empresa.|You are not in any company yet.
+Todavía no estás en ningún restaurante.|Você ainda não está em nenhum restaurante.|You are not in any restaurant yet.
+Trabajo en una empresa|Trabalho em uma empresa|I work at a company
+Trabajo en un restaurante|Trabalho em um restaurante|I work at a restaurant
+Código que te pasaron|Código que te passaram|Code they gave you
+Pedir entrar|Pedir para entrar|Ask to join
+Quiero abrir mi empresa|Quero abrir minha empresa|I want to open my company
+Nombre de tu empresa|Nome da sua empresa|Name of your company
+Crear mi empresa|Criar minha empresa|Create my company
+Quiero abrir mi restaurante|Quero abrir meu restaurante|I want to open my restaurant
+Nombre de tu restaurante|Nome do seu restaurante|Name of your restaurant
+Crear mi restaurante|Criar meu restaurante|Create my restaurant
+Ver la carta|Ver o cardápio|See the menu
+Elegí otra contraseña|Escolha outra senha|Choose another password
+Te mandamos un código para confirmar que el mail es tuyo.|Enviamos um código para confirmar que o e-mail é seu.|We send you a code to confirm the email is yours.
+Ese mail no parece válido.|Esse e-mail não parece válido.|That email does not look valid.
+El código no es correcto.|O código não está correto.|The code is not correct.
+La contraseña tiene que tener # letras o números como mínimo.|A senha precisa ter no mínimo # letras ou números.|The password needs at least # letters or numbers.
+No encontramos ese código.|Não encontramos esse código.|We could not find that code.
+Pedíselo de nuevo a quien te invitó.|Peça de novo a quem te convidou.|Ask the person who invited you again.
+# persona quiere entrar|# pessoa quer entrar|# person wants to join
+# personas quieren entrar|# pessoas querem entrar|# people want to join
+Qué va a hacer|O que vai fazer|Their role
+Aceptar|Aceitar|Accept
+Sumar a alguien a la empresa|Adicionar alguém à empresa|Add someone to the company
+Sumar a alguien al equipo|Adicionar alguém à equipe|Add someone to the team
+Pasale este código.|Passe este código.|Give them this code.
+Crea su cuenta con su mail o con Google, lo escribe, y vos elegís su puesto.|Ela cria a conta com o e-mail ou com o Google, digita o código, e você escolhe a função.|They create their account with their email or Google, type it in, and you choose their role.
+Copiar el código|Copiar o código|Copy the code
+Pidió entrar a la empresa|Pediu para entrar na empresa|Asked to join the company
+Registró su empresa|Cadastrou sua empresa|Registered their company
+Con esto entra.|É com isso que entra.|They log in with this.
+Si es un mail, también puede usar Google.|Se for um e-mail, também pode usar o Google.|If it is an email, they can also use Google.
+Pedido rechazado.|Pedido recusado.|Request declined.
+Falta el mail o el usuario|Falta o e-mail ou o usuário|Email or username is missing
+El usuario es un mail, o entre # y # letras, números, puntos o guiones, sin espacios ni acentos.|O usuário é um e-mail, ou entre # e # letras, números, pontos ou hifens, sem espaços nem acentos.|The username is an email, or # to # letters, numbers, dots or hyphens, no spaces or accents.
+Ve y maneja todo el sistema, igual que vos.|Vê e gerencia todo o sistema, igual a você.|Sees and manages the whole system, just like you.
+Vos lo podés desactivar o eliminar; él a vos no.|Você pode desativá-lo ou excluí-lo; ele a você não.|You can deactivate or delete them; they can't do that to you.
+Demostración.|Demonstração.|Demo.
+Probá con otro.|Tente com outro.|Try another one.
+A @ le llegaría este código:|Para @ chegaria este código:|@ would receive this code:
+Pediste entrar a|Você pediu para entrar em|You asked to join
+Cuando te acepten, entrás con este mail.|Quando te aceitarem, você entra com este e-mail.|Once accepted, you log in with this email.
+Cuando te acepten, entrás con tu mail.|Quando te aceitarem, você entra com seu e-mail.|Once accepted, you log in with your email.
+Le avisamos a @.|Avisamos @.|We let @ know.
+@ ya puede entrar con su mail.|@ já pode entrar com seu e-mail.|@ can now log in with their email.
+@ ya puede entrar con su mail|@ já pode entrar com seu e-mail|@ can now log in with their email
+Rechazó el pedido de @|Recusou o pedido de @|Declined the request from @
+Aceptó a @:|Aceitou @:|Accepted @:
+Pidió entrar a @|Pediu para entrar em @|Asked to join @`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -5905,4 +6062,53 @@ ingresá|ingresa
 suspendela|suspéndela
 suspendé|suspende
 guardala|guárdala
-empezá|empieza`);
+empezá|empieza
+habilitalos|habilítalos
+abrila|ábrela
+activá|activa
+desactivá|desactiva
+abrilo|ábrelo
+activás|activas
+ahorrás|ahorras
+anotate|anótate
+aplicás|aplicas
+apoyá|apoya
+arrastrala|arrástrala
+arrastralo|arrástralo
+arrastrá|arrastra
+arrastrás|arrastras
+borrá|borra
+cambiala|cámbiala
+cambialas|cámbialas
+cambialo|cámbialo
+cobralo|cóbralo
+cobrá|cobra
+comparalos|compáralos
+comunicate|comunícate
+comés|comes
+conectás|conectas
+configurás|configuras
+contás|cuentas
+cubrís|cubres
+dibujala|dibújala
+dibujás|dibujas
+dibujalo|dibújalo
+guardalo|guárdalo
+leés|lees
+llamalo|llámalo
+llevalo|llévalo
+movés|mueves
+pagá|paga
+pagás|pagas
+pasás|pasas
+pegalas|pégalas
+registrate|regístrate
+registrás|registras
+repartís|repartes
+sacalo|sácalo
+subila|súbela
+sumale|agrégale
+sumás|sumas
+tocala|tócala
+trabajás|trabajas
+probalo|pruébalo`);
