@@ -5611,7 +5611,92 @@ Se usa en|Usa-se em|Used in
 En la lista|Na lista|On the list
 Veces en 30 días|Vezes em 30 dias|Times in 30 days
 Notas de crédito en 30 días|Notas de crédito em 30 dias|Credit notes in 30 days
-Notas de crédito por sector|Notas de crédito por setor|Credit notes by area`);
+Notas de crédito por sector|Notas de crédito por setor|Credit notes by area
+Calendario de pedidos|Calendário de pedidos|Ordering calendar
+Calendario|Calendário|Calendar
+A quién hay que pedirle cada día, y si ya se hizo.|A quem pedir a cada dia, e se já foi feito.|Who to order from each day, and whether it's done.
+Cada mañana, al entrar, la app te recuerda a quién hay que pedirle.|Toda manhã, ao entrar, o app lembra a quem é preciso pedir.|Every morning when you sign in, the app reminds you who to order from.
+Hoy hay que pedirle a # proveedor|Hoje é preciso pedir a # fornecedor|# supplier to order from today
+Hoy hay que pedirle a # proveedores|Hoje é preciso pedir a # fornecedores|# suppliers to order from today
+Listo, ya pediste todo lo de hoy|Pronto, você já pediu tudo de hoje|Done, today's orders are all placed
+Hacé el pedido y marcá la casilla. Lo que falte te queda en el inicio.|Faça o pedido e marque a caixa. O que faltar fica no início.|Place the order and tick the box. Anything left stays on your home screen.
+No queda nada por pedir.|Não há mais nada para pedir.|Nothing left to order.
+Entrar a la web y pedir|Entrar no site e pedir|Open the website and order
+Pedir por WhatsApp|Pedir pelo WhatsApp|Order on WhatsApp
+Escribir el correo|Escrever o e-mail|Write the email
+Esta vez no|Desta vez não|Not this time
+Esta vez no hizo falta.|Desta vez não foi necessário.|Not needed this time.
+Sí, hay que pedirle|Sim, é preciso pedir|Yes, we need to order
+Por la web|Pelo site|On their website
+Por WhatsApp|Pelo WhatsApp|On WhatsApp
+Por teléfono|Por telefone|By phone
+Por correo|Por e-mail|By email
+Pasa el vendedor|O vendedor passa|Their rep visits
+hasta las #|até as #|until #
+Conviene pedir # producto, unos $ #.|Convém pedir # produto, cerca de $ #.|Worth ordering # product, about $ #.
+Conviene pedir # productos, unos $ #.|Convém pedir # produtos, cerca de $ #.|Worth ordering # products, about $ #.
+Usuario o número de cliente|Usuário ou número de cliente|Username or customer number
+Falta el enlace de su web.|Falta o link do site.|Their website link is missing.
+Cargar el enlace|Cadastrar o link|Add the link
+Orden # enviada.|Ordem # enviada.|Order # sent.
+Pedido. Lo marcó @, #.|Pedido. Marcado por @, #.|Ordered. Ticked by @, #.
+Quedó sin pedir el @.|Ficou sem pedir: @.|Not ordered: @.
+Ya pasó la hora límite.|O horário limite já passou.|The cutoff time has passed.
+Cierra ahora.|Fecha agora.|Closing now.
+Quedan # minutos.|Faltam # minutos.|# minutes left.
+Queda # minuto.|Falta # minuto.|# minute left.
+Pedidos de hoy: listo|Pedidos de hoje: pronto|Today's orders: done
+Ya están: #|Já feitos: #|Done: #
+Ver el calendario|Ver o calendário|See the calendar
+Falta pedir|Falta pedir|To order
+No se pidió|Não foi pedido|Not ordered
+Hecho|Feito|Done
+Ese día no hay que pedirle a nadie.|Nesse dia não há pedidos a fazer.|No orders due that day.
+Se puede marcar desde una semana antes.|Pode ser marcado a partir de uma semana antes.|You can tick it up to a week ahead.
+Empezá por acá|Comece por aqui|Start here
+Elegí un proveedor y poné qué días se le pide y cómo. Si se le pide por la web, cargá el enlace.|Escolha um fornecedor e defina em que dias se pede e como. Se for pelo site, cadastre o link.|Choose a supplier and set which days you order and how. If it's on their website, add the link.
+Con día de pedido: #|Com dia de pedido: #|With an order day: #
+Sin día de pedido: #|Sem dia de pedido: #|Without an order day: #
+Poner día|Definir dia|Set a day
+Pedirle a # proveedor|Pedir a # fornecedor|Order from # supplier
+Pedirle a # proveedores|Pedir a # fornecedores|Order from # suppliers
+Hacé el pedido y marcá la casilla. Si es por la web, el botón te lleva.|Faça o pedido e marque a caixa. Se for pelo site, o botão leva você.|Place the order and tick the box. If it's on their website, the button takes you there.
+Día de pedido a un proveedor|Dia de pedido a um fornecedor|Supplier order day
+Elegí el proveedor y poné qué días se le pide y cómo.|Escolha o fornecedor e defina em que dias se pede e como.|Choose the supplier and set which days you order and how.
+Cuándo y cómo se le pide|Quando e como se pede|When and how to order
+Cada cuánto|Com que frequência|How often
+Sin día fijo|Sem dia fixo|No fixed day
+Todas las semanas|Toda semana|Every week
+Todos los días|Todos os dias|Every day
+Cada # días|A cada # dias|Every # days
+Una vez por mes|Uma vez por mês|Once a month
+El # de cada mes|Dia # de cada mês|Day # of each month
+Qué días|Que dias|Which days
+Próximo pedido|Próximo pedido|Next order
+Día del mes|Dia do mês|Day of the month
+Hora límite para pedir|Horário limite para pedir|Order cutoff time
+Hora límite|Horário limite|Cutoff time
+Se le pide|Pede-se|Order days
+Cómo se le pide|Como se pede|How to order
+Elegí cómo|Escolha como|Choose how
+Enlace de la web para pedir|Link do site para pedir|Link to order on their website
+Usuario en su web|Usuário no site|Website username
+La contraseña no la escribas acá: guardala en tu navegador.|Não escreva a senha aqui: salve-a no navegador.|Don't write the password here: save it in your browser.
+Marcá qué días se le pide.|Marque em que dias se pede.|Tick which days you order.
+Poné la fecha del próximo pedido.|Informe a data do próximo pedido.|Enter the next order date.
+El día del mes va de 1 a 31.|O dia do mês vai de 1 a 31.|The day of the month goes from 1 to 31.
+Revisá el enlace de la web. Ejemplo: www.proveedor.com.ar|Revise o link do site. Exemplo: www.proveedor.com.ar|Check the website link. Example: www.proveedor.com.ar
+Falta el teléfono para pedirle.|Falta o telefone para pedir.|A phone number is needed to order.
+Falta el correo para pedirle.|Falta o e-mail para pedir.|An email is needed to order.
+Marcó como hecho el pedido a @|Marcou como feito o pedido a @|Marked the order from @ as done
+Sacó la marca del pedido a @|Desmarcou o pedido a @|Unticked the order from @
+Esta vez no hizo falta pedirle a @|Desta vez não foi preciso pedir a @|No order needed from @ this time
+Calendario de pedidos a proveedores|Calendário de pedidos a fornecedores|Supplier ordering calendar
+Lo marcó|Marcado por|Ticked by
+No hizo falta|Não foi necessário|Not needed
+Días de pedido|Dias de pedido|Order days
+Web para pedir|Site para pedir|Ordering website
+Qué le compramos|O que compramos dele|What we buy from them`);
 // voseo | tuteo
 voseo(`abrí|abre
 agregá|agrega
@@ -5818,4 +5903,6 @@ escribinos|escríbenos
 sumate|súmate
 ingresá|ingresa
 suspendela|suspéndela
-suspendé|suspende`);
+suspendé|suspende
+guardala|guárdala
+empezá|empieza`);
