@@ -8,7 +8,7 @@ Todos los datos son inventados. Lo que cargues queda guardado sólo en tu dispos
 
 ## Cómo probarla
 
-1. Tocá **Ingresar** y elegí con quién entrar: ADMIN ve todas las empresas; el resto son los puestos de una: gerencia, vendedor, fletero, depósito, administración, cliente.
+1. Tocá **Ingresar**. El usuario `general` (contraseña `tablon`) es el administrador general y maneja todas las empresas; `gustavo` y `mario.sur` son gerentes de dos empresas distintas. También podés elegir un puesto de la lista.
 2. Mirá **Pendientes**: cada uno tiene trabajo distinto para hacer.
 3. Con **+ Nuevo** se carga un cliente, un pedido, un gasto y todo lo demás.
 
