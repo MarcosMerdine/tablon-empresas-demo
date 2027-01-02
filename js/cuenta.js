@@ -1,0 +1,30 @@
+// Crear cuenta con el mail o con Google. En la demostración el mail y Google se simulan: no sale nada de verdad
+const CTAS=D=>{
+ const esc=D.esc,E={p:'',mail:'',n:'',cod:'',er:'',ok:'',l:null,via:''},N=D.ent.toLowerCase(),un=D.fem?'una':'un',em=s=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s)&&s.length<=80,nor=s=>String(s||'').trim().toLowerCase(),
+ bt=(a,t,c='',x='')=>`<button type="button" class="${c}" data-u="${esc(a)}" ${x}>${t}</button>`,cam=(n,t,x='')=>`<label class="cu-f">${t}<input name="${n}" ${x}></label>`,
+ MAIL='type="email" autocomplete="email" autocapitalize="none" required maxlength="80"',SIM=t=>`<p class="cu-s"><b>Demostración.</b> ${t}</p>`,
+ cta=()=>D.ctas()[E.mail],
+ // qué puede abrir ese mail: entra directo, elige, o todavía nada
+ sigue=()=>{E.er=E.ok='';E.l=D.perf(E.mail).filter(p=>p.on);if(E.l.length===1)return abre(E.l[0].id);E.p=E.l.length?'eli':'vac';pinta()},
+ abre=id=>{const m=E.mail;sale();D.entra(id,m)},sale=()=>Object.assign(E,{p:'',mail:'',n:'',cod:'',er:'',ok:'',l:null,via:''}),pinta=()=>{D.pinta();document.querySelector('.cu h2')?.scrollIntoView?.({block:'nearest'})},
+ P={
+ cre:()=>`<h2>${E.via==='cla'?'Elegí otra contraseña':'Creá tu cuenta'}</h2><p class="cu-m">${E.via==='cla'?'Te mandamos un código para confirmar que el mail es tuyo.':`Tu mail va a ser tu usuario. Si en ${un} ${N} ya te cargaron con ese mail, entrás directo.`}</p>${E.via==='cla'?'':bt('goo','Continuar con Google','cu-g')+'<p class="cu-o"><span>o con tu mail</span></p>'}<form data-uf="mail">${cam('mail','Mail',`${MAIL} value="${esc(E.mail)}"`)}<button class="cu-p">Mandame el código</button></form>`,
+ cod:()=>`<h2>Revisá tu mail</h2>${SIM(`No se mandó ningún mail. A ${esc(E.mail)} le llegaría este código: <b class="cu-k" data-nt>${E.cod}</b>`)}<form data-uf="cod">${cam('cod','Código de 6 números','inputmode="numeric" autocomplete="one-time-code" maxlength="6" required')}${cta()||E.via==='cla'?'':cam('n','Nombre y apellido','autocomplete="name" maxlength="60" required')}${cam('c','Contraseña, 8 letras o números como mínimo','type="password" autocomplete="new-password" minlength="8" required')}<button class="cu-p">${E.via==='cla'?'Guardar y entrar':'Crear mi cuenta'}</button></form>`,
+ goo:()=>`<h2>Continuar con Google</h2>${SIM('Acá se abriría Google para elegir tu cuenta. Elegí un mail para ver qué pasa:')}<div class="cu-l">${D.ej.map(([m,t])=>bt('gmail:'+m,`<b data-nt>${esc(m)}</b><span>${t}</span>`)).join('')}</div><form data-uf="goo">${cam('mail','Otro mail',MAIL)}<button class="cu-p">Continuar</button></form>`,
+ eli:()=>`<h2>¿Con cuál querés entrar?</h2><p class="cu-m" data-nt>${esc(E.mail)}</p><div class="cu-l">${E.l.map(p=>bt('abre:'+p.id,`<b>${esc(p.lug)}</b><span>${esc(p.rol)}</span>`)).join('')}</div>`,
+ vac:()=>{const s=D.pedidos(E.mail);return`<h2>Tu cuenta está lista</h2><p>Entrás con <b data-nt>${esc(E.mail)}</b>. Todavía no estás en ${D.fem?'ninguna':'ningún'} ${N}.</p>${s.length?`<p class="cu-s">Pediste entrar a <b>${esc(s.join(', '))}</b>. Cuando te acepten, entrás con este mail.</p>`:''}<section><h3>Trabajo en ${un} ${N}</h3><form data-uf="une">${cam('cod','Código que te pasaron',`autocapitalize="none" autocomplete="off" required maxlength="40" placeholder="${esc(D.ejCod)}"`)}<button class="cu-p">Pedir entrar</button></form></section><section><h3>Quiero abrir mi ${N}</h3><form data-uf="abr">${cam('n',`Nombre de tu ${N}`,'required minlength="2" maxlength="40"')}<button>Crear mi ${N}</button></form></section>${D.cliente?`<section><h3>Soy cliente</h3>${bt('cli',D.cliente)}</section>`:''}`}},
+ html=()=>`<div class="cu">${E.er?`<p class="cu-e" role="alert">${esc(E.er)}</p>`:''}${E.ok?`<p class="cu-b" role="status">${esc(E.ok)}</p>`:''}${P[E.p]()}${bt('sale','← Volver a ingresar','cu-v')}</div>`,
+ bot=()=>`<div class="cu">${bt('goo','Continuar con Google','cu-g')}${bt('cre','Crear cuenta con mi mail')}</div>`,
+ falla=t=>{E.er=t;E.ok='';pinta()},
+ manda=()=>{E.cod=String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000);E.p='cod';E.er='';pinta()},
+ google=m=>{E.mail=nor(m);if(!em(E.mail))return falla('Ese mail no parece válido.');const k=D.ctas();if(!k[E.mail])D.guarda(E.mail,{n:(D.perf(E.mail)[0]?.n)||E.mail.split('@')[0],h:'',g:1});sigue()},
+ A={cre:()=>{Object.assign(E,{p:'cre',via:'',er:'',ok:''});pinta()},goo:()=>{Object.assign(E,{p:'goo',er:'',ok:''});pinta()},gmail:google,abre,sale:()=>{sale();pinta()},cli:()=>{sale();D.aCliente()}},
+ F={mail:d=>{E.mail=nor(d.mail);if(!em(E.mail))return falla('Ese mail no parece válido.');manda()},goo:d=>google(d.mail),
+ cod:d=>{if(d.cod!==E.cod)return falla('El código no es correcto.');if(d.c.length<8)return falla('La contraseña tiene que tener 8 letras o números como mínimo.');const a=cta();D.guarda(E.mail,{n:d.n||a?.n||D.perf(E.mail)[0]?.n||E.mail.split('@')[0],h:huella(E.mail,d.c)});sigue()},
+ une:d=>{const r=D.pide(d.cod,E.mail,cta().n);if(r.er)return falla(r.er);E.er='';E.ok=`Le avisamos a ${r.n}. Cuando te acepten, entrás con tu mail.`;pinta()},
+ abr:d=>{const r=D.crea(d.n,E.mail,cta().n);if(r.er)return falla(r.er);abre(r.id)}};
+ document.addEventListener('click',e=>{const b=e.target.closest?.('[data-u]');if(!b)return;const[a,...x]=b.dataset.u.split(':');A[a]?.(x.join(':'))});
+ document.addEventListener('submit',e=>{const k=e.target.dataset?.uf;if(!k)return;e.preventDefault();F[k](Object.fromEntries([...new FormData(e.target)].map(([a,b])=>[a,a==='c'?String(b):String(b).trim()])))});
+ return{E,html,bot,em,nor,clave:m=>{Object.assign(E,{p:'cre',via:'cla',mail:m,er:'',ok:''});pinta()},
+ // ingreso con mail y contraseña; false = no es un mail o no coincide
+ login:(x,c)=>{const m=nor(x);if(!em(m))return false;const a=D.ctas()[m],l=D.perf(m);if(a?.h&&huella(m,c)===a.h){E.mail=m;sigue();return true}const o=l.filter(p=>p.h?huella(p.u,c)===p.h:c===D.clave);if(!o.length)return false;const on=o.filter(p=>p.on);if(!on.length)return o[0].no||'Este usuario está desactivado. Hablá con quien administra.';if(on.length===1){D.entra(on[0].id,'');return true}E.mail=m;E.l=on;E.p='eli';pinta();return true}}};

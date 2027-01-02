@@ -71,6 +71,7 @@ const docC=()=>({t:'Empresas',s:hoy(),c:['Empresa','CUIT','Estado','Creada','Úl
 const bajC=async x=>{const d=trD(docC()),n='empresas-'+hoy()+'.'+x;const b=x==='pdf'?conS({...S,emp:{...S.emp,n:'Tablón Empresas',logo:'',dir:'',tel:''}},()=>{prepL();return pdf([d])}):xlsx([[d.t,[d.c.map(h=>h.replace(/^\$/,'')),...d.r]]]);prepL();await guardar(n,b)};
 addEventListener('click',e=>{const b=e.target.closest?.('[data-c2]');if(!b||b.disabled)return;const[a,...z]=b.dataset.c2.split(':'),x=z.join(':'),E=CRE.l?.find(y=>String(y.id)===String(CRE.id));if(a!=='est')CRE.cs=0;if(a!=='cero')CRE.ce=0;if(!['copd'].includes(a)&&a!=='clave')CRE.nk=null;
  if(a==='adm'){CRE.ad=x;LS.s('gestion-admin',x);LS.s(KEY,JSON.stringify(S));const r=regA();r.ad.find(u=>u.id===x).ult=Date.now();gA0(r);logA('Entró al panel');PGE.E.p='ini';PGE.E.m=PGE.E.er='';CRE.m='';panIni();scrollTo(0,0)}
+ else if(a==='olv'){const m=CTE.nor(V('in-u'));if(CTE.em(m))CTE.clave(m);else toast(`Escribí tu mail arriba y tocá otra vez. Los usuarios de prueba entran con ${CLA}.`)}
  else if(a==='gus')PGE.ir('usu',{uq:'',ur:'',ue:x,us:''});
  else if(a==='panel'){if(window.SRV)vaciaC().then(()=>location.href='/panel');else{LS.s(KEY,JSON.stringify(S));CRE.m='';panIni();scrollTo(0,0)}}
  else if(a==='salir')CD.salir().catch(e=>{CRE.m=e.message;users()});
@@ -97,43 +98,61 @@ addEventListener('change',e=>{const t=e.target;if(t.id==='cr-f'||t.id==='cr-o'){
  else if(t.dataset.cm){const E=CRE.l.find(y=>String(y.id)===String(CRE.id)),[m,ch]=modT(E.mods,t.dataset.cm,t.checked),n=M[t.dataset.cm].n;hazC(()=>CD.modulos(E.id,m,`${t.checked?'Activó':'Apagó'} un módulo: ${n}`),`${t.checked?'Módulo activado':'Módulo apagado'}: ${n}.${ch.length?` También: ${ch.join(', ')}.`:''}`)}
  else if(t.id==='cr-s'){if(t.value)hazC(()=>CD.entrar(CDid(t.value)))}});
 // adentro de una empresa, el creador siempre ve dónde está y puede pasar a otra
-let BAC=0;const barCCr=()=>{if(!me()?.r.includes('admin'))return'';if(!CRE.l&&!BAC){BAC=1;CD.list().then(l=>{CRE.l=l;users()}).catch(()=>{})}const a=window.SRV?S.emp.n:idA();return`<div class="crb"><b>ADMIN</b>${CRE.l?`<select id="cr-s" aria-label="Pasar a otra empresa">${CRE.l.filter(e=>!e.sin).map(e=>`<option value="${e.id}" ${(window.SRV?e.n:e.id)===a?'selected':''}>${esc(e.n)}${e.act?'':' (suspendida)'}</option>`).join('')}</select>`:`<span>${esc(S.emp.n)}</span>`}${cb('panel','Todas las empresas')}</div>`};
+let BAC=0;const barCCr=()=>{if(!me()?.r.includes('admin')){if(window.SRV||!S.in||!can('usua')||S.scr==='equipo')return'';const n=pedE(idA()).length;return n?`<div class="crb"><span>${n===1?'1 persona quiere entrar':n+' personas quieren entrar'}</span><button data-n="ir:equipo">Ver</button></div>`:''}if(!CRE.l&&!BAC){BAC=1;CD.list().then(l=>{CRE.l=l;users()}).catch(()=>{})}const a=window.SRV?S.emp.n:idA();return`<div class="crb"><b>ADMIN</b>${CRE.l?`<select id="cr-s" aria-label="Pasar a otra empresa">${CRE.l.filter(e=>!e.sin).map(e=>`<option value="${e.id}" ${(window.SRV?e.n:e.id)===a?'selected':''}>${esc(e.n)}${e.act?'':' (suspendida)'}</option>`).join('')}</select>`:`<span>${esc(S.emp.n)}</span>`}${cb('panel','Todas las empresas')}</div>`};
 
 // ---------- Administradores generales, usuarios y auditoría de todas las empresas (demostración)
-const CLA='tablon',MG={u:null,l:null},regA=()=>{const r=regE();r.ad??=[{id:'g1',u:'general',n:'Marcos',pri:1,on:1,ult:Date.now()-3*36e5},{id:'g2',u:'general2',n:'Carolina',on:1,ult:Date.now()-26*36e5}];r.gl??=[];return r},gA0=r=>LS.s('gestion-empresas',JSON.stringify(r)),
+const CLA='tablon',MG={u:null,l:null},regA=()=>{const r=regE();r.ad??=[{id:'g1',u:'general',n:'Marcos',m:'marcos@ejemplo.com',pri:1,on:1,ult:Date.now()-3*36e5},{id:'g2',u:'general2',n:'Carolina',on:1,ult:Date.now()-26*36e5}];r.gl??=[];return r},gA0=r=>LS.s('gestion-empresas',JSON.stringify(r)),
 gA=()=>{const l=regA().ad,i=CRE.ad||(CRE.ad=LS.g('gestion-admin')||'g1');return l.find(u=>u.id===i&&u.on)||l[0]},logA=(x,e='')=>{const r=regA();r.gl.unshift({t:Date.now(),w:gA().n,x,e,en:e?stE(e).emp.n:''});r.gl.length=Math.min(r.gl.length,300);gA0(r)},
 slu=s=>quita(s.split(' ')[0]).replace(/[^a-z0-9]/g,'')||'usuario',
 // el usuario para entrar: el que se cargó o el nombre de pila con el código de la empresa
 accE=(i,u)=>{if(u.ac)return u.ac;const l=stE(i).users,b=slu(u.n),x=i==='demo'?'':'.'+i;return(l.find(y=>!y.ac&&slu(y.n)===b&&!y.gen&&!y.r.includes('admin'))===u?b:b+u.id)+x},
 idsE=()=>{const r=regE();return[...EJE.filter(e=>!r.e[e.id]?.x).map(e=>e.id),...(LS.g(keyE('mia'))?['mia']:[]),...r.n.map(y=>y.id)]},
-genU=()=>idsE().flatMap(i=>{const x=stE(i);return x.users.filter(u=>!u.bo&&!u.gen&&!u.r.includes('admin')).map(u=>({id:i+':'+u.id,u:accE(i,u),n:u.n,r:u.r[0],rs:u.r,rn:names(u.r.filter(k=>R[k])),e:i,en:x.emp.n,on:u.on,ult:u.ult||u.ini||0,tmp:u.tmp,m:u.ml||'',h:u.h}))}),
+genU=()=>idsE().flatMap(i=>{const x=stE(i);return x.users.filter(u=>!u.bo&&!u.gen&&!u.r.includes('admin')).map(u=>({id:i+':'+u.id,u:accE(i,u),n:u.n,r:u.r[0],rs:u.r,rn:names(u.r.filter(k=>R[k])),e:i,en:x.emp.n,on:u.on,ult:u.ult||u.ini||0,tmp:u.tmp,m:u.ml||MLE[i+u.id]||'',h:u.h}))}),
 todU=()=>MG.u??=[...regA().ad.map(u=>({...u,adm:1,r:'ADMIN',rn:'ADMIN',en:'Todo el sistema'})),...genU()],
 err=x=>{throw new Error(x)},tocA=i=>{const y=gA();if(i===y.id)err('No podés hacer esto con tu propio usuario.');const u=regA().ad.find(u=>u.id===i);if(u&&(!y.pri||u.pri))err('A un administrador general sólo lo maneja el principal.');return u},
 // cambia un usuario, sea administrador general o de una empresa
 camU=(i,f,t)=>{if(!i.includes(':')){const r=regA(),u=r.ad.find(u=>u.id===i);f(u,r);gA0(r);logA(t);return u}const[e,n]=i.split(':');let u;CDL._c(e,x=>{u=x.users.find(u=>u.id===+n);f(u,x)},t);return u},
-usN=i=>todU().find(u=>u.id===i),crU=(n,u,c)=>({cred:{n,u,c,url:location.origin.startsWith('http')?location.origin+location.pathname+'#ingresar':''}}),libA=u=>{if(todU().some(x=>x.u===u))err(`El usuario «${u}» ya existe. Probá con otro.`)},
+usN=i=>todU().find(u=>u.id===i),crU=(n,u,c)=>({cred:{n,u,c,url:location.origin.startsWith('http')?location.origin+location.pathname+'#ingresar':''}}),libA=(u,e)=>{if(todU().some(x=>x.u===u&&!(e&&u.includes('@')&&x.e!==e)))err(`El usuario «${u}» ya existe. Probá con otro.`)},
 PGE=AGEN({marca:'Tablón Empresas',logo:()=>logo(40),ent:['Empresa','Empresas'],fem:1,esc,on:()=>!!CRE.on&&!CD.srv,pinta:()=>{const y=scrollY;users();scrollTo(0,y)},yo:gA,
-ents:()=>CRE.l&&CRE.l.map(e=>{const v=vaE(e);return{id:e.id,n:e.n,logo:e.logo,sub:e.cuit?'CUIT '+fdoc(e.cuit):'Sin CUIT',cuit:e.cuit,on:e.act,us:todU().filter(u=>u.e===e.id).length,uso:e.uso,al:aleE(e),pm:e.pm&&e.pm[0]<e.pm[1],cl:nf(e.cl),mo:`${e.mods.length} de ${TM()}`,ve:e.v?`$ ${corto(e.v)}${v===null?'':` <span class="${v<0?'ag-e':''}">${v<0?'↓':'↑'} ${Math.abs(v)} %</span>`}`:'Sin ventas'}}),
+ents:()=>CRE.l&&CRE.l.map(e=>{const v=vaE(e);return{id:e.id,n:e.n,logo:e.logo,sub:`${e.cuit?'CUIT '+fdoc(e.cuit):'Sin CUIT'}. Código: ${codE(e)}`,cuit:e.cuit,on:e.act,us:todU().filter(u=>u.e===e.id).length,uso:e.uso,al:aleE(e),pm:e.pm&&e.pm[0]<e.pm[1],cl:nf(e.cl),mo:`${e.mods.length} de ${TM()}`,ve:e.v?`$ ${corto(e.v)}${v===null?'':` <span class="${v<0?'ag-e':''}">${v<0?'↓':'↑'} ${Math.abs(v)} %</span>`}`:'Sin ventas'}}),
 usu:todU,roles:Object.keys(R).filter(k=>k!=='admin').map(k=>[k,R[k].n]),
 log:()=>MG.l??=[...regA().gl,...idsE().flatMap(i=>{const x=stE(i);return(x.log||[]).slice(0,60).map(l=>({t:l.t,w:l.w,x:l.x,e:i,en:x.emp.n}))})].sort((a,b)=>b.t-a.t),
 cols:[['cl','Clientes'],['mo','Módulos'],['ve','Ventas en 28 días']],stats:()=>[['$ '+corto(sum1(CRE.l.filter(e=>e.act).map(e=>e.v))),'Ventas de todas, 28 días']],abrir:i=>{Object.assign(CRE,{id:i,d:null,t:'res',m:''});PGE.ir('det');carD().then(users)},
-phE:'Nombre o CUIT',nuevo:{t:2},camposN:[['n','Nombre de la empresa',{r:1,m:40}],['p','Nombre de quien la administra',{r:1,m:40}],['u','Su usuario',{r:1,m:30,x:'autocapitalize="none" autocorrect="off" spellcheck="false"',h:'Con esto entra. Sin espacios.'}],['t','Tamaño',{o:[[1,'Comercio'],[2,'Distribuidora'],[3,'Mayorista grande']]}]],
+phE:'Nombre o CUIT',preU:()=>solEm(''),nuevo:{t:2},camposN:[['n','Nombre de la empresa',{r:1,m:40}],['p','Nombre de quien la administra',{r:1,m:40}],['u','Su mail o usuario',{r:1,m:80,x:'autocapitalize="none" autocorrect="off" spellcheck="false"',h:'Con esto entra. Si es un mail, también puede usar Google.'}],['t','Tamaño',{o:[[1,'Comercio'],[2,'Distribuidora'],[3,'Mayorista grande']]}]],
 pie:()=>selLg('lg3'),pieE:()=>`<div class="ag-r">${cb('xls',ico('file-spreadsheet',18)+'Excel')}${cb('pdf',ico('file-text',18)+'PDF')}${cb('cero',CRE.ce?'Tocá otra vez para confirmar':'Volver todas a los datos de ejemplo')}</div>`,nota:'Las empresas y las personas son de ejemplo. Lo que cambies queda sólo en este navegador.',
 extra:[{k:'pri',t:'Privacidad',x:'Los datos del titular que se ven en la política de privacidad.',html:legC},{k:'det',t:'Empresa',oc:'ent',html:()=>{const e=CRE.l?.find(x=>String(x.id)===String(CRE.id));return e?`<div class="crm">${deC(e)}</div>`:''}}],copia:t=>copiar(t,'Copiado.'),
 op:{salir:()=>CD.salir(),entrar:i=>{logA('Entró a la empresa',i);return CD.entrar(i)},
-creE:async d=>{const u=d.u.toLowerCase();if(!/^[a-z0-9._-]{3,30}$/.test(u))err('El usuario lleva entre 3 y 30 letras, números, puntos o guiones, sin espacios ni acentos.');if(CRE.l.some(y=>quita(y.n)===quita(d.n)))err('Ya hay una empresa con ese nombre.');libA(u);const{id}=await CD.crear(d.n,d.p,+d.t||2),c=clavT();CDL._c(id,x=>{const g=x.users[0];g.ac=u;g.h=huella(u,c);g.tmp=1},`Creó el usuario ${u}`);await carC();return crU(d.p,u,c)},
+creE:async d=>{const u=d.u.toLowerCase();if(!usuOk(u))err('El usuario es un mail, o entre 3 y 30 letras, números, puntos o guiones, sin espacios ni acentos.');if(CRE.l.some(y=>quita(y.n)===quita(d.n)))err('Ya hay una empresa con ese nombre.');libA(u,'nueva');const{id}=await CD.crear(d.n,d.p,+d.t||2),c=clavT();CDL._c(id,x=>{const g=x.users[0];g.ac=u;if(u.includes('@'))g.ml=u;g.h=huella(u,c);g.tmp=1},`Creó el usuario ${u}`);await carC();return crU(d.p,u,c)},
 borE:async(i,n)=>{await CD.borrar(i,n);await carC()},estE:async(i,on)=>{await CD.estado(i,on);await carC()},
-creU:async d=>{const y=gA(),ad=d.r==='ADMIN',c=clavT();if(ad&&!y.pri)err('Sólo el administrador general principal puede crear otros.');if(d.n.length<2)err('Falta el nombre.');libA(d.u);if(ad){const r=regA();r.ad.push({id:'g'+Date.now(),u:d.u,n:d.n,m:d.m,on:1,ult:0,h:huella(d.u,c),tmp:1});gA0(r);logA(`Creó el usuario ${d.u}, administrador general`)}else{if(!idsE().includes(d.e)||!R[d.r]||d.r==='admin')err('Elegí el rol y la empresa.');CDL._c(d.e,x=>{x.users.push({id:x.nu++,n:d.n,r:[d.r],on:1,ini:0,ac:d.u,h:huella(d.u,c),tmp:1,ml:d.m})},`Creó el usuario ${d.u}: ${R[d.r].n}`)}await carC();return crU(d.n,d.u,c)},
+creU:async d=>{const y=gA(),ad=d.r==='ADMIN',c=clavT();if(ad&&!y.pri)err('Sólo el administrador general principal puede crear otros.');if(d.n.length<2)err('Falta el nombre.');libA(d.u,ad?0:d.e);if(ad){const r=regA();r.ad.push({id:'g'+Date.now(),u:d.u,n:d.n,m:d.m,on:1,ult:0,h:huella(d.u,c),tmp:1});gA0(r);logA(`Creó el usuario ${d.u}, administrador general`)}else{if(!idsE().includes(d.e)||!R[d.r]||d.r==='admin')err('Elegí el rol y la empresa.');CDL._c(d.e,x=>{x.users.push({id:x.nu++,n:d.n,r:[d.r],on:1,ini:0,ac:d.u,h:huella(d.u,c),tmp:1,ml:d.m})},`Creó el usuario ${d.u}: ${R[d.r].n}`)}await carC();return crU(d.n,d.u,c)},
 ediU:async(i,d)=>{const y=gA();if(i!==y.id)tocA(i);if(d.n.length<2)err('Falta el nombre.');const a=usN(i).u;camU(i,u=>{if(i.includes(':')){u.ac=a;u.ml=d.m;if(d.r&&R[d.r]&&d.r!=='admin'&&d.r!==u.r[0])u.r=[d.r,...u.r.slice(1).filter(k=>k!==d.r)]}else u.m=d.m;u.n=d.n},`Cambió los datos del usuario ${a}`);await carC()},
 claU:async i=>{tocA(i);const a=usN(i),c=clavT();camU(i,u=>{if(i.includes(':'))u.ac=a.u;u.h=huella(a.u,c);u.tmp=1},`Blanqueó la clave de ${a.u}`);return crU(a.n,a.u,c)},
 estU:async(i,on)=>{tocA(i);const a=usN(i).u;camU(i,u=>{u.on=on;if(!on)u.ini=0},`${on?'Activó':'Desactivó'} el usuario ${a}`);await carC()},
 // lo que hizo esa persona sigue con su nombre: se saca su usuario, no su historia
 borU:async i=>{tocA(i);const a=usN(i).u;if(i.includes(':'))camU(i,u=>{Object.assign(u,{on:0,ini:0,bo:1,ac:'-'+u.id,h:''})},`Eliminó el usuario ${a}`);else{const r=regA();r.ad=r.ad.filter(u=>u.id!==i);gA0(r);logA(`Eliminó el usuario ${a}`)}await carC()}}});
+// ---------- Cuentas con mail: sólo identifican. Lo que cada uno ve lo decide quien lo carga o lo acepta
+const MLE={demo16:'gustavo@ejemplo.com',demo8:'dos.trabajos@ejemplo.com',sur16:'dos.trabajos@ejemplo.com'},codE=e=>quita(e.n).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),pedE=i=>(regA().sol||[]).filter(x=>!i||x.e===i),
+CTE=CTAS({esc,ent:'Empresa',fem:1,clave:CLA,ejCod:'mayorista-del-sur',cliente:'',pinta:()=>users(),ctas:()=>regA().ctas||{},
+guarda:(m,o)=>{const r=regA();(r.ctas??={})[m]={...r.ctas[m],...o};if(o.h)r.ad.forEach(u=>{if(u.u===m&&!u.tmp)u.h=o.h});gA0(r);if(o.h)todU().filter(u=>!u.adm&&u.u===m&&!u.tmp).forEach(u=>tocaU(u.id,x=>{x.h=o.h}));MG.u=null},
+ej:[['gustavo@ejemplo.com','Es gerente de una empresa'],['dos.trabajos@ejemplo.com','Trabaja en dos empresas'],['nuevo@ejemplo.com','Todavía no está en ninguna']],
+perf:m=>{MG.u=null;return todU().filter(u=>u.m===m||u.u===m).map(u=>{const no=!u.on?'Este usuario está desactivado. Hablá con quien administra.':!u.adm&&!actE(u.e)?'La empresa está suspendida. Comunicate con Tablón.':'';return{id:u.id,n:u.n,u:u.u,h:u.h,on:!no,no,rol:u.adm?'Administrador general':u.rn,lug:u.en}})},
+entra:(id,m)=>{MG.u=null;const u=todU().find(u=>u.id===id);if(u.tmp&&!m){IGR.c=u;IGR.e='';return users()}if(u.tmp)tocaU(id,x=>{delete x.tmp;if(u.u===m&&regA().ctas?.[m]?.h)x.h=regA().ctas[m].h});pasaU(u)},
+pedidos:m=>pedE().filter(x=>x.m===m&&idsE().includes(x.e)).map(x=>stE(x.e).emp.n),
+pide:(c,m,n)=>{const k=quita(c).trim().replace(/\/+$/,'').split(/[\/#]/).at(-1),i=idsE().find(i=>codE(stE(i).emp)===k&&actE(i));if(!i)return{er:'No encontramos ese código. Pedíselo de nuevo a quien te invitó.'};if(!pedE(i).some(x=>x.m===m)){const r=regA();(r.sol??=[]).push({id:'p'+Date.now(),m,n,e:i,t:Date.now()});r.gl.unshift({t:Date.now(),w:n,x:'Pidió entrar a la empresa',e:i,en:stE(i).emp.n});gA0(r)}return{n:stE(i).emp.n}},
+crea:(n,m,q)=>{if(idsE().some(i=>quita(stE(i).emp.n)===quita(n)))return{er:'Ya hay una empresa con ese nombre.'};const r=regA(),id='c'+Date.now().toString(36),x=vacia(n,q,'RI',2);Object.assign(x.users[0],{ac:m,ml:m,h:r.ctas?.[m]?.h||''});r.n.push({id,t0:Date.now()});r.gl.unshift({t:Date.now(),w:q,x:'Registró su empresa',e:id,en:n});gA0(r);LS.s(keyE(id),JSON.stringify(x));MG.u=null;return{id:id+':'+x.users[0].id}}}),
+// cambia un usuario sin anotarlo como hecho por un ADMIN
+tocaU=(id,f)=>{MG.u=null;if(!id.includes(':')){const r=regA();f(r.ad.find(u=>u.id===id));return gA0(r)}const[i,n]=id.split(':'),x=stE(i);f(x.users.find(u=>u.id===+n));LS.s(keyE(i),JSON.stringify(x));if(x!==S)delete CHE[i]},
+rolS=()=>CRE.on?Object.keys(R).filter(k=>k!=='admin'):makes(),
+solEm=i=>{const l=pedE(i).filter(x=>idsE().includes(x.e));return l.length?`<div class="cc sole"><h3 style="margin-top:0">${l.length===1?'1 persona quiere entrar':l.length+' personas quieren entrar'}</h3>${l.map(x=>`<div><p><b>${esc(x.n)}</b><br><span class="mut"><span data-nt>${esc(x.m)}</span>${i?'':'. '+esc(stE(x.e).emp.n)}</span></p>${elegir('sr-'+x.id,'Qué va a hacer',rolS().map(k=>[k,R[k].n]),'ven1')}<div class="row" style="margin-top:10px">${cb('solsi:'+x.id,'Aceptar','go')}${cb('solno:'+x.id,'Rechazar')}</div></div>`).join('')}</div>`:''},
+invE=()=>`<div class="cc"><h3 style="margin-top:0">Sumar a alguien a la empresa</h3><p class="mut">Pasale este código. Crea su cuenta con su mail o con Google, lo escribe, y vos elegís su puesto.</p><p style="font-size:22px;font-weight:800;overflow-wrap:anywhere;margin:8px 0" data-nt>${esc(codE(S.emp))}</p>${cb('invc','Copiar el código')}</div>`;
+if(!window.SRV){const e0=SCR.equipo;SCR.equipo=()=>(can('usua')?solEm(idA())+invE():'')+e0()}
+addEventListener('click',e=>{const b=e.target.closest?.('[data-c2]');if(!b||b.disabled)return;const[a,i]=b.dataset.c2.split(':');if(a==='invc')return copiar(codE(S.emp),'Copiado.');if(a!=='solsi'&&a!=='solno')return;const x=pedE().find(x=>x.id===i);if(!x||!(CRE.on||can('usua')&&x.e===idA()))return;const q=$('sr-'+i)?.value;if(a==='solsi'&&!rolS().includes(q))return;
+const r=regA(),h=r.ctas?.[x.m]?.h||'',t=a==='solsi'?`Aceptó a ${x.n}: ${R[q].n}`:`Rechazó el pedido de ${x.n}`;r.sol=r.sol.filter(y=>y.id!==i);gA0(r);const f=z=>{if(a==='solsi')z.users.push({id:z.nu++,n:x.n,r:[q],on:1,ini:0,ac:x.m,ml:x.m,h})};if(CRE.on)CDL._c(x.e,f,t);else{f(S);note(t);save()}MG.u=null;if(CRE.on)carC().then(users);else users();toast(a==='solsi'?`${x.n} ya puede entrar con su mail.`:'Pedido rechazado.')});
 // ---------- Ingreso con usuario y contraseña: cada uno cae en su empresa y ve sólo lo suyo
-const IGR={u:'',e:'',c:null},ingF=()=>window.SRV?'':IGR.c?`<form class="cc" id="in-c"><h2 style="margin-top:0">Elegí tu contraseña</h2><p class="mut">La que te pasaron era temporal.</p>${campo('in-1','Contraseña nueva','autocomplete="new-password" required','password')}${campo('in-2','Repetila','autocomplete="new-password" required','password')}${IGR.e?`<p class="bad" role="alert">${esc(IGR.e)}</p>`:''}<button class="go wide" style="margin-top:12px">Guardar y entrar</button></form>`:`<form class="cc" id="in-f"><h2 style="margin-top:0">Ingresá a tu empresa</h2>${campo('in-u','Usuario',`autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="username" required value="${esc(IGR.u)}"`)}${campo('in-p','Contraseña','autocomplete="current-password" required','password')}${IGR.e?`<p class="bad" role="alert">${esc(IGR.e)}</p>`:''}<button class="go wide" style="margin-top:12px">Ingresar</button><p class="mut" style="margin-top:10px">Para probar: <b data-nt>general</b> ve todas las empresas; <b data-nt>${esc(todU().find(u=>u.e==='demo'&&u.rs.includes('ger'))?.u||'general')}</b> y <b data-nt>${esc(todU().find(u=>u.e==='sur'&&u.rs.includes('ger'))?.u||'general')}</b> son gerentes de empresas distintas. La contraseña es <b data-nt>${CLA}</b>.</p></form>`,
+const IGR={u:'',e:'',c:null},ingF=()=>window.SRV?'':CTE.E.p?`<div class="cc">${CTE.html()}</div>`:IGR.c?`<form class="cc" id="in-c"><h2 style="margin-top:0">Elegí tu contraseña</h2><p class="mut">La que te pasaron era temporal.</p>${campo('in-1','Contraseña nueva','autocomplete="new-password" required','password')}${campo('in-2','Repetila','autocomplete="new-password" required','password')}${IGR.e?`<p class="bad" role="alert">${esc(IGR.e)}</p>`:''}<button class="go wide" style="margin-top:12px">Guardar y entrar</button></form>`:`<form class="cc" id="in-f"><h2 style="margin-top:0">Ingresá a tu empresa</h2>${campo('in-u','Mail o usuario',`autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="username" required value="${esc(IGR.u)}"`)}${campo('in-p','Contraseña','autocomplete="current-password" required','password')}${IGR.e?`<p class="bad" role="alert">${esc(IGR.e)}</p>`:''}<button class="go wide" style="margin-top:12px">Ingresar</button><button type="button" class="lin" data-c2="olv" style="margin:10px 0">¿Olvidaste tu contraseña?</button><p class="cu-o" style="margin:0 0 12px"><span>o</span></p>${CTE.bot()}<p class="mut" style="margin-top:14px">Para probar: <b data-nt>general</b> ve todas las empresas; <b data-nt>${esc(todU().find(u=>u.e==='demo'&&u.rs.includes('ger'))?.u||'general')}</b> y <b data-nt>${esc(todU().find(u=>u.e==='sur'&&u.rs.includes('ger'))?.u||'general')}</b> son gerentes de empresas distintas. La contraseña es <b data-nt>${CLA}</b>.</p></form>`,
 pasaU=u=>{IGR.e='';IGR.u='';IGR.c=null;if(u.adm){CRE.ad=u.id;LS.s('gestion-admin',u.id);LS.s(KEY,JSON.stringify(S));camU(u.id,x=>{x.ult=Date.now()},'Entró al panel');PGE.E.p='ini';PGE.E.m=PGE.E.er='';panIni();return scrollTo(0,0)}const[e,n]=u.id.split(':');if(idA()!==e)abrirEm(e);regG(e,{uso:Date.now()});const p=S.users.find(x=>x.id===+n);p.ult=Date.now();S.tour=-1;note('Entró a la app');entrar(p.id);save()};
 addEventListener('submit',e=>{const k=e.target.id;if(k!=='in-f'&&k!=='in-c')return;e.preventDefault();if(k==='in-c'){const a=$('in-1').value,u=IGR.c;IGR.e=a.length<6?'Usá 6 caracteres o más.':a!==$('in-2').value?'Las dos no coinciden.':huella(u.u,a)===u.h?'Elegí una distinta de la temporal.':'';if(IGR.e)return users();MG.u=null;const f=x=>{x.h=huella(u.u,a);delete x.tmp};if(u.adm){const r=regA();f(r.ad.find(x=>x.id===u.id));gA0(r)}else{const[i,n]=u.id.split(':'),x=stE(i);f(x.users.find(y=>y.id===+n));LS.s(keyE(i),JSON.stringify(x));if(KEY!==keyE(i))delete CHE[i]}return pasaU(u)}
- const n=quita(V('in-u')).replace(/\s/g,''),c=$('in-p').value;MG.u=null;const u=todU().find(u=>u.u===n);IGR.u=n;IGR.e=!u||(u.h?huella(u.u,c)!==u.h:c!==CLA)?'El usuario o la contraseña no coinciden.':!u.on?'Este usuario está desactivado. Hablá con quien administra.':!u.adm&&!actE(u.e)?'La empresa está suspendida. Comunicate con Tablón.':'';if(IGR.e)return users();if(u.tmp){IGR.c=u;IGR.e='';return users()}pasaU(u)});
+ const n=quita(V('in-u')).replace(/\s/g,''),c=$('in-p').value;{IGR.u=V('in-u');const m=CTE.login(V('in-u'),c);if(m===true){IGR.u='';return}if(m){IGR.e=m;return users()}}MG.u=null;const u=todU().find(u=>u.u===n);IGR.u=n;IGR.e=!u||(u.h?huella(u.u,c)!==u.h:c!==CLA)?'El usuario o la contraseña no coinciden.':!u.on?'Este usuario está desactivado. Hablá con quien administra.':!u.adm&&!actE(u.e)?'La empresa está suspendida. Comunicate con Tablón.':'';if(IGR.e)return users();if(u.tmp){IGR.c=u;IGR.e='';return users()}pasaU(u)});
 dicc(`General|Geral|General
 Auditoría|Auditoria|Audit log
 Ve y maneja todo el sistema|Vê e gerencia todo o sistema|Sees and manages the whole system
@@ -250,3 +269,57 @@ Todo|Tudo|Everything
 Volver todas a los datos de ejemplo|Voltar todas aos dados de exemplo|Reset all to sample data`);
 voseo(`comunicate|comunícate
 repetila|repítela`);
+dicc(`¿Con cuál querés entrar?|Com qual você quer entrar?|Which one do you want to use?
+← Volver a ingresar|← Voltar para entrar|← Back to log in
+Mail o usuario|E-mail ou usuário|Email or username
+¿Olvidaste tu contraseña?|Esqueceu sua senha?|Forgot your password?
+Continuar con Google|Continuar com o Google|Continue with Google
+Crear cuenta con mi mail|Criar conta com meu e-mail|Create an account with my email
+Para probar:|Para testar:|To try it out:
+Creá tu cuenta|Crie sua conta|Create your account
+Tu mail va a ser tu usuario.|Seu e-mail vai ser seu usuário.|Your email will be your username.
+Si en una empresa ya te cargaron con ese mail,|Se uma empresa já te cadastrou com esse e-mail,|If a company already added you with that email,
+entrás directo.|você entra direto.|you go straight in.
+o con tu mail|ou com seu e-mail|or with your email
+Mail|E-mail|Email
+Mandame el código|Me mande o código|Send me the code
+Acá se abriría Google para elegir tu cuenta.|Aqui o Google abriria para você escolher sua conta.|Google would open here for you to choose your account.
+Elegí un mail para ver qué pasa:|Escolha um e-mail para ver o que acontece:|Choose an email to see what happens:
+Es gerente de una empresa|É gerente de uma empresa|Manages a company
+Trabaja en dos empresas|Trabalha em duas empresas|Works at two companies
+Todavía no está en ninguna|Ainda não está em nenhuma|Not in any yet
+Otro mail|Outro e-mail|Another email
+Continuar|Continuar|Continue
+Revisá tu mail|Veja seu e-mail|Check your email
+No se mandó ningún mail.|Nenhum e-mail foi enviado.|No email was sent.
+Código de # números|Código de # números|#-digit code
+# letras o números como mínimo|no mínimo # letras ou números|at least # letters or numbers
+Crear mi cuenta|Criar minha conta|Create my account
+Tu cuenta está lista|Sua conta está pronta|Your account is ready
+Entrás con|Você entra com|You log in with
+Todavía no estás en ninguna empresa.|Você ainda não está em nenhuma empresa.|You are not in any company yet.
+Trabajo en una empresa|Trabalho em uma empresa|I work at a company
+Código que te pasaron|Código que te passaram|Code they gave you
+Pedir entrar|Pedir para entrar|Ask to join
+Quiero abrir mi empresa|Quero abrir minha empresa|I want to open my company
+Nombre de tu empresa|Nome da sua empresa|Name of your company
+Crear mi empresa|Criar minha empresa|Create my company
+Elegí otra contraseña|Escolha outra senha|Choose another password
+Te mandamos un código para confirmar que el mail es tuyo.|Enviamos um código para confirmar que o e-mail é seu.|We send you a code to confirm the email is yours.
+Ese mail no parece válido.|Esse e-mail não parece válido.|That email does not look valid.
+El código no es correcto.|O código não está correto.|The code is not correct.
+No encontramos ese código.|Não encontramos esse código.|We could not find that code.
+Pedíselo de nuevo a quien te invitó.|Peça de novo a quem te convidou.|Ask the person who invited you again.
+Ya hay una empresa con ese nombre.|Já existe uma empresa com esse nome.|There is already a company with that name.
+# persona quiere entrar|# pessoa quer entrar|# person wants to join
+# personas quieren entrar|# pessoas querem entrar|# people want to join
+Qué va a hacer|O que vai fazer|Their role
+Aceptar|Aceitar|Accept
+Rechazar|Recusar|Decline
+Sumar a alguien a la empresa|Adicionar alguém à empresa|Add someone to the company
+Pasale este código.|Passe este código.|Give them this code.
+Copiar el código|Copiar o código|Copy the code
+Pidió entrar a la empresa|Pediu para entrar na empresa|Asked to join the company
+Registró su empresa|Cadastrou sua empresa|Registered their company
+Su mail o usuario|Seu e-mail ou usuário|Their email or username
+Si es un mail, también puede usar Google.|Se for um e-mail, também pode usar o Google.|If it is an email, they can also use Google.`);
